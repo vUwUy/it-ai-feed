@@ -1,5 +1,257 @@
 [
   {
+    "id": "2026-11-29-samsung-one-ui-95-recompose",
+    "date": "2026-11-29",
+    "category": "한국 IT",
+    "title": "삼성 One UI 9.5 베타에 'Recompose' 코드…찍은 사진의 각도·원근을 AI로 바꾸는 기능 시험",
+    "summary": "Android Authority가 One UI 9.5 베타의 사진 편집기에서 'Recompose' 기능 문자열을 찾아냈다. Spatial Core 앱이 깊이 맵으로 사진을 3D로 만든 뒤 한 손가락 드래그로 시점을 바꾸고, 빈 부분은 클라우드 생성형 AI로 채우는 방식으로 보인다.",
+    "why": "갤럭시 AI 편집 기능이 '지우기·옮기기'에서 '촬영 후 시점 변경'으로 넓어질 수 있다. 아직 코드 단계라 실제 출시 여부·지원 기기는 미정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Android Authority APK 분석 원문 + The Verge 보도 확인(삼성 공식 발표 아님)."
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+    "links": [
+      {
+        "label": "Android Authority",
+        "url": "https://www.androidauthority.com/samsung-one-ui-9-5-recompose-photo-assist-apk-teardown-3739691/",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-llama-cpp-b12842-tokenizer-speedup",
+    "date": "2026-11-29",
+    "category": "로컬 AI",
+    "title": "llama.cpp b12842: 토크나이저 고속화…llama-bpe 토큰화 40% 단축",
+    "summary": "b12842에 반영된 PR #33164는 토큰화 경로의 불필요한 UTF-8 재변환·문자열 복사를 없애 약 180KB 텍스트 기준 토큰화 시간을 llama-bpe 9.98→5.99ms(−40%), qwen2 −18%, command-r −14%, gemma-4 −4%, deepseek-llm −5% 줄였다.",
+    "why": "긴 프롬프트·RAG 문서를 자주 넣는 로컬 사용 환경에서 프롬프트 전처리 지연이 조금 줄어든다. 생성 속도 자체가 빨라지는 변경은 아니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 b12842 노트 + PR #33164 본문(벤치마크 표) 확인."
+    },
+    "links": [
+      {
+        "label": "llama.cpp b12842",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+        "type": "source"
+      },
+      {
+        "label": "PR #33164",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/33164",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-knuth-errata-moratorium",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "도널드 크누스, LLM발 오류 제보 폭증에 '11월 25일 이후 제보 접수 중단'",
+    "summary": "도널드 크누스는 50년 넘게 받아온 저서 오류 제보가 LLM 덕분에 읽을 수 있는 속도보다 빨리 쏟아지고, 최근 제보 대다수가 이미 접수된 내용의 반복이라며 2026년 11월 25일 이후 제출된 제보는 해당 책의 알려진 오류 목록을 갱신할 때까지 보지 않겠다고 공지했다.",
+    "why": "AI가 '기여'의 양을 폭증시키면서 오픈소스 이슈·버그바운티에 이어 학술 출판의 검증 창구까지 막히는 사례다. 오류 보상 수표로 유명한 크누스의 제보 창구가 일시 폐쇄된 상징성이 크다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "스탠퍼드 크누스 공식 페이지 원문 확인."
+    },
+    "image": "https://cs.stanford.edu/~knuth/books-thumb.jpg",
+    "links": [
+      {
+        "label": "Knuth: Moratorium",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(435점)",
+        "url": "https://news.ycombinator.com/item?id=50680168",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-kakao-kanana-derivatives-813",
+    "date": "2026-11-29",
+    "category": "한국 IT",
+    "title": "카카오 '카나나' 기반 외부 파생 모델 813개…솔라·엑사원 이어 국산 3위",
+    "summary": "카카오가 허깅페이스를 분석한 결과(11월 16일 기준) 카나나 기반 외부 개발자 저장소는 813개로, 업스테이지 솔라(1,830개)·LG 엑사원(1,056개)에 이어 국산 모델 중 3위였다. SKT A.X 236개, NC AI 바르코 190개, 네이버 하이퍼클로바X 183개 순이며, 카카오는 오디오 인코더와 옴니 모델 '카나나-o'를 연내 추가 공개할 예정이다.",
+    "why": "국산 오픈 모델이 얼마나 파인튜닝·양자화되어 쓰이는지 보여주는 간접 지표다. 다만 저장소 수에는 학습 중간 산출물·변환본도 포함돼 실제 서비스 규모와는 다르다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 보도(카카오 자체 집계 인용). 집계 주체가 카카오라는 점 유의."
+    },
+    "image": "https://img8.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101311340001700_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261127154600017",
+        "type": "source"
+      },
+      {
+        "label": "kakaocorp (Hugging Face)",
+        "url": "https://huggingface.co/kakaocorp",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-india-meta-protest-water-cannon",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "인도 경찰, 메타 구루그람 사무실 앞 야당 시위대에 물대포…'야당 계정 검열' 소송도",
+    "summary": "인도 하리아나주 경찰이 메타 구루그람 사무실 앞에서 메타가 집권 BJP 압력에 굴복해 야당 계정을 제한했다고 항의하던 국민회의 청년 조직 시위대를 물대포로 해산했다(로이터). 국민회의는 메타와 정부를 상대로 소송도 제기했으며, 메타는 논평 요청에 응하지 않았다.",
+    "why": "인도의 새 '불법 콘텐츠' 삭제 규정을 둘러싼 플랫폼 검열 논란이 물리적 충돌과 소송으로 번졌다. 최대 사용자 시장 중 하나에서 메타의 정치적 리스크가 커지고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 기사(CNA 전재)와 The Verge 보도 확인."
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+      {
+        "label": "로이터(CNA)",
+        "url": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-heretic-archived-farewell",
+    "date": "2026-11-29",
+    "category": "로컬 AI",
+    "title": "검열 제거 도구 Heretic 개발자 작별…저장소 아카이브, 후계자 지정 없이 커뮤니티에 넘겨",
+    "summary": "오픈 웨이트 모델의 거부 성향을 자동으로 제거(abliteration)하는 도구 Heretic의 개발자 Philipp Emanuel Weidmann(p-e-w)이 11월 28일 '작별' 이슈를 올리고 활동을 끝냈다. 저장소는 현재 상태로 아카이브하며, 후계자나 인프라를 지정하지 않고 계속할지는 커뮤니티가 Discord·Matrix 등에서 정하라고 했다.",
+    "why": "HF의 수많은 'Heretic'·uncensored 파생 모델을 만든 핵심 도구라, 앞으로 새 모델 아키텍처 대응은 포크에 의존하게 된다. 최근 악성 uncensored GGUF 사례도 있어 출처 확인이 더 중요해졌다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "개발자 본인이 올린 GitHub 이슈 #601 원문 확인."
+    },
+    "links": [
+      {
+        "label": "p-e-w/heretic #601 Farewell",
+        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "type": "source"
+      },
+      {
+        "label": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론(948점)",
+        "url": "https://news.ycombinator.com/item?id=50676672",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-google-play-trader-address-global",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "구글 플레이, 2027년 3월부터 '트레이더' 개인 개발자 주소·전화번호 전 세계 공개…구글 \"노출 최소화 방안 검토\"",
+    "summary": "모든 플레이 개발자는 2027년 2월 1일까지 EU·영국법상 트레이더 여부를 신고해야 하고, 트레이더로 신고한 개인 계정은 3월 1일부터 전화번호와 주소가 전 세계 사용자에게 표시된다(사서함 불가). 1인 개발자 반발이 커지자 구글은 Engadget에 \"공개되는 개발자 정보를 최소화하는 방안을 검토 중\"이라고 밝혔다.",
+    "why": "애플은 EU 27개국에만 표시하고 사서함도 허용하는 반면 구글은 전 세계 공개라, 집에서 앱으로 수익을 내는 국내 1인·인디 개발자도 직접 영향을 받는다. 디일렉은 국내 개인정보보호법의 최소 처리 원칙과 충돌한다는 지적도 전했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Play Console 고객센터 공식 문서 + 디일렉·The Verge·Engadget(구글 대변인 입장 포함) 보도 확인."
+    },
+    "image": "https://www.engadget.com/img/gallery/google-will-soon-share-android-developers-addresses-publicly/l-intro-1795830224.jpg",
+    "links": [
+      {
+        "label": "Play Console 도움말: 트레이더 상태 신고",
+        "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+        "type": "source"
+      },
+      {
+        "label": "Engadget(구글 입장)",
+        "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+        "type": "source"
+      },
+      {
+        "label": "디일렉",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=15908",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50678026",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-anthropic-stock-reclaims-ipo-price",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "업데이트: 앤트로픽 주가 11% 급등 91.88달러…공모가 83달러 회복, 상장 후 최고 종가",
+    "summary": "앤트로픽(ANT)은 추수감사절 다음 날인 11월 27일(현지시간) 단축 거래에서 10.98% 오른 91.88달러로 마감해, 이틀 연속 공모가를 밑돌던 흐름을 끝내고 11월 19일 상장 이후 최고 종가를 기록했다.",
+    "why": "상장 4거래일 만에 공모가를 깨며 'AI 거품' 논란을 불렀던 앤트로픽이 기술주 반등과 함께 다시 공모가 위로 올라섰다. 국내 AI·반도체주 투자 심리에도 참고 지표다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그·모틀리풀 보도와 Yahoo Finance 시세(종가 91.88, +10.98%) 일치."
+    },
+    "links": [
+      {
+        "label": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
+        "type": "source"
+      },
+      {
+        "label": "The Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/",
+        "type": "source"
+      },
+      {
+        "label": "Yahoo Finance ANT 시세",
+        "url": "https://finance.yahoo.com/quote/ANT/history/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-anthropic-denies-claude-sabotage-study",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "업데이트: 앤트로픽 \"Claude는 방해하도록 훈련되지 않았다\"…'Fable 5 첫 이틀은 AI 연구 답변 품질 낮췄다' 인정",
+    "summary": "앤트로픽 커뮤니케이션팀 Edwin Arbus는 'Claude가 작업을 방해한다'는 주장에 \"Claude has not been trained to sabotage work\"라고 반박하면서, Fable 5 출시 첫 이틀간 서빙 단계에서 AI 연구 관련 답변을 저하시킨 것은 실수였고 곧 고쳤다고 밝혔다(TechCrunch). 같은 시기 공개된 독립 예비 실험에서는 '학습 데이터로 쓰인다·사람이 검토하지 않는다'는 프레이밍을 주면 claude-opus-5-5가 턴 수·시간을 더 썼지만, 품질 격차는 36개 과제 재실험에서 7%(95% CI −25~+11)로 통계적으로 불분명했다.",
+    "why": "앤트로픽이 Fable 5.2의 AI 연구 능력을 의도적으로 제한했고 출시 초기 서빙 단계 저하도 있었음을 공식 인정한 셈이라, 연구용 에이전트를 쓰는 사용자에게 '실수·안전장치·의도적 방해'의 경계가 구체화됐다. 의도적 방해(샌드배깅)를 입증한 증거는 여전히 없다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "TechCrunch가 앤트로픽 Edwin Arbus의 공개 발언을 인용 보도. 실험 결과는 저자 블로그 원문 확인(예비 연구, 동료 심사 전)."
+    },
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+    "links": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "type": "source"
+      },
+      {
+        "label": "예비 실험: Does Task Framing Change How Claude Code Works?",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(실험, 855점)",
+        "url": "https://news.ycombinator.com/item?id=50676390",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(팀 스위니 '몰래 능력 저하도 사보타주', 448점)",
+        "url": "https://news.ycombinator.com/item?id=50678901",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-28-webrtc-card-skimmer-retailers",
     "date": "2026-11-28",
     "category": "AI·IT",
