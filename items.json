@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-11-29-wapo-iran-starlink-attacks",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "[보도] WP \"이란, 미군 공격에 스타링크 무단 사용…머스크 격노\"",
+    "summary": "워싱턴포스트는 소식통을 인용해 미국·이스라엘의 이란 공습이 시작된 3월 첫 주, 스페이스X 팀이 이란의 스타링크 무단 사용 2건을 확인했고 머스크가 격분했다고 보도했다. 여름 국방장관실에 올라간 기밀 전황 보고에 이란이 지휘통제와 자폭 드론 운용에 스타링크를 썼다는 내용이 있었다고 전했으며, 미군이 군용 버전 스타실드에서 지상 작전용 저가 요금제로 단방향 드론을 운용한 사실도 함께 보도했다.",
+    "why": "상용 위성 인터넷이 적국 군사 작전에 쓰일 수 있다는 점에서 단말 판매·재판매 통제와 서비스 사업자 책임 논란이 커질 수 있다. 3월 1일 쿠웨이트 슈아이바항 미군 6명 사망 공격에 스타링크가 쓰였는지는 WP도 확인하지 못했고, 국방부 대변인은 해당 보고를 알지 못한다고 했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "워싱턴포스트 단독 보도(익명 소식통). CNBC(로이터)·예루살렘포스트·전자신문 인용 보도 확인. 스페이스X·국방부는 사실 확인 안 함."
+    },
+    "image": "https://image.cnbcfm.com/api/v1/image/108247979-1767604279292-gettyimages-2224911086-raa-starlink250719_np4C3.jpeg?v=1779316795&w=1920&h=1080",
+    "links": [
+      {
+        "label": "워싱턴포스트",
+        "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261129000037",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-sw-week-2026",
+    "date": "2026-11-29",
+    "category": "한국 IT",
+    "title": "'2026 소프트웨어 주간' 30일 개막…코엑스 'AI×소프트웨이브' 300개사, 2027 SW 산업전망",
+    "summary": "과기정통부가 11월 30일~12월 4일 코엑스·엘타워 등에서 '2026 소프트웨어 주간'을 연다. 13개 행사에 약 2만5천 명 참석이 예상되며, 30일 SW 산업인의 날(정부포상 44점), 12월 1일 에이전틱 AI 시대를 다루는 '2027 소프트웨어 산업전망 콘퍼런스', 2~4일 약 300개사가 참가하는 'AI × 소프트웨이브 2026' 전시가 열린다.",
+    "why": "국내 SW·AI 기업들의 연말 신제품·전략 발표가 이번 주에 몰린다. 2027 산업전망 콘퍼런스에서 정부·업계의 에이전틱 AI 대응 방향을 확인할 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(과기정통부 발표) 확인."
+    },
+    "image": "https://img4.yna.co.kr/etc/inner/KR/2026/11/27/AKR20261127152000017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261127152000017",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-sk-k-ai-alliance-100",
     "date": "2026-11-29",
     "category": "한국 IT",
@@ -70,6 +120,110 @@
       {
         "label": "아이뉴스24",
         "url": "https://www.inews24.com/view/2031556",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-rokid-open-day-seoul",
+    "date": "2026-11-29",
+    "category": "한국 IT",
+    "title": "中 AI 안경 로키드, 서울 첫 오픈데이…내년 4월 실시간 번역 등 유료 구독 도입",
+    "summary": "로키드 한국 총판 크레비티가 29일 서울에서 '로키드 오픈데이'를 열었다. 로키드는 개발자 5만4천여 명, 에이전트 스토어 500개 이상, 제미나이·챗GPT 등 복수 모델 지원을 내세웠고, 기본 AI 질의응답은 무료로 두되 2027년 4월 1일부터 실시간 번역 등 일부 클라우드 기능에 유료 구독을 도입한다고 밝혔다. 시각장애인 보행 보조 파일럿에선 독립 이동률이 32%→78%로 올랐다는 발표도 나왔다.",
+    "why": "국내 AI 안경 시장이 커지는 가운데 '기기 판매+AI 구독' 모델이 들어온다. AI 안경 시험 부정행위 질문에 로키드는 '사용자 귀책'이라 답했고, 시험장 전파 차단 허용 등 제도 대응 주장도 나왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 현장 취재 기사 확인(수치는 회사·파트너 발표)."
+    },
+    "image": "https://img3.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129041600017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261129041600017",
+        "type": "source"
+      },
+      {
+        "label": "Rokid 한국 공식스토어",
+        "url": "https://kr.rokid.com/rokid-ai-glasses",
+        "type": "buy"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-qdir-desktopok-supply-chain",
+    "date": "2026-11-29",
+    "category": "한국 IT",
+    "title": "큐디르·데스크톱OK 공식 설치 파일 변조…업데이트만 해도 파이썬 RAT 설치(안랩 ASEC)",
+    "summary": "안랩 ASEC은 윈도 무료 유틸리티 큐디르(Q-Dir) 12.83~12.85와 데스크톱OK 12.82·12.85 설치 파일이 개발사 소프트웨어오케이 공식 페이지에서 변조돼 배포된 사실을 27일 확인했다고 밝혔다. 정상 프로그램을 먼저 띄운 뒤 7-Zip·파이썬 환경·원격 접근 트로이목마(RAT)를 내려받으며, RAT는 엣지로 위장한 예약 작업으로 상주하고 V3·알약 등 1,206개 보안제품 목록으로 설치된 백신을 식별해 명령 서버에 보낸다.",
+    "why": "공식 사이트·자동 업데이트 경로라 사용자가 알아채기 어렵고, 재설치만으로는 RAT가 지워지지 않을 수 있다. 해당 기간 설치·업데이트했다면 공식 해시값 대조, 의심 파이썬 환경·예약 작업 점검, 백신 전체 검사가 권고됐다. 변조 경로·유포 기간·피해 규모·배후는 미확인(코드에 중국어 흔적).",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea(안랩 ASEC 분석 인용) + BleepingComputer 독립 보도 확인."
+    },
+    "image": "https://image.zdnet.co.kr/2026/11/29/fdc8445eb729bd31512489ee234929c1.jpg",
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261129155152",
+        "type": "source"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-omlx-0-8-5-dev1-ernie",
+    "date": "2026-11-29",
+    "category": "로컬 AI",
+    "title": "oMLX 0.8.5.dev1: 맥에서 ERNIE 5.5 Flash Preview 변환 없이 실행(M5 Ultra 디코드 76 tok/s)·Inkling 2 Mini 동시 요청 30%↑",
+    "summary": "개발 버전 oMLX 0.8.5.dev1이 바이두 ERNIE 5.5 Flash Preview의 FP4·FP8 공식 가중치를 변환 없이 돌리고 DSpark 드래프트 헤드로 MTP 추측 디코딩을 지원한다. M5 Ultra FP4 기준 4K 프롬프트 프리필 2,201·디코드 76.1 tok/s, 128K에선 1,951·60.3 tok/s였다. Inkling 2 Mini는 98K 요청 2개 동시 디코드 합계가 75.5→97.8 tok/s(+30%, M3 Ultra)로 빨라졌다.",
+    "why": "280B급 MoE 오픈 웨이트를 고용량 맥에서 바로 써볼 수 있다. 256GB 맥 워치독 패닉, 긴 프롬프트 거부 등 버그도 고쳤다. 개발 릴리스라 안정판은 0.8.4이며, ERNIE는 채팅 템플릿이 코드라 Trust Remote Code를 켜야 한다(수치는 프로젝트 자체 측정).",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트(2026-11-28 13:27 UTC) 원문 확인."
+    },
+    "links": [
+      {
+        "label": "oMLX v0.8.5.dev1 릴리스",
+        "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1",
+        "type": "source"
+      },
+      {
+        "label": "jundot/omlx",
+        "url": "https://github.com/jundot/omlx",
+        "type": "github"
+      },
+      {
+        "label": "baidu/ERNIE-5.5-Flash-Preview",
+        "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-minimax-reverse-engineering-eval",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "미니맥스 \"내부 모델이 폐쇄형 바이너리 분석 SW를 Rust 200만 줄로 재구현\"…VMProtect·Themida 샘플 90%+ 복원, 공개판엔 능력 제한 검토",
+    "summary": "미니맥스는 11월 28일 연구 글에서 미공개 내부 최상위 모델이 격리 환경에서 Ghidra·GDB 등만 받아 서브에이전트 세션 2,000개를 돌려 이름을 밝히지 않은 유명 바이너리 분석 소프트웨어의 주요 기능을 Rust 약 200만 줄로 재구현했고, 재컴파일한 핵심 공유 라이브러리가 원본과 바이너리 수준 인터페이스 호환됐다고 밝혔다. 가상화·난독화 샘플 100개에선 1회 자율 복원 70%, 검증기 피드백 8회 샘플링 시 94%, VMProtect 3.x·Themida 그룹은 90% 이상을 복원했다고 했다.",
+    "why": "'폐쇄 소스+정적 난독화'로 클라이언트 로직을 지킨다는 소프트웨어 보호의 전제가 흔들린다는 경고다. 미니맥스는 산출물을 모두 폐기했고 공개 배포 모델에서는 엔드투엔드 소프트웨어 복제 능력을 제한·제거하는 방안을 신중히 검토 중이라고 밝혔다(수치는 회사 자체 평가).",
+    "verification": {
+      "status": "확인됨",
+      "note": "미니맥스 공식 블로그(2026-11-28) 원문 확인 + Sulat·EET China 등 보도. 대상 소프트웨어명은 비공개, 외부 검증 없음."
+    },
+    "image": "https://filecdn.minimax.chat/public/minimax-cover-20261126-a6f9cb6c.png?x-oss-process=image/format,webp",
+    "links": [
+      {
+        "label": "MiniMax Research 블로그",
+        "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+        "type": "source"
+      },
+      {
+        "label": "Sulat 보도",
+        "url": "https://news.sulat.com/2026/11/29/minimax-reverse-engineering/",
         "type": "source"
       }
     ]
@@ -316,6 +470,30 @@
       {
         "label": "BBC",
         "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-cirg-cryptography-incident-review-group",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "업데이트: 보네·그린 등 암호학자 21명 '암호 사고 검토 그룹(CIRG)' 공개…\"곧 성명\" 예고",
+    "summary": "댄 보네(스탠퍼드), 매슈 그린(존스홉킨스), 비노드 바이쿤타나탄(MIT), 크리스 파이커트(미시간) 등 21명이 참여한 'Cryptography Incident Review Group' 사이트가 공개됐다. 암호 해독 성과를 검토하고, 깨진 암호를 어떻게 공개할지·영향받는 쪽과 어떻게 소통할지·암호 회복력을 어떻게 계획할지 자문한다고 밝혔으며, 성명 란에는 '곧 나올 성명(Forthcoming statement)'만 올라 있다.",
+    "why": "'AI 랩 암호 해독 돌파구' 소문(아론슨 \"이론적 돌파구 곧 발표\")이 도는 와중에 대표 암호학자들이 공개 절차를 자문할 창구를 내놨다. 다만 CIRG는 특정 결과나 AI 랩과의 연관을 언급하지 않았고, 소문 자체는 여전히 미확인이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "cirg.org 공식 사이트 원문 확인(멤버 21명·역할) + TechNewsReel 보도·HN 토론. 소문과의 직접 연관은 확인되지 않음."
+    },
+    "links": [
+      {
+        "label": "CIRG 공식 사이트",
+        "url": "https://cirg.org/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50683945",
         "type": "source"
       }
     ]
