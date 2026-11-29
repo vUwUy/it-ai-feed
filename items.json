@@ -361,6 +361,31 @@
     ]
   },
   {
+    "id": "2026-11-29-jagex-runescape-unauthorized-access",
+    "date": "2026-11-29",
+    "category": "AI·IT",
+    "title": "RuneScape 개발사 Jagex 시스템 무단 접근…로그인 서버 중단, 전체 인증 토큰 초기화",
+    "summary": "Jagex가 11/28 일부 시스템 무단 접근을 탐지해 로그인 서버를 예방 차원에서 내렸고, 이메일 주소·해시된 비밀번호·인증기(authenticator) 토큰 정보가 접근됐을 가능성이 있다고 밝혔다. 모든 인증 토큰을 초기화했으며 게임 정보·결제 정보 노출 정황은 초기 조사상 없다고 했다. 로그인은 복구됐다.",
+    "why": "RuneScape·Old School RuneScape 전 계정에 영향을 주는 조치(인증 토큰 전면 초기화)라 피싱·크리덴셜 스터핑 위험이 커진다. 계정이 있다면 비밀번호(재사용한 곳 포함) 변경과 Google Authenticator 등 MFA 재설정이 필요하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Jagex 공식 공지(RuneScape 뉴스) + iSec News·Output Lag 등 보도 교차 확인"
+    },
+    "image": "https://cdn.runescape.com/assets/img/external/news/2021/08/smithing-header.png?1",
+    "links": [
+      {
+        "label": "Jagex 공식 공지",
+        "url": "https://secure.runescape.com/m=news/november-28-downtime",
+        "type": "source"
+      },
+      {
+        "label": "iSec News",
+        "url": "https://www.isec.news/2026/11/29/jagex-unauthorized-access-account-data/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-india-meta-protest-water-cannon",
     "date": "2026-11-29",
     "category": "AI·IT",
