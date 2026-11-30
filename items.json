@@ -397,6 +397,36 @@
     ]
   },
   {
+    "id": "2026-11-30-kt-skylife-krx-hacking",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "KT스카이라이프 고객 정보 7만여 건·한국거래소 상장공시시스템 138명 정보 유출",
+    "summary": "KT스카이라이프는 11월 27일 업무시스템에 외부 비인가 접근이 있어 고객관리번호·휴대전화번호 약 7만여 건과 일부 고객의 마스킹된 성명·주소 약 50여 건이 유출됐다고 30일 밝혔다(홈페이지에서 유출 여부 조회 가능). 한국거래소도 27일께 상장공시시스템에 악성코드가 삽입돼 공시담당자 138명의 이름·회사 전화번호가 유출됐다고 공지했다.",
+    "why": "인터넷우체국·과학기술인공제회에 이어 방송통신·자본시장 핵심기관까지 같은 주에 잇따라 뚫려, 연합뉴스가 'AI 에이전트 활용 추정'으로 전한 금융권 해킹 확산 흐름이 이어지고 있습니다. 스카이라이프 고객은 표적 피싱 문자·전화에 주의가 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "스카이라이프 공식 공지 + 전자신문·서울경제·뉴시스, 한국거래소 홈페이지 공지 인용 연합뉴스"
+    },
+    "image": "https://img.etnews.com/news/article/2026/11/30/news-p.v1.20261130.4083ed2c8d6c43649fdb8571cadc0c6d_P1.png",
+    "links": [
+      {
+        "label": "스카이라이프 공지",
+        "url": "https://www.skylife.co.kr/center/notice?id=3345",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261130000184",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(거래소)",
+        "url": "https://www.yna.co.kr/view/AKR20261130045652008",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-kt-mideum-k-3-0-pro",
     "date": "2026-11-30",
     "category": "한국 IT",
@@ -416,6 +446,31 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261130042600017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-itc-galaxy-s25-import-ban",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "美 ITC, 맥셀 카메라 특허 침해로 갤럭시 S25 시리즈 수입금지·판매중지 명령",
+    "summary": "미국 ITC가 맥셀 특허 5건 중 1건(US 11,490,004) 침해를 인정해 갤럭시 S25·S25+·S25 울트라와 일부 태블릿에 수입금지·판매중지 명령을 내렸습니다. 11월 25일 시작된 60일 대통령 검토 기간에는 판매가 계속 가능하며, 이미 판매된 기기와 카메라를 재설계한 모델은 제외됩니다.",
+    "why": "삼성 주력 플래그십의 미국 판매에 직접 영향을 주는 결정입니다. 대통령이 ITC 판정을 뒤집는 일은 드물어(안드로이드 폴리스), 재설계나 맥셀과의 합의 여부가 관건입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Android Police(블룸버그 로 인용)·글로벌이코노믹 등 복수 보도, ITC 공고 기반"
+    },
+    "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/02/samsung-galaxy-s25-rear-geometric.jpg?w=1600&h=900&fit=crop",
+    "links": [
+      {
+        "label": "Android Police",
+        "url": "https://www.androidpolice.com/samsung-galaxy-s25-ultra-could-be-banned-us-over-camera-patent-infringement/",
+        "type": "source"
+      },
+      {
+        "label": "글로벌이코노믹",
+        "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261128151024355fbbec65dfb_1",
         "type": "source"
       }
     ]
