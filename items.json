@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-11-30-update-mit-lattice-anthropic-panel-renamed",
+    "date": "2026-11-30",
+    "category": "AI·IT",
+    "title": "업데이트: MIT 래티스 워크숍 'Understanding the Anthropic results' 세션명 'Discussion'으로 변경…앤트로픽 공식 발표는 없음",
+    "summary": "MIT CSAIL 초청제 워크숍 'Lattice Frontier'(11/16~17) 프로그램의 'Understanding the Anthropic results' 세션 제목이 11/29 'Discussion'으로 바뀐 사실이 알려지며 '앤트로픽 이론 암호해독 돌파구' 주장이 확산됐다. MACCUS는 11/29 저녁(미 동부) 기준 앤트로픽이 아무것도 발표하지 않았다고 전했다.",
+    "why": "앞서 전한 CIRG 결성 소문에 특정 랩 이름이 붙은 것으로, 실제 결과가 공개되면 격자 기반 PQC 전반에 파장이 클 수 있어 공식 발표를 지켜볼 필요가 있다.",
+    "verification": {
+      "status": "미확인",
+      "note": "워크숍 공식 페이지·MACCUS 보도·CyberScoop(Techmeme) 확인. 돌파구의 실체는 앤트로픽·CIRG 공식 발표 전까지 미확인. 앤트로픽의 마지막 공식 암호해독 발표는 7월 HAWK·축소 라운드 AES 결과."
+    },
+    "image": "https://maccus.fr/wp-content/uploads/2026/11/featured-cirg-cryptography-anthropic-en.jpg",
+    "links": [
+      {
+        "label": "MACCUS",
+        "url": "https://maccus.fr/en/cryptography-incident-review-group/",
+        "type": "source"
+      },
+      {
+        "label": "Lattice Frontier 워크숍",
+        "url": "https://latticefrontier.org/",
+        "type": "source"
+      },
+      {
+        "label": "앤트로픽 7월 암호해독 연구",
+        "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50691466",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-uk-commons-anthropic-metr-unredacted",
     "date": "2026-11-30",
     "category": "AI·IT",
@@ -44,6 +79,31 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261130000007",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-trojanmaxxing-vlm-backdoor-weight-space",
+    "date": "2026-11-30",
+    "category": "AI·IT",
+    "title": "TrojanMaxxing: AI 에이전트가 가중치를 직접 고쳐 VLM에 백도어 심기(학습 없이)",
+    "summary": "퍼듀대·스토니브룩대 연구진은 Claude Opus 5.5·Mythos 5.2 에이전트가 VLM 가중치를 살펴 표적 편집하고 눈에 띄지 않는 시각 트리거를 함께 설계해, 최적화·학습 없이 백도어를 심는 방법을 arXiv에 공개했다. 콘텐츠 검열 과제에서 93~100%, OCR에서 78~100% 공격 성공률을 보고했다.",
+    "why": "출처가 불분명한 오픈 웨이트 모델이나 파인튜닝본을 내려받아 쓸 때의 공급망 위험이 커졌다는 뜻이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "arXiv 2611.27425 원문 확인. HN 200점대 토론."
+    },
+    "image": "https://arxiv.org/abs/2611.27425v1/figures/cover.png",
+    "links": [
+      {
+        "label": "arXiv 2611.27425",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50689903",
         "type": "source"
       }
     ]
@@ -177,6 +237,70 @@
     ]
   },
   {
+    "id": "2026-11-30-nvidia-gaming-gpu-supply-cut-q4-rumor",
+    "date": "2026-11-30",
+    "category": "AI·IT",
+    "title": "[보도] 엔비디아, 4분기 게이밍 GPU 공급 20~30% 추가 축소 통보설",
+    "summary": "중국 유통 포럼 Board Channels를 인용한 VideoCardz 보도에 따르면 엔비디아가 보드 파트너에 2026년 11월~2027년 1월(회계 4분기) 게이밍 GPU 배정을 20~30% 줄인다고 알렸다. 어떤 RTX 모델이 해당하는지, 중국 밖에도 적용되는지는 밝혀지지 않았다.",
+    "why": "이미 RTX 50 재고 부족과 가격 인상이 보고된 상황이라 연말 그래픽카드·로컬 AI용 GPU 가격에 영향을 줄 수 있다.",
+    "verification": {
+      "status": "미확인",
+      "note": "VideoCardz(루머 태그)·TechRadar·PC Guide 보도. 엔비디아 공식 확인 없음."
+    },
+    "image": "https://cdn.videocardz.com/1/2026/02/NVIDIA-JENSEN-BLACKWELL-290x200.jpg",
+    "links": [
+      {
+        "label": "VideoCardz",
+        "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+        "type": "source"
+      },
+      {
+        "label": "TechRadar",
+        "url": "https://www.techradar.com/computing/gpu/rumor-suggests-nvidia-will-cut-gpu-supply-by-20-percent-to-30-percent-over-the-next-few-months-so-if-you-dont-buy-soon-prices-could-get-even-scarier",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-naver-cloud-ai-factory-gw-2030",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "네이버클라우드, AI 팩토리 2027년 상반기 55MW→2028년 200MW→2030년 GW급 계획",
+    "summary": "네이버클라우드는 'AI 팩토리 기술' 라운드테이블에서 2027년 상반기 55MW 가동, 2028년 200MW, 2030년 GW급으로 AI 팩토리 용량을 늘리고 신규 서버실에 직접액체냉각(DLC)을 기본 적용한다고 밝혔다. 서버실 냉각 조건을 제안하는 AI DCIM 에이전트도 개발했다.",
+    "why": "국내 최대 규모 자체 AI 인프라 로드맵을 단계별 수치로 처음 구체화했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아이뉴스24(네이트 전재) 보도, 회사 발표 인용."
+    },
+    "links": [
+      {
+        "label": "아이뉴스24(네이트)",
+        "url": "https://news.nate.com/view/20261130n03912",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-moleg-law-info-mcp-markdown",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "법제처, 국가법령정보센터 MCP·마크다운 제공…챗GPT·클로드가 법령 직접 조회",
+    "summary": "법제처는 30일부터 국가법령정보센터(법령·판례·해석례 등 약 777만 건)를 생성형 AI와 잇는 MCP를 제공하고 HTML·XML에 더해 마크다운 형식으로도 법령정보를 개방한다. 내년 7월에는 누구나 쓸 수 있는 생성형 AI 법령검색 서비스를 열 예정이다.",
+    "why": "공공 법령 데이터를 AI 에이전트가 바로 쓸 수 있게 돼 리걸테크와 개인 AI 활용의 정확도를 높일 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "파이낸셜뉴스(뉴스1) 보도, 법제처 발표 인용."
+    },
+    "image": "https://image.fnnews.com/resource/media/image/2026/11/30/202611301120297760_e.jpg",
+    "links": [
+      {
+        "label": "파이낸셜뉴스(뉴스1)",
+        "url": "https://www.fnnews.com/news/202611301120475415",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-moeru-verre-26b-a3b",
     "date": "2026-11-30",
     "category": "로컬 AI",
@@ -214,6 +338,89 @@
     ]
   },
   {
+    "id": "2026-11-30-looped-qwen3-8-27b-recurrent-depth",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "Looped Qwen3.8-27B: 고정된 모델에 240MB 루프 어댑터로 재귀 깊이 추가(MIT)",
+    "summary": "제이슨 타이터스가 Qwen3.8-27B를 고정한 채 24~39층을 62.8M 파라미터 게이트 어댑터로 감싸 토큰당 1~3회 반복하게 한 'Looped Qwen3.8-27B'를 공개했다. LiveCodeBench v6에서 +6.3~+22.5점, 사고 토큰 50~90% 감소, 1.76비트 Bonsai 변형이 12.5GB RAM에서 8비트·BF16 비루프판을 앞섰다고 주장한다.",
+    "why": "재학습 없이 작은 어댑터로 로컬 모델의 추론 깊이를 늘리는 방식이라 맥·소비자 GPU 사용자에게 실험 가치가 있다. 수치는 개발자 자체 측정.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드·개발자 블로그·GitHub 확인. 벤치마크는 개발자 자체 평가(독립 검증 없음). r/LocalLLaMA에서 화제."
+    },
+    "image": "https://blog.tiltastech.com/projects/looped-qwen38-recurrent-depth/01_hero_benchmark_comparison.png",
+    "specs": {
+      "params": "27B + 어댑터 62.8M",
+      "license": "MIT",
+      "memory": "24GB+ 맥 권장(1.76비트 12.5GB)"
+    },
+    "links": [
+      {
+        "label": "개발자 블로그",
+        "url": "https://blog.tiltastech.com/projects/looped-qwen38-recurrent-depth/",
+        "type": "source"
+      },
+      {
+        "label": "sliderforthewin/Looped-Qwen3.8-27B",
+        "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+        "type": "huggingface"
+      },
+      {
+        "label": "jasontitus/loopedqwen",
+        "url": "https://github.com/jasontitus/loopedqwen",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-llamacpp-b12855-anthropic-timings",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "llama.cpp b12855: Anthropic 호환 /v1/messages 응답에 timings 추가",
+    "summary": "llama.cpp 서버가 Anthropic 호환 /v1/messages의 비스트리밍 응답과 스트림 마지막 message_delta에 timings 객체를 넣도록 바뀌었다(PR #30244). llama-swap 같은 클라이언트가 이 경로에서도 프롬프트·생성 속도를 표시할 수 있다.",
+    "why": "클로드 코드 등 Anthropic API 형식 클라이언트로 로컬 모델을 돌릴 때 속도 측정이 가능해진다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트 확인."
+    },
+    "links": [
+      {
+        "label": "b12855 릴리스 노트",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+        "type": "source"
+      },
+      {
+        "label": "ggml-org/llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-kt-mideum-k-3-0-pro",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "KT, '믿:음 K 3.0 프로' 공개…120B/12B 활성, B200 한 장 구동",
+    "summary": "KT는 추론·코딩·업무 자동화를 강화한 '믿:음 K 3.0 프로'를 공개했다. 전체 1,200억(120B) 매개변수 중 추론 시 약 120억(12B)만 활성화해 엔비디아 B200 한 장으로 구동할 수 있고, AAII v5 3개 영역에서 엔비디아 동급 모델을 앞섰다고 회사는 밝혔다.",
+    "why": "국내 통신사 모델이 에이전틱 업무 자동화와 단일 GPU 효율을 앞세워 '에이전틱 온'·'토큰팩토리' 등 기업 AX 사업과 연결된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(KT 발표) 확인. 성능 수치는 회사 주장. 가중치 공개 여부는 기사에 언급 없음."
+    },
+    "image": "https://img4.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130042600017_01_i_P4.jpg",
+    "specs": {
+      "params": "120B (활성 12B)",
+      "compute": "B200 1장"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261130042600017",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-deepmind-kavukcuoglu-rsi-gemini",
     "date": "2026-11-30",
     "category": "AI·IT",
@@ -238,6 +445,31 @@
       {
         "label": "Techmeme",
         "url": "https://techmeme.com/261129/p2",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-coupang-ai-agent-prior-approval",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "쿠팡, 12월 4일부터 외부 AI 에이전트·봇 접속에 사전 서면 승인 의무화",
+    "summary": "쿠팡은 AI 이용정책을 개정해 12/4부터 AI 에이전트·봇·크롤러 등 자동화 수단으로 쿠팡과 계열사 서비스에 접속하려면 사전 서면 승인이나 별도로 허용된 방식을 쓰도록 했다. 상품 정보 수집·주문·결제뿐 아니라 접속 단계부터 제한하고 접근 통제 우회·신원 은닉도 금지했다.",
+    "why": "'피클' 같은 대리 쇼핑 AI 에이전트가 국내 최대 이커머스에서 사실상 막히는 것으로, 플랫폼과 AI 사업자 간 고객 접점 주도권 다툼이 본격화했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 + 전자신문 보도 확인(쿠팡 관계자 입장 포함)."
+    },
+    "image": "https://img9.yna.co.kr/photo/yna/YH/2026/10/09/PYH2026100904570001300_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261130074900030",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261130000224",
         "type": "source"
       }
     ]
@@ -5422,6 +5654,31 @@
       {
         "label": "구글 블로그",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-expressvpn-2-billion-credentials-exposed",
+    "date": "2026-11-24",
+    "category": "AI·IT",
+    "title": "공개 DB서 자격증명 약 20억 건 노출(제레마이아 파울러, 인포스틸러 로그 추정)",
+    "summary": "보안 연구자 제레마이아 파울러가 비밀번호·암호화 없이 공개된 DB에서 이메일·로그인명·비밀번호·쿠키·세션 토큰 등 약 20억 건의 자격증명을 발견했다고 ExpressVPN이 11/24 공개했다. 중복이 섞여 있을 수 있어 피해자 수가 20억 명이라는 뜻은 아니다.",
+    "why": "세션 토큰·쿠키까지 들어 있어 비밀번호 변경만으로는 막기 어려운 계정 탈취 위험이 있다. 주말 HN에서 200점 넘게 받으며 다시 주목받았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ExpressVPN 원 보고서 + Malwarebytes·Cybernews 보도 확인."
+    },
+    "image": "https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2026/11/nearly_2_billion_credentials_exposed_in_a_publicly_accessible_database.jpg",
+    "links": [
+      {
+        "label": "ExpressVPN 보고서",
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "type": "source"
+      },
+      {
+        "label": "Malwarebytes",
+        "url": "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
         "type": "source"
       }
     ]
