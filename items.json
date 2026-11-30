@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-11-30-wrtn-service-shutdown-report",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "[보도] 뤼튼, 범용 생성형 AI '뤼튼' 내년 1월 1일 종료 방침…'크랙' 중심 재편(회사 \"미확정\")",
+    "summary": "전자신문은 뤼튼테크놀로지스가 2027년 1월 1일부터 '뤼튼'의 채팅 등 주요 기능을 종료하기로 내부 방침을 정하고 곧 이용자 공지에 나설 예정이라고 단독 보도했다. 회사 관계자는 \"종료 여부는 아직 확정되지 않았다\"고 밝혔다.",
+    "why": "무료 생성형 AI로 성장해 올해 8월 1,000억원 시리즈C로 유니콘이 된 국내 대표 AI 스타트업이 범용 AI를 접고 AI 캐릭터 채팅(크랙·OOC)에 집중한다는 의미다. 매출은 2024년 31억원→지난해 471억원, 올해 2,000억원 이상 전망(회사)이며, 대화 기록 열람·내보내기 등 이용자 데이터 처리가 쟁점이다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 1곳 보도, 회사는 '미확정' 입장. 공식 공지 확인 전."
+    },
+    "image": "https://img.etnews.com/news/article/2024/03/26/news-p.v1.20240326.f299c651040b4a579ff04d7e592a7b9d_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문(단독)",
+        "url": "https://www.etnews.com/20261130000398",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-update-mit-lattice-anthropic-panel-renamed",
     "date": "2026-11-30",
     "category": "AI·IT",
@@ -184,6 +204,50 @@
         "label": "데이터셋",
         "url": "https://huggingface.co/datasets/robbyant/LingBot-Navi",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-qwen-audio-jev",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "알리바바 QwenAudio 'Qwen-Audio-Jev' 공개…텍스트 생성 없이 한 번의 추론으로 판정·점수 출력",
+    "summary": "알리바바 QwenAudio 팀이 오디오와 질문을 받아 전용 결정 헤드로 선택(Choice)·참거짓 확률(Noul)·점수(Score)를 한 번의 순전파로 내놓는 오디오 모델을 공개했다. Base는 Qwen3.5-35B-A3B MoE(활성 약 3B)+오디오 인코더 약 636M, Tiny는 Qwen3.5-0.8B+약 160M으로 160ms 단위 스트리밍 판정을 지원한다.",
+    "why": "자유 텍스트 생성·파싱 없이 화자 검증·음성 품질 평가·발화 종료 감지 등을 빠르게 처리할 수 있어 대량 오디오 선별·음성 에이전트 파이프라인에 쓸모가 있다. 공식 데모 기준 MMAU 79.23%(Base), VoxCeleb1-O 94.20%. 가중치는 CC BY-NC-SA 4.0(비상업)이고 코드는 MIT다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "QwenAudio 공식 GitHub(가중치 링크가 HF goodwin71 저장소를 가리킴)·데모 페이지·arXiv 기술 보고서 + 펑황왕 등 중국 매체 보도."
+    },
+    "specs": {
+      "params": "Base: 35B 총/약 3B 활성 + 인코더 ~636M · Tiny: 0.8B + 인코더 ~160M",
+      "license": "가중치 CC BY-NC-SA 4.0 · 코드 MIT",
+      "modality": "오디오 → 판정/확률/점수"
+    },
+    "links": [
+      {
+        "label": "QwenAudio/Qwen-Audio-Jev",
+        "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+        "type": "github"
+      },
+      {
+        "label": "Qwen-Audio-Jev-Base",
+        "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base",
+        "type": "huggingface"
+      },
+      {
+        "label": "Qwen-Audio-Jev-Tiny",
+        "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny",
+        "type": "huggingface"
+      },
+      {
+        "label": "데모 페이지",
+        "url": "https://qwenaudio.github.io/qwen-audio-jev/",
+        "type": "source"
+      },
+      {
+        "label": "기술 보고서(arXiv)",
+        "url": "https://arxiv.org/abs/2610.21614",
+        "type": "source"
       }
     ]
   },
@@ -373,6 +437,30 @@
     ]
   },
   {
+    "id": "2026-11-30-llamacpp-b12857-vulkan-fa-fold",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "llama.cpp b12857: Vulkan 플래시 어텐션 '토큰·GQA 헤드 폴딩'(옵트인)…AMD에서 추측 디코딩·배치 디코드 가속",
+    "summary": "llama.cpp b12857이 Vulkan coopmat1 플래시 어텐션에서 여러 쿼리 토큰과 GQA 헤드를 한 타일로 묶어 K/V 읽기를 공유하는 기능을 넣었다(환경변수 GGML_VK_FA_QTOK_FOLD=1로 켬). PR 작성자 측정(Radeon PRO W7800)으로 Qwen3.8-27B Q8_0 MTP 추측 디코딩 스텝이 74.55→70.29ms(−5.71%), Llama-3.1-8B 배치 디코드 처리량은 2/4/8개 시퀀스에서 9.8%/37.2%/14.1% 늘었다.",
+    "why": "AMD 등 Vulkan 백엔드로 로컬 모델을 돌리는 사용자가 추측 디코딩·동시 요청에서 이득을 볼 수 있다. 기본값은 꺼져 있고, split-K 수가 바뀌면 출력이 달라질 수 있다고 명시돼 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 b12857 + PR #30190 본문(벤치마크는 작성자 측정)."
+    },
+    "links": [
+      {
+        "label": "llama.cpp b12857",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+        "type": "source"
+      },
+      {
+        "label": "PR #30190",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/30190",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-llamacpp-b12855-anthropic-timings",
     "date": "2026-11-30",
     "category": "로컬 AI",
@@ -451,6 +539,56 @@
     ]
   },
   {
+    "id": "2026-11-30-kospi-6pct-rebound-5221",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "업데이트: 코스피 6.21% 급등 5,221.17 마감…외국인 2.88조 순매수, 삼성전자 7%·SK하이닉스 11%대↑",
+    "summary": "30일 코스피가 305.49포인트(6.21%) 오른 5,221.17로 마감해 4거래일 만에 5,000선을 되찾았다. 외국인이 2조8,791억원을 순매수(8월 14일 이후 최대)했고, 삼성전자는 7.04% 오른 19만1,700원, SK하이닉스는 11%대 상승했다.",
+    "why": "지난주 미국 필라델피아 반도체지수 4.69% 상승 등 AI 투자심리 개선과 증안펀드 확대 대책이 겹친 결과로, 최근 AI 거품론에 흔들린 국내 반도체주의 변동성이 여전히 크다는 점을 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 마감 기사 + 뉴스핌 마감시황 수치 일치."
+    },
+    "image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017880001300_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261130033251008",
+        "type": "source"
+      },
+      {
+        "label": "뉴스핌",
+        "url": "https://newspim.com/news/view/20261130001050",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-kofia-hacking-16-leaked",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "업데이트: 거래소 이어 금융투자협회도 해킹…'AI 활용' 공격에 회원사 담당자 16명 정보 유출",
+    "summary": "금융투자협회가 11월 27일부터 주말 사이 AI가 활용된 외부 해킹을 확인해 금융감독원에 보고했고, 회원사 업무관리시스템에서 담당자 16명의 이름·휴대전화·이메일·회사 전화번호가 유출됐다. 주민등록번호·비밀번호는 포함되지 않았으며 금융보안원 통보 후 10분 안에 차단했다고 한다.",
+    "why": "한국거래소 상장공시시스템(138명) 사고와 수법이 비슷하고, 증권사·운용사에 이어 자본시장 핵심 유관기관까지 피해가 번지고 있다. 동일 공격 주체 여부는 확인되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·뉴시스·전자신문·한국경제 등 복수 매체 보도."
+    },
+    "image": "https://img.etnews.com/news/article/2026/11/18/news-p.v1.20261118.553c01e2505242989312629795ff4151_P1.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261130075951008",
+        "type": "source"
+      },
+      {
+        "label": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261130_0003889233",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-itc-galaxy-s25-import-ban",
     "date": "2026-11-30",
     "category": "한국 IT",
@@ -471,6 +609,50 @@
       {
         "label": "글로벌이코노믹",
         "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261128151024355fbbec65dfb_1",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-internet-log-retention-1year-review",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "[보도] 정부, 수능 AI 부정행위 대응해 인터넷 로그기록 보관 3개월→1년 연장 검토",
+    "summary": "전자신문은 과기정통부가 통신비밀보호법 시행령 제41조를 고쳐 통신사의 인터넷 로그기록·접속지 자료 보관기간을 최소 3개월에서 1년으로 늘리는 방안을 검토하며 통신3사와 논의했다고 단독 보도했다. 정부 관계자는 \"아직 확정적으로 추진하는 사안은 없다\"고 했다.",
+    "why": "AI 시험 부정 수사를 위한 조치지만 전 국민의 인터넷 기록을 1년간 보관하게 돼 개인정보 유출·악용 우려와 통신사 비용(연간 수십억원) 부담이 따른다는 지적이 나온다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 1곳, 정부는 '검토 단계·미확정' 입장."
+    },
+    "image": "https://img.etnews.com/news/article/2026/11/16/news-p.v1.20261116.1a2d2971de134c1388eec54b9a02faed_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문(단독)",
+        "url": "https://www.etnews.com/20261130000366",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-hassett-chip-controls-china-diversion",
+    "date": "2026-11-30",
+    "category": "AI·IT",
+    "title": "업데이트: 해싯 NEC 위원장 \"최신 칩이 中 흘러갔다면 수출통제 강화\"…젠슨 황 의회 출석 앞두고",
+    "summary": "케빈 해싯 미 국가경제위원회 위원장이 11월 29일(현지) CNN에서 최신 칩이 데이터센터 등을 통해 간접적으로라도 '나쁜 손'에 들어갔다면 반드시 통제를 강화해야 한다며, 차세대 칩 판매 절차도 더 엄격해질 것이라고 말했다. 실제 유입 여부는 확인하지 않았고 \"그 칩들은 곧 구형이 된다\"며 파장을 축소했다.",
+    "why": "상하이 데이터센터 블랙웰 유입 보도 이후 백악관이 처음으로 통제 강화 가능성을 언급한 것으로, 젠슨 황의 의회 증언을 앞두고 엔비디아·메모리 업계 수출 환경의 변수다. 공화당 매콜 의원은 트럼프의 황 복귀 압박이 '국가안보 위험'이라고 비판했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그(야후 파이낸스 게재)·Investing.com(로이터 인용)·워싱턴포스트 등 복수 매체가 CNN 발언을 동일하게 보도."
+    },
+    "links": [
+      {
+        "label": "블룸버그(야후 파이낸스)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html",
+        "type": "source"
+      },
+      {
+        "label": "Investing.com",
+        "url": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
         "type": "source"
       }
     ]
@@ -579,6 +761,91 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261130002300071",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-chatgpt-korea-wau-40pct-dots-3rd",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "오픈AI '챗GPT 2026 리뷰': 국내 주간 이용자 1년 새 40%↑…에이전트 '닷츠' 이용자 세계 3위",
+    "summary": "오픈AI가 챗GPT 4주년을 맞아 공개한 '챗GPT 2026 리뷰'에서 국내 주간 활성 이용자가 1년 새 40% 이상 늘었고, 한국은 개인 AI 에이전트 '닷츠(Dots)' 주간 활성 이용자 수 세계 3위, 챗GPT 프로 구독자 수 세계 5위권이라고 밝혔다. 국내 음성 대화 총시간은 전년보다 두 배 이상 늘었다.",
+    "why": "한국이 에이전트형 AI 사용에서 상위권이라는 공식 수치로, 국내 이용자 10명 중 약 3명이 파일 분석을, 약 3분의 1이 번역·언어 도움을 요청했다. 국내 플랫폼들이 외부 AI 에이전트 접속을 막기 시작한 흐름과 맞물린다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 발표를 연합뉴스·헤럴드경제·IT조선이 동일 수치로 보도."
+    },
+    "image": "https://img3.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130144400017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261130144400017",
+        "type": "source"
+      },
+      {
+        "label": "IT조선",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002152",
+        "type": "source"
+      },
+      {
+        "label": "헤럴드경제(영문)",
+        "url": "https://biz.heraldcorp.com/article/10954184",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-belfort-bel-0-encrypted-llm",
+    "date": "2026-11-30",
+    "category": "AI·IT",
+    "title": "벨포트 'Bel-0' 공개…암호화된 데이터 위에서 Llama 3.1 8B를 돌리는 LLM(연구 프리뷰)",
+    "summary": "벨기에·미국 스타트업 Belfort가 프롬프트와 답변을 서버가 읽지 못하는 완전동형암호(FHE) 기반 LLM 'Bel-0'를 연구 프리뷰로 공개했다. Llama 3.1 8B를 B200 8장에서 128비트 보안 수준으로 돌려 첫 토큰 4.8초, 초당 1.7토큰을 냈고, 가장 가까운 학술 결과(첫 토큰 20초, 토큰당 12초)보다 빠르다고 밝혔다.",
+    "why": "클라우드 제공자도 내용을 볼 수 없는 'E2E 암호화 LLM'이 실제로 동작하는 수준까지 왔다는 신호다. 다만 회사 스스로 비용이 온프레미스 평문 대비 약 2,000배 비싸고 테스트 데이터로만 쓰라고 밝혀, 실사용까지는 거리가 있다(Bel-1·전용 하드웨어로 2029년 목표).",
+    "verification": {
+      "status": "확인됨",
+      "note": "Belfort 공식 블로그 + Bel-0 기술 문서(결과 페이지) 확인. 수치는 모두 회사 자체 측정."
+    },
+    "image": "https://bel.belfortlabs.com/preview.png",
+    "specs": {
+      "params": "Llama 3.1 8B(암호화 추론)",
+      "compute": "NVIDIA B200 ×8",
+      "price": "최저 약 2,800토큰/달러(추정)"
+    },
+    "links": [
+      {
+        "label": "Belfort 블로그",
+        "url": "https://belfortlabs.com/blog/bel-0",
+        "type": "source"
+      },
+      {
+        "label": "Bel-0 결과·한계",
+        "url": "https://bel.belfortlabs.com/about/results",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-anthropic-gs-donghae-datacenter-talks",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "업데이트: [보도] 앤트로픽, GS 동해 2.4GW AI 데이터센터 핵심 임차인 협상…LOI·배타적 협상권",
+    "summary": "한국경제는 GS그룹이 강원 동해시에 짓는 2.4GW급 AI 데이터센터의 핵심 임차인으로 앤트로픽과 구체 조건을 협의 중이며, 협상이 의향서(LOI) 단계까지 진전돼 배타적 협상권이 포함된 것으로 전해졌다고 IB 업계를 인용해 단독 보도했다. 영문판(KED Global)은 앤트로픽의 지분 참여 가능성도 전했다.",
+    "why": "확정되면 클라우드 사업자가 아닌 LLM 개발사가 국내 국가전략급 데이터센터를 직접 쓰는 첫 사례가 된다. 11월 28일 착공한 동해 데이터센터의 수요처 확보 여부가 걸린 문제다.",
+    "verification": {
+      "status": "미확인",
+      "note": "한국경제(및 같은 계열 KED Global) 단독 보도, 앤트로픽·GS 공식 확인 없음."
+    },
+    "image": "https://img.hankyung.com/photo/202611/01.46579744.1.jpg",
+    "links": [
+      {
+        "label": "한국경제(단독)",
+        "url": "https://www.hankyung.com/article/202611309282i",
+        "type": "source"
+      },
+      {
+        "label": "KED Global",
+        "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202611300005",
         "type": "source"
       }
     ]
