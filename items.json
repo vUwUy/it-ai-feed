@@ -25,6 +25,84 @@
     ]
   },
   {
+    "id": "2026-12-01-update-heretic-developer-death-report",
+    "date": "2026-12-01",
+    "category": "로컬 AI",
+    "title": "업데이트: [보도] Heretic 개발자 필립 에마누엘 바이트만, 인도 보팔 자택서 숨진 채 발견…현지 경찰 경위 조사 중",
+    "summary": "인도 프리프레스저널과 IANS는 보팔에 사는 독일 국적 IT 엔지니어 필립 에마누엘 바이트만이 11월 29일 밤 자택에서 숨진 채 발견됐으며, 경찰이 사망 경위를 조사 중이라고 보도했다. 이는 그가 Heretic 저장소를 아카이브하고 작별 글(11/28)을 올린 이틀 뒤다.",
+    "why": "앞서 전한 Heretic 작별·아카이브의 후속 소식으로, 로컬 LLM 커뮤니티에서 큰 반응을 얻었다(HN 428점). 현지 보도에는 Heretic 언급이 없어 동일인 판단은 전체 이름·도시·직업 일치에 근거하며, 가족·공식 확인은 없다.",
+    "verification": {
+      "status": "미확인",
+      "note": "프리프레스저널·IANS(경찰 인용) 2곳에서 사망 보도 확인. Heretic 개발자와의 동일인 여부는 이름 일치 기반 추정(가족·협업자 공식 성명 없음)."
+    },
+    "links": [
+      {
+        "label": "프리프레스저널",
+        "url": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+        "type": "source"
+      },
+      {
+        "label": "Heretic 작별 이슈 #601",
+        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "type": "github"
+      },
+      {
+        "label": "r/LocalLLaMA 토론",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(428점)",
+        "url": "https://news.ycombinator.com/item?id=50704546",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-update-cloudflare-pq-still-safe",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "업데이트: 클라우드플레어 \"양자내성 암호는 여전히 안전\"…앤트로픽 격자 공격, ML-DSA엔 2^1000 이상 연산 필요·자사 사람 트래픽 73% PQ 암호화",
+    "summary": "클라우드플레어는 앤트로픽의 격자 암호 논문이 순수 이론적 결과로 배포된 암호 시스템의 보안에 영향을 주지 않는다고 밝혔다. 직관적 구현에도 최소 수십억 개의 논리 큐비트가 필요하고, 논문 추정상 ML-DSA 공격 복잡도는 x가 1,000을 넘는 2^x 수준(목표 보안 수준 2^128)이라고 설명했다.",
+    "why": "앞서 전한 앤트로픽 격자 논문·CIRG 평가에 이어 대형 인프라 사업자가 구체 수치로 '실질 위협 아님'을 확인했다. 클라우드플레어는 자사로 오는 사람 트래픽의 73%가 이미 양자내성 암호화돼 있으며 전환을 계속하겠다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "클라우드플레어 공식 블로그(12/1) 원문 확인. HN 토론은 아직 소규모."
+    },
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png",
+    "links": [
+      {
+        "label": "클라우드플레어 블로그",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-update-apple-openai-481-trade-secrets",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "업데이트: 애플, 오픈AI 소송 수정 신청…주장 영업비밀 104건→481건 이상으로 확대 \"빙산의 일각\"",
+    "summary": "애플은 11월 30일(미국) 산호세 연방법원에 오픈AI·io 프로덕츠·전 직원들을 상대로 한 7월 소송의 수정 소장 제출 허가를 신청하며, 탈취됐다고 주장하는 영업비밀을 104건에서 최소 481건으로 늘렸다. 하드웨어·제품·원가·판매·인사 정보가 포함되며 애플은 이를 '빙산의 일각'이라고 표현했다.",
+    "why": "앞서 전한 오픈AI의 맞소송 직후 애플이 공세를 키운 것으로, 오픈AI 하드웨어(io) 사업을 둘러싼 법적 분쟁이 확대되고 있다. 오픈AI 측의 공식 대응은 아직 확인되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그 로 기사 + 9to5Mac 게재 법원 제출 문서(Exhibit A) PDF 확인."
+    },
+    "links": [
+      {
+        "label": "블룸버그 로",
+        "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-alleges-openai-stole-481-secrets-calls-out-hardware-chief",
+        "type": "source"
+      },
+      {
+        "label": "법원 제출 문서(PDF)",
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple_Inc_v_Liu_et_al__candce-26-07078__0218.1.pdf",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-update-anthropic-ml-kem-quantum-algorithm-report",
     "date": "2026-12-01",
     "category": "AI·IT",
@@ -123,6 +201,31 @@
     ]
   },
   {
+    "id": "2026-12-01-queensland-pauses-anthropic-data-centre",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "호주 퀸즐랜드주, 앤트로픽 앵커 '웨스턴다운스 디지털파크' 데이터센터 인허가 결정 60영업일 중단 지시…2027년으로",
+    "summary": "자로드 블레이지 퀸즐랜드 부총리는 11월 27일 웨스턴다운스 지역의회에 이 데이터센터 개발 신청 결정을 60영업일 동안 내리지 말라고 지시했다. 막대한 전력·용수 수요와 지역 인프라 부담을 이유로 들었고, ABC는 사업 규모를 320억 달러로 전했다.",
+    "why": "AI 데이터센터의 전력·물 부담이 실제 인허가 지연으로 이어진 사례다. 개발사 Zerra DC와 앤트로픽은 공동 성명에서 주정부 결정을 지지한다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "퀸즐랜드 의회 제출 장관 지시 보고서(관보 포함) + ABC 뉴스 확인."
+    },
+    "image": "https://live-production.wcms.abc-cdn.net.au/3958217dbf7c6b4a3b304b47dbb7fe7e?impolicy=wcms_watermark_news&cropH=478&cropW=850&xPos=38&yPos=0&width=862&height=485&imformat=generic",
+    "links": [
+      {
+        "label": "ABC 뉴스",
+        "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+        "type": "source"
+      },
+      {
+        "label": "퀸즐랜드 의회 보고서(PDF)",
+        "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Tabled-Papers/docs/5826T2362/5826t2362.pdf",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-openai-people-must-remain-in-control",
     "date": "2026-12-01",
     "category": "AI·IT",
@@ -143,6 +246,96 @@
     ]
   },
   {
+    "id": "2026-12-01-openai-mark-chen-crypto-math-ban-report",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "[보도] 오픈AI 마크 첸, 연구원들에 '암호를 깰 수 있는 수학 문제에 AI 쓰지 말라' 지시…\"인터넷을 녹일 수 있다\"(디인포메이션)",
+    "summary": "디인포메이션은 오픈AI 최고연구책임자 마크 첸이 내부 메시지로 연구원들에게 암호를 깰 수 있는 수학·알고리즘 문제에 자사 모델을 쓰지 말라고 지시했으며, 그런 돌파구가 '인터넷을 녹일(melt the internet)' 수 있다고 경고했다고 보도했다.",
+    "why": "앤트로픽의 격자 암호 결과 공개와 같은 시점에 경쟁사가 AI 기반 암호 해독 연구를 스스로 막고 있다는 내부 정황이 나왔다. 오픈AI의 공식 확인은 없다.",
+    "verification": {
+      "status": "미확인",
+      "note": "디인포메이션 단독 보도(테크밈 요약 + 인베스팅닷컴 전재 검색 확인). 오픈AI 공식 입장 미확인."
+    },
+    "image": "https://tii.imgix.net/production/articles/18308/687a6af0-0a5f-48b9-a914-4d20726ba873.png?fm=jpeg&auto=compress&w=610",
+    "links": [
+      {
+        "label": "테크밈(디인포메이션 요약)",
+        "url": "https://www.techmeme.com/261130/p52",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-nh-securities-hacking-5102",
+    "date": "2026-12-01",
+    "category": "한국 IT",
+    "title": "NH투자증권도 해킹 피해…11/28~30 두 차례 외부 접근, 고객 60명·임직원·협력사 5,042명 정보 유출",
+    "summary": "NH투자증권은 11월 28~30일 두 차례 비정상 외부 접근으로 고객 60명의 성명·내부 고객관리번호와 임직원·협력사 직원 5,042명의 성명·사번·부서명이 유출됐다고 밝혔다. 주민번호·계좌번호·연락처 등 민감정보와 핵심 업무시스템 침해는 없었다고 했다.",
+    "why": "한국거래소·금융투자협회에 이어 대형 증권사까지 금융권 해킹 피해가 번지고 있다. 회사는 금융위·금감원에 신고했으며, 보안 점검으로 당분간 일부 조회 서비스가 제한될 수 있다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "서울경제·조선비즈·헤럴드경제(회사 관계자 인용) + 연합뉴스 속보 확인."
+    },
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.cf1bf75d52944753924d01defe9dffb1_Z1.jpg",
+    "links": [
+      {
+        "label": "서울경제",
+        "url": "https://www.sedaily.com/article/20121155",
+        "type": "source"
+      },
+      {
+        "label": "조선비즈",
+        "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/BWNQBUJZ3FGA5N5Z5LEBIJAZZI/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-korea-nov-exports-record-semis-51pct",
+    "date": "2026-12-01",
+    "category": "한국 IT",
+    "title": "11월 수출 1,216억 달러 사상 최대…반도체 629.8억 달러로 비중 51.8%, 1~11월 누적 첫 1조 달러 돌파",
+    "summary": "산업통상부에 따르면 11월 수출은 1,216억4,000만 달러로 전년 대비 100.2% 늘어 월간 최대를 기록했고, 반도체는 264.9% 증가한 629억8,000만 달러였다. 컴퓨터(기업용 SSD 등) 수출도 410.3% 늘었고, 1~11월 누적 수출은 1조518억 달러로 처음 1조 달러를 넘었다.",
+    "why": "HBM·데이터센터용 eSSD 수요로 반도체가 처음 수출의 절반을 넘었다(산업부 '처음으로 보인다'). 산업부는 반도체 호조가 적어도 내년 상반기까지 이어질 것으로 봤다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 종합 기사(산업통상부 발표·브리핑 인용) 확인. 수치는 기사 그대로."
+    },
+    "image": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261201034353003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-fbi-countershift-ai-cyber-campaign",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "FBI, AI 기반 사이버공격 대응 90일 캠페인 'Countershift' 시작…55개 지부 전체 참여, 3월 1일까지",
+    "summary": "FBI는 AI로 빨라진 사이버공격에 대비하도록 기업·지방정부·유틸리티·금융기관 등을 돕는 90일 캠페인 'Countershift'를 11월 30일부터 3월 1일까지 운영한다. 기계 속도 방어, 머신 아이덴티티 보호, 신뢰 소프트웨어 공급망, AI 보안, 접근 검증, 장애 중 운영 지속 등 6개 과제를 제시했다.",
+    "why": "한국 금융권을 덮친 ARTEX 등 AI 해킹 도구 사례처럼 공격 속도가 빨라지자 미 수사기관이 사후 수사에서 사전 방어 지원으로 무게를 옮겼다. CISA·NSA 전문성도 함께 활용한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "악시오스 단독(캐시 파텔 FBI 국장 발언 인용) + RuntimeWire 등 독립 보도 확인. FBI 자체 공지 페이지는 미확인."
+    },
+    "image": "https://images.axios.com/KO-G_0Mk08YxsOafXH6VQTj-Vbo=/0x0:1920x1080/1366x768/2026/11/30/1796070666921.jpg",
+    "links": [
+      {
+        "label": "악시오스",
+        "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+        "type": "source"
+      },
+      {
+        "label": "RuntimeWire",
+        "url": "https://runtimewire.com/article/fbi-countershift-90-day-campaign-ai-cyberattacks",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-cursor-becomes-grok-build",
     "date": "2026-12-01",
     "category": "AI·IT",
@@ -158,6 +351,26 @@
       {
         "label": "Grok 공식 발표",
         "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-claude-mythos-5-2-aws-govcloud",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "앤트로픽 Claude Mythos 5.2, AWS GovCloud(US) 첫 제공…검증된 미 공공부문 보안팀 대상, ITAR 워크로드 지원",
+    "summary": "앤트로픽은 검증된 미국 공공부문 보안팀이 Amazon Bedrock의 AWS GovCloud(US)에서 Claude Mythos 5.2·Opus 5.5·Sonnet 5.5를 사이버 방어에 쓸 수 있다고 밝혔다. Mythos가 GovCloud에 들어간 것은 처음이며, ITAR 대상 워크로드에 Mythos를 쓸 수 있는 첫 리전이다.",
+    "why": "가장 강력한 사이버보안 모델을 정부 폐쇄 환경에 들이되 Cyber Verification Program 검증 기관으로 제한했다. 앤트로픽은 이전 제한 프로그램 일부 참여 기관이 4~7월 최소 12만9,000건의 검증된 취약점을 찾았다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽(claude.com) 공식 글 원문 확인."
+    },
+    "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+    "links": [
+      {
+        "label": "앤트로픽 공식",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
         "type": "source"
       }
     ]
@@ -689,6 +902,37 @@
     ]
   },
   {
+    "id": "2026-11-30-mistral-clipstral-multimodal-embed",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "미스트랄, 이미지·영상·다국어 텍스트 임베딩 'Clipstral(Mistral Multimodal Embed)' 1.24B 오픈 웨이트 공개(Apache 2.0)",
+    "summary": "미스트랄은 이미지·16프레임 영상 클립·길이 제한 없는 다국어 텍스트를 1,024차원 공유 공간에 임베딩하는 1.24B 모델을 Apache 2.0으로 공개했다. 4B 이하 오픈 웨이트 멀티모달 모델 중 이미지·영상 검색 성능이 가장 높다고 주장했다(자체 평가, 37개 벤치마크).",
+    "why": "네이티브 해상도·장문·다국어·영상을 한 모델로 처리하는 소형 임베더라 사내 사진·영상 검색을 로컬로 구축하기 좋다. 미스트랄은 H100/H200 GPU 1장으로 온프레미스 배포가 가능하다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "미스트랄 공식 블로그 + HF 모델 카드(Apache 2.0, 파라미터 1,241,620,225개) 확인."
+    },
+    "image": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png",
+    "specs": {
+      "params": "1.24B",
+      "license": "Apache 2.0",
+      "modality": "이미지·영상·텍스트 임베딩(1024차원)",
+      "compute": "H100/H200 1장"
+    },
+    "links": [
+      {
+        "label": "미스트랄 블로그",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "type": "source"
+      },
+      {
+        "label": "mistralai/Mistral-Multimodal-Embed-1B",
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-looped-qwen3-8-27b-recurrent-depth",
     "date": "2026-11-30",
     "category": "로컬 AI",
@@ -1113,6 +1357,30 @@
     ]
   },
   {
+    "id": "2026-11-30-bdraft-navi-180-laptop",
+    "date": "2026-11-30",
+    "category": "한국 IT",
+    "title": "비드래프트, 노트북 한 대로 돌리는 온프레미스 AI '나비 180' 공개…다윈-180B를 360GB→111.3GB로 경량화",
+    "summary": "비드래프트는 엔비디아 RTX 스파크를 탑재한 HP 옴니북 울트라 16(통합 메모리 128GB)에서 자체 1,800억 파라미터 추론 모델 '다윈-180B'를 인터넷 없이 구동하는 '나비 180'을 공개했다. 회사는 경량화 전후 MMLU-프로 2,000문항 점수 차이가 없었다고 밝혔다.",
+    "why": "금융·공공·국방 폐쇄망을 겨냥한 국산 로컬 AI 제품이다. 외부 전송·되돌릴 수 없는 작업은 사람 승인을 거치게 했으며, 성능·보안 수치는 회사 발표다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea 기사(회사 발표 인용) 확인. 벤치마크·차단 수치는 회사 주장으로 독립 검증 없음."
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/01/7a8bb6da76a6f886ef641683725bd3e2.jpg",
+    "specs": {
+      "params": "180B",
+      "memory": "111.3GB(경량화), 통합 메모리 128GB 노트북"
+    },
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261201110859",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-anthropic-gs-donghae-datacenter-talks",
     "date": "2026-11-30",
     "category": "한국 IT",
@@ -1134,6 +1402,37 @@
         "label": "KED Global",
         "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202611300005",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-allenai-olmicro",
+    "date": "2026-11-30",
+    "category": "로컬 AI",
+    "title": "Ai2, 완전 공개 소형 하이브리드 모델 'Olmicro' 5종(275M~2.7B) 공개…64K 컨텍스트·중간 체크포인트 1,707개",
+    "summary": "Ai2는 Gated DeltaNet 80%·풀 어텐션 20% 하이브리드 구조에 위치 인코딩을 없앤 베이스 모델 5종(275M·450M·810M·1.4B·2.7B)을 학습 데이터·코드·평가와 함께 공개했다. 모두 64K 컨텍스트를 지원하며, 2.7B는 더 적은 토큰으로 비슷한 크기의 강한 오픈 베이스 모델과 대등하다고 밝혔다.",
+    "why": "Pythia처럼 크기별 동일 레시피와 중간 체크포인트를 제공해 소형 GPU로 학습 동역학을 연구할 수 있다. Ai2의 'Beyond the Model' 주간 4개 공개 중 첫 번째다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ai2 HF 공식 블로그 + HF 모델 카드(allenai/olmicro-2.7b-base, Apache 2.0) 확인."
+    },
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+    "specs": {
+      "params": "275M~2.7B(5종)",
+      "license": "Apache 2.0",
+      "context": "64K",
+      "modality": "텍스트(베이스)"
+    },
+    "links": [
+      {
+        "label": "Ai2 블로그(HF)",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "type": "source"
+      },
+      {
+        "label": "allenai/olmicro-2.7b-base",
+        "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+        "type": "huggingface"
       }
     ]
   },
