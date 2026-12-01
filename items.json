@@ -311,6 +311,31 @@
     ]
   },
   {
+    "id": "2026-12-01-ghana-bog-agent-swarm-cyberattack-limits",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "가나 중앙은행, '에이전트 스웜' 사이버공격에 은행·모바일머니 일일 한도 임시 축소",
+    "summary": "가나 중앙은행(BoG)이 금융권을 겨냥한 사이버공격과 뱅킹 앱·디지털 결제 장애에 대응해 은행 계좌·모바일머니 지갑 일일 한도를 임시로 낮추고 모바일머니 에이전트에 일·월 한도를 적용했다. BBC에 따르면 당국은 원인을 '에이전트 스웜' 공격으로 보고 있으며, BoG는 고객 예금이 침해됐다는 징후는 없다고 밝혔다.",
+    "why": "AI 에이전트형 공격이 한 나라의 결제 인프라 전반을 흔들어 중앙은행이 인출 한도까지 조정한 사례다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "가나 중앙은행 보도자료(11/29) + BBC 보도"
+    },
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+    "links": [
+      {
+        "label": "가나 중앙은행 보도자료(PDF)",
+        "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf",
+        "type": "source"
+      },
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-fbi-countershift-ai-cyber-campaign",
     "date": "2026-12-01",
     "category": "AI·IT",
@@ -371,6 +396,31 @@
       {
         "label": "앤트로픽 공식",
         "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-canada-gac-nexcol-ai-enabled-breach",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "캐나다 정부망, AI 도구 쓴 해커 침입…수출통제 시스템 NEXCOL 침해",
+    "summary": "캐나다 외교부(GAC)는 11월 25일 수출통제 온라인 시스템 NEXCOL 침해를 인지했으며, 이는 'AI 기반 도구를 사용하는 악의적 행위자'의 정부망 무단 활동 탐지 과정에서 드러났다고 밝혔다. NEXCOL은 11월 28일 복구됐고, 영향받은 사용자에게 연락 중이다. 연방 CIO실은 최근 몇 주간 정부망 무단 활동을 탐지했다며 일부 공개 웹페이지를 예방 차원에서 내릴 수 있다고 했다(CBC/로이터).",
+    "why": "G7 정부가 공식적으로 AI 보조 해킹에 의한 정부망 침해를 인정한 사례로, AI 기반 공격 급증 흐름의 연장선이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "캐나다 외교부 장관 공식 성명(11/30) + CBC(로이터) 보도"
+    },
+    "image": "https://i.cbc.ca/ais/cb435d88-7e44-40c5-800d-54934ad7472a,1796092900164/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C313%2C5964%2C3354%29%3BResize%3D620",
+    "links": [
+      {
+        "label": "캐나다 외교부 성명",
+        "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+        "type": "source"
+      },
+      {
+        "label": "CBC News",
+        "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
         "type": "source"
       }
     ]
