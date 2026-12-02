@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02-update-trump-nvidia-equity-stake-semafor",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "업데이트: [보도] 트럼프, 美 정부 차원 엔비디아 지분 취득 검토(세마포)…엔비디아 2.70% 상승 마감",
+    "summary": "세마포는 트럼프 대통령이 미국 정부의 엔비디아 지분 취득을 거론했고, 백악관 고위 관계자들이 이를 진지하게 받아들여야 한다고 말했다고 보도했다. 다만 트럼프는 아직 엔비디아 측에 이 구상을 꺼내지 않았다. 보도 뒤 엔비디아 주가는 1일(현지시간) 장중 약 5% 올랐다가 156.67달러, 2.70% 상승으로 마감했다(이투데이).",
+    "why": "젠슨 황 복귀와 의회 증언(12월 3일 상원 은행위 공개 증언)이 이어지는 가운데, 미 정부가 세계 최대 AI 칩 기업 지분을 갖는 방안이 거론됐다. 현실화되면 AI 반도체 산업에 대한 정부 개입이 크게 늘어나는 셈이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "세마포 원문 확인(보도 기준, 정부 공식 발표 아님). 연합뉴스·블룸버그 로·이투데이가 각각 보도. 주가 수치는 이투데이 기준."
+    },
+    "image": "https://img.semafor.com/64ba8040e817c66db39566be7cfba8bd01500879-3313x2262.jpg?rect=0,262,3313,1739&w=1200&h=630&q=75&auto=format",
+    "links": [
+      {
+        "label": "세마포",
+        "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202001700071",
+        "type": "source"
+      },
+      {
+        "label": "이투데이(주가)",
+        "url": "https://www.etoday.co.kr/news/view/2655528",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-update-jensen-huang-house-testimony",
     "date": "2026-12-02",
     "category": "AI·IT",
