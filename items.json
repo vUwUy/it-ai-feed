@@ -1,5 +1,258 @@
 [
   {
+    "id": "2026-12-03-update-nvidia-doj-subpoenas-house-stock",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "업데이트: 美 법무부, 메가스피드 수사 관련 엔비디아에 소환장(증인 자격)…하원 \"황, 우회수출 부인 안 해\"·엔비디아 3% 하락",
+    "summary": "NBC·블룸버그에 따르면 법무부는 최근 2~3주 사이 메가스피드의 수출통제 위반 의혹 수사와 관련해 엔비디아에 소환장을 보냈고, 엔비디아는 수사 대상이 아닌 증인이다. 하원 외교위원회는 황 CEO가 비공개 브리핑에서 밀수·우회수출이 일어났다는 사실 자체를 부인하지 않았다고 밝혔고, 엔비디아 주가는 2일(현지시간) 3.0% 내린 151.7달러로 마감했다.",
+    "why": "황 CEO는 3일(현지시간) 오전 10시 상원 은행위원회 공개 청문회에 출석하고, 하원 증언 녹취록도 이번 주 공개될 예정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NBC News + 블룸버그 로 보도(소환장), ZDNet Korea(하원 외교위 발표), 연합뉴스(주가) 교차 확인."
+    },
+    "image": "https://img2.yna.co.kr/photo/etc/af/2026/12/03/PAF20261203102601009_P4.jpg",
+    "links": [
+      {
+        "label": "NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+        "type": "source"
+      },
+      {
+        "label": "블룸버그 로",
+        "url": "https://news.bloomberglaw.com/tech-and-telecom-law/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261202194624",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(주가)",
+        "url": "https://www.yna.co.kr/view/AKR20261203011800009",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-subquadratic-savant-4m-context",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "서브쿼드래틱 'SubQ Savant' 정식 출시…컨텍스트 400만 토큰, 입력 100만 토큰당 0.1달러",
+    "summary": "희소 어텐션 기반 스타트업 Subquadratic이 첫 정식(GA) LLM Savant를 내놨다. 컨텍스트는 400만 토큰이고, 회사는 최대 길이에서 RULER 13개 벤치마크 92.6%를 주장한다. 가격은 100만 토큰당 입력 0.1달러, 출력 0.5달러, 캐시 0.01달러이며 자체 플랫폼과 AWS SageMaker JumpStart, Baseten에서 쓸 수 있다.",
+    "why": "트랜스포머의 제곱 비용을 피하는 구조로 RAG 없이 대용량 문서를 통째로 넣는 쓰임새를 노린다. 성능 수치는 회사 측 주장이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "SiliconANGLE 인터뷰 기사 + Baseten 모델 페이지·SubQ API 문서 확인."
+    },
+    "links": [
+      {
+        "label": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+        "type": "source"
+      },
+      {
+        "label": "Baseten 모델 페이지",
+        "url": "https://www.baseten.co/library/subq-savant/",
+        "type": "source"
+      },
+      {
+        "label": "SubQ API 모델 문서",
+        "url": "https://docs.subq.ai/using-the-api/models/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-nsa-oncd-cisa-pqc-ai-crypto-discoveries",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "美 NSA \"양자내성암호로 즉시 전환\" 권고…ONCD·NSA·CISA \"프런티어 AI 기업이 일부 암호 보안에 영향 주는 발견 공개\"",
+    "summary": "NSA가 국가안보시스템 운영자·공급사에 양자내성암호(PQC) 전환을 '즉시 가속'하라고 권고하고 'Immediate Actions to Push Toward Post-Quantum' 지침을 냈다. 같은 날 ONCD·NSA·CISA 공동성명은 미국 SI(초지능) 기업들이 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했지만, 현 평가로는 '즉각적이고 광범위한 위협은 아니다'라고 밝혔다.",
+    "why": "AI가 찾은 암호 공격이 정부 공식 권고로 이어진 첫 사례다. 암호학자 필리포 발소르다는 지침의 점검 목록을 근거로 256비트 타원곡선(P-256·X25519·Ed25519)이 깨졌거나 예상보다 약할 가능성이 크다고 해석하고, ML-KEM·ML-DSA 전환과 OpenSSH 10.6 업데이트를 권했다(개인 해석). HN 1,298점·댓글 757개.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NSA 보도자료 + CISA 게시 ONCD·NSA·CISA 공동성명 원문 확인, The Record 독립 보도. 256비트 ECC 관련은 발소르다의 해석이며 정부가 명시하지 않음."
+    },
+    "image": "https://media.defense.gov/2026/Dec/01/2004039411/1920/1080/0/261201-D-IM742-2026.PNG",
+    "links": [
+      {
+        "label": "NSA 보도자료",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "type": "source"
+      },
+      {
+        "label": "ONCD·NSA·CISA 공동성명(CISA)",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "type": "source"
+      },
+      {
+        "label": "The Record 보도",
+        "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "type": "source"
+      },
+      {
+        "label": "필리포 발소르다 해설",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50730738",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-google-georgia-17b-data-center",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "구글, 美 조지아주 컬럼비아 카운티에 170억 달러 데이터센터 캠퍼스",
+    "summary": "구글이 조지아주 컬럼비아 카운티에 170억 달러를 들여 새 데이터센터 캠퍼스를 짓는다고 발표했다. 건설 일자리 수천 개와 장기 운영 인력 450명을 예상하며, 조지아 에너지 지원 기금을 1,500만 달러로 늘리고 IBEW/NECA 견습 훈련센터마다 100만 달러를 지원한다.",
+    "why": "빅테크의 AI 인프라 투자가 계속 커지고 있다. 이번에는 전기요금 부담 완화와 전기공 양성(2030년까지 견습생 2,700명 이상)까지 함께 내걸었다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + CNBC 독립 보도."
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-1440x810.jpg",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-google-gemini-4-live-translate",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "구글 'Gemini 4 Live'·'Gemini 4 Live Translate' 공개…첫 음성 응답 3배 이상 빨라져, 70개+ 언어 실시간 번역",
+    "summary": "Gemini 4 Live는 Gemini 3.8 Live보다 첫 오디오까지 시간을 3배 이상 줄이고 선택형 '높은 사고 수준', 음성 복제(개발자), 능동형 비디오를 더했다. Live Translate는 70개 이상 언어에서 번역 시작 시간을 거의 절반으로 줄였으며, 2,000개 이상 프리셋 음성을 AI Studio·Gemini Live API에 제공한다.",
+    "why": "Gemini 앱·검색·번역 앱·Meet에 순차 적용되고, 구글 스마트 안경(12월 10일 출시)의 Live Translate는 미국과 한국에서 먼저 시작한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + TPS 모델 체인지로그 독립 정리 확인."
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "type": "source"
+      },
+      {
+        "label": "TPS 체인지로그",
+        "url": "https://tpsreport.news/changelog",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-cais-sentience-engineering",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "美 AI 안전센터(CAIS) '센티언스 엔지니어링' 논문…사후학습으로 AI의 '의식 관련 속성' 절반 이상 억제",
+    "summary": "댄 헨드릭스 등 CAIS 연구진이 Adaptive Subspace Anchoring(ASA) 기법으로 오픈 웨이트 모델 3개 계열에서 의식 관련 속성을 절반 넘게 줄이고 감정 폭을 약 절반 좁히면서도 일반 능력은 거의 유지했다고 발표했다. 평가 12종은 학습 데이터와 겹치지 않는 별도 세트이고, Qwen3.8-27B 기준 감정 폭 평균은 원본 대비 37.8%로 줄었다.",
+    "why": "AI 권리·의식 논쟁을 '처음부터 의식 없는 AI 설계'로 피해 가자는 제안이다. 경험을 실제로 없앤 게 아니라 측정치만 낮춘 것 아니냐는 반론이 X 등에서 거세다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CAIS 프로젝트 페이지·논문 PDF 원문 확인 + AI Early Edition 독립 정리. 비판은 커뮤니티 반응."
+    },
+    "image": "https://sentience-engineering.ai/og-preview.png",
+    "links": [
+      {
+        "label": "Sentience Engineering(CAIS)",
+        "url": "https://sentience-engineering.ai/",
+        "type": "source"
+      },
+      {
+        "label": "논문 PDF",
+        "url": "https://sentience-engineering.ai/paper.pdf",
+        "type": "source"
+      },
+      {
+        "label": "AI Early Edition",
+        "url": "https://aiearlyedition.com/brief/2026-12-02/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-anthropic-claude-invariant-subspace-counterexample",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "앤트로픽 \"Claude가 힐베르트 공간 불변 부분공간 문제 반례 찾았다\"…논문·Lean 4 증명 공개",
+    "summary": "앤트로픽이 'A counterexample to the invariant subspace problem on ℓ²'(저자 Claude, Anthropic) 논문과 Lean 4 형식화 코드를 GitHub anthropics/formal-math에 올렸다. ℓ² 위에서 닫힌 불변 부분공간이 {0}과 ℓ² 뿐인 유계 선형 연산자(노름 1 이하)를 구성했다고 주장한다.",
+    "why": "함수해석학의 오랜 미해결 문제에 부정적 답을 냈다는 주장이다. 다만 동료평가 전이고, alphaXiv 요약에 따르면 Lean 형식화는 논문의 노름 극한 대신 강극한 구성을 써서 논문 세부를 그대로 검증한 것은 아니다. 2023년 엔플로의 '긍정적 해결' 프리프린트와도 상충한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 GitHub 저장소(커밋·논문 PDF·Lean 코드) + alphaXiv 페이지 확인. '발표했다'는 사실은 확인, 수학적 정당성은 독립 검증 전."
+    },
+    "image": "https://opengraph.githubassets.com/f2c8026bbf917d81e0702715d39a1e6a582ce3fbc283c35fb59c2b1df38a4f7f/anthropics/formal-math",
+    "links": [
+      {
+        "label": "anthropics/formal-math (isp-hilbert-spaces)",
+        "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+        "type": "github"
+      },
+      {
+        "label": "alphaXiv 논문 페이지",
+        "url": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50733470",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-ai2-molmoweb-2",
+    "date": "2026-12-03",
+    "category": "로컬 AI",
+    "title": "Ai2 'MolmoWeb 2' 공개…4B·9B·27B 오픈 웹 에이전트, 가중치·학습 데이터·코드 전부 공개",
+    "summary": "Ai2가 강화학습으로 훈련한 시각 웹 에이전트 MolmoWeb 2를 4B~27B 세 가지 크기로 내놨다(Qwen3.5 기반). 27B는 Odysseys 복잡 브라우징 과제 완전 수행 46.0%로 Claude Opus 4.6이 보고한 44.5%를 앞섰고, WebTailBench-Refusals에서 유해 요청 95.5%를 거부했다.",
+    "why": "상용 위주인 브라우저 에이전트를 학습 레시피까지 열어 둔 사례다. 데이터 생성 파이프라인·훈련 코드·평가 하네스를 함께 공개해 로컬에서 재현·적응할 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ai2 공식 블로그 + Hugging Face 모델(allenai/molmoweb2_4B·9B·27B) + TPS 체인지로그 확인."
+    },
+    "image": "https://www.datocms-assets.com/64837/1796195717-molmoweb2-featured.png",
+    "specs": {
+      "params": "4B / 9B / 27B",
+      "modality": "이미지(스크린샷)·텍스트 → 브라우저 행동"
+    },
+    "links": [
+      {
+        "label": "Ai2 블로그",
+        "url": "https://allenai.org/blog/molmoweb2",
+        "type": "source"
+      },
+      {
+        "label": "allenai/molmoweb2_27B",
+        "url": "https://huggingface.co/allenai/molmoweb2_27B",
+        "type": "huggingface"
+      },
+      {
+        "label": "allenai/molmoweb2_4B",
+        "url": "https://huggingface.co/allenai/molmoweb2_4B",
+        "type": "huggingface"
+      },
+      {
+        "label": "allenai/molmoweb",
+        "url": "https://github.com/allenai/molmoweb",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-update-trump-nvidia-equity-stake-semafor",
     "date": "2026-12-02",
     "category": "AI·IT",
@@ -285,6 +538,36 @@
     ]
   },
   {
+    "id": "2026-12-02-openai-dots-plus-worldwide-eea",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "오픈AI 'dots', 챗GPT 플러스(월 20달러) 전 세계로 확대…EEA·영국·스위스 첫 제공, 1Password 로그인·ChatGPT Wallet 결제",
+    "summary": "오픈AI가 상시형 개인 에이전트 dots를 Plus 이용자에게 전 세계 순차 제공하고 EEA·영국·스위스로 확대했다. 사용자 승인 시 1Password·ChatGPT 비밀번호 관리자로 로그인하고, 미국 Plus·Pro는 아멕스·체이스·마스터카드·비자와 만든 ChatGPT Wallet로 결제까지 맡길 수 있다.",
+    "why": "Pro(월 100달러부터) 전용이던 에이전트가 대중 요금제로 내려왔다. Enterprise는 2027년 1월 13일까지 무료, 1월 14일부터 과금된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 발표 + The Verge·Engadget·9to5Google 독립 보도."
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "links": [
+      {
+        "label": "오픈AI 발표",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "type": "source"
+      },
+      {
+        "label": "9to5Google",
+        "url": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-openai-cash-burn-45b-report",
     "date": "2026-12-02",
     "category": "AI·IT",
@@ -456,6 +739,26 @@
     ]
   },
   {
+    "id": "2026-12-02-meta-muse-korea-launch-report",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "[보도] 메타 AI 에이전트 '뮤즈', 이르면 이달 한국 출시…국내 플랫폼과 연동 준비(전자신문)",
+    "summary": "전자신문은 메타가 이달 안 한국 출시를 목표로 국내 일부 플랫폼과 연동 서비스를 준비하고 있다고 보도했다. 뮤즈는 9월 미국 출시 후 캐나다, 일본·싱가포르(10월), 멕시코·호주·영국(11월)으로 확대됐다. 기술적 문제로 늦어질 수 있다는 관측도 함께 전했다.",
+    "why": "15일 '모두의 AI'(SKT·카카오·KT), 네이버 통합 AI 에이전트 앱 등 이달 국내 에이전트 출시가 몰린 상황에서 글로벌 서비스가 들어오면 제휴 선점 경쟁이 붙는다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 보도, 메타 공식 확인 없음. 해외 출시 이력은 기존 메타 발표와 일치."
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.11f77e7a46164e389a18222331000807_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261202000353",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-korea-autonomous-driving-taxi-bus-video-ai",
     "date": "2026-12-02",
     "category": "한국 IT",
@@ -481,6 +784,31 @@
       {
         "label": "이투데이",
         "url": "https://www.etoday.co.kr/news/view/2655515",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-korea-2027-budget-825t-passed",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "사상 최대 825조 원 2027년 예산 국회 통과…정부안 기준 AI·첨단산업 62조7천억 원, 독자 AI 모델 4조7천억 원",
+    "summary": "2027년 예산안(총지출 825조260억 원)이 법정 시한인 2일 밤 본회의를 통과했다. 정부안보다 4조1,308억 원 늘었고 올해 본예산보다 13.3% 많다. 포쓰저널에 따르면 정부안 기준 AI·첨단산업 예산은 62조7천억 원이며, 독자 AI 모델 개발 4조7천억 원(GPU 1만 장 등)과 '모두의 AI' 같은 국민 AI 서비스 2,500억 원이 포함됐다.",
+    "why": "반도체 세수 호황으로 AI·반도체·피지컬 AI 예산이 크게 늘었다(피지컬 AI 9천억→3조1천억 원, 정부안). 국회 증감 이후 AI 세부 항목별 최종액은 아직 공개되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(통과·총액) + 포쓰저널(AI 항목, 정부안 기준) 확인. AI 세부 수치는 정부안 기준."
+    },
+    "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120220990001300_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202182351001",
+        "type": "source"
+      },
+      {
+        "label": "포쓰저널",
+        "url": "https://www.4th.kr/news/articleView.html?idxno=2123275",
         "type": "source"
       }
     ]
@@ -567,6 +895,37 @@
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50717614",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-empiric-earth-badas-3",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "Empiric Earth 'BADAS 3' 오픈 웨이트…1B 주행 안전 모델, 단일 카메라·약 2GB·50ms 미만 (Apache 2.0)",
+    "summary": "실제 주행 영상 약 11만 시간으로만 학습한 1B 충돌 위험 예측·회피 경로 추천 모델이다. 전방 카메라 2초 영상으로 앞으로 6.4초 동안 가능한 경로 6개를 내놓으며, 회사는 Euro NCAP 기반 356개 시나리오에서 엔비디아 Alpamayo 2 Super(34B)의 35개보다 많은 55개를 통과했다고 밝혔다.",
+    "why": "자율주행 안전 평가를 '스스로 채점하는' 관행을 깨겠다며 가중치와 벤치마크 2종을 함께 공개했다. 약 2GB 메모리로 돌아가 엣지 장치에서도 쓸 수 있다. 수치는 회사 측 주장이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "PR Newswire 공식 보도자료 + Hugging Face 모델 카드(license: apache-2.0, 12/2 갱신) 확인."
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/empiricearth/badas-3.0.png",
+    "specs": {
+      "params": "1B",
+      "license": "Apache 2.0",
+      "memory": "~2GB",
+      "modality": "단일 전방 카메라 영상"
+    },
+    "links": [
+      {
+        "label": "PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/empiric-earth-releases-badas-3-as-open-weights-a-one-billion-parameter-safety-model-that-outperforms-a-model-34-times-its-size-302954552.html",
+        "type": "source"
+      },
+      {
+        "label": "empiricearth/badas-3.0",
+        "url": "https://huggingface.co/empiricearth/badas-3.0",
+        "type": "huggingface"
       }
     ]
   },
