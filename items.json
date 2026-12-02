@@ -114,6 +114,158 @@
     ]
   },
   {
+    "id": "2026-12-02-update-huang-vance-board-ballroom-donation",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "업데이트: 젠슨 황 \"밴스 부통령이 이사회에 복귀 설득 전화\"·백악관 연회장 기부 요청 시인(카나 의원)",
+    "summary": "로 카나 하원의원에 따르면 젠슨 황은 약 12시간 비공개 증언에서 JD 밴스 부통령이 엔비디아 이사회에 직접 전화해 자신의 복귀를 설득했다고 말했다. 또 트럼프 대통령이 아닌 '백악관의 누군가'가 백악관 연회장 건립 기부를 요청했고, 칩 수출정책 검토 시기에 기부했지만 정책과 무관하다고 했다. 황 CEO는 3일 상원 은행위 공개 청문회에 선다.",
+    "why": "엔비디아 CEO 복귀 과정에 백악관이 개입했다는 증언이 나오면서 수출통제 논란이 정치 쟁점으로 커지고 있다. 백악관·부통령실은 논평 요청에 답하지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "악시오스(카나 의원 CNN 인터뷰 인용) + ZDNet Korea(CNBC·CNN 인용) 확인. 의원 전언이며 황 CEO 증언 원문은 비공개."
+    },
+    "image": "https://images.axios.com/0pBh7zt3K2WtIHwD0bN97ngihTQ=/0x0:1920x1080/1366x768/2026/12/02/1796178661171.jpeg",
+    "links": [
+      {
+        "label": "악시오스",
+        "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261202135426",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-update-deepseek-deepinfer-ascend-production",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "업데이트: 딥시크, 화웨이 어센드용 DeepInfer '프로덕션급' 추론 코드 공개…V4.1 Flash 실서비스 트래픽 처리",
+    "summary": "딥시크가 추론 프레임워크 DeepInfer의 화웨이 어센드 플랫폼용 프로덕션급 코드를 오픈소스로 공개했다고 차이신이 보도했다. 딥시크는 이 코드가 실서비스에서 DeepSeek V4.1 Flash의 대규모 트래픽을 처리했으며, 다른 개발자도 자체 어센드 칩에 같은 품질로 배포할 수 있다고 밝혔다. GitHub 저장소(Apache-2.0)에는 1~2일 추론 런타임·문서 업데이트가 올라왔다.",
+    "why": "美 수출통제가 강화되는 가운데 엔비디아 없이 중국산 NPU로 최신 오픈 모델을 서빙하는 경로가 공개됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "차이신(딥시크 성명 인용) + GitHub deepseek-ai/DeepInfer 커밋(12/1 'update: inference runtime, dependencies and docs') 확인."
+    },
+    "image": "https://img.caixin.com/2026-12-02/179616708829514_560_373.jpg",
+    "links": [
+      {
+        "label": "차이신 글로벌",
+        "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+        "type": "source"
+      },
+      {
+        "label": "deepseek-ai/DeepInfer",
+        "url": "https://github.com/deepseek-ai/DeepInfer",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-update-canada-gac-breach-125000-files",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "업데이트: 캐나다 외교부 해킹 피해 문서 최대 12만5천 건·4,600명/기관…국방 채용 플랫폼도 표적",
+    "summary": "아니타 아난드 캐나다 외교장관은 AI 기반 도구를 쓴 해킹으로 외교부 문서 최대 12만5천 건이 침해되고 약 4,600명·기관이 영향을 받았다고 밝혔다. 수출허가 포털 NEXCOL 외에 국방부 채용 플랫폼도 표적이 됐으며, 서비스는 11월 28일 모두 복구됐다고 했다. 카니 총리는 \"일부 데이터가 유출됐다\"고 인정했다.",
+    "why": "정부가 'AI 기반 공격'이라고 공식 규정한 사고의 피해 규모가 처음 구체화됐다. 아난드 장관은 NATO 외교장관회의에서 이 문제를 논의하겠다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "알자지라(장관 성명·총리 발언 인용) 확인, CBC·AP·글로브앤드메일도 같은 수치 보도."
+    },
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f80c8-1796178120.jpg?resize=1920%2C1440",
+    "links": [
+      {
+        "label": "알자지라",
+        "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-tencent-alibaba-bytedance-shift-nvidia-budgets-reuters",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "[보도] 텐센트·알리바바·바이트댄스, 2027년 엔비디아 예산 일부를 중국산 칩으로 전환(로이터)",
+    "summary": "로이터는 소식통 4명을 인용해 세 회사가 美 상무부의 해외 데이터센터 원격 접근 제한 강화 이후 2027년 엔비디아 칩·컴퓨팅 예산 일부를 국산으로 돌린다고 보도했다. 텐센트는 엔비디아 관련 예산의 최대 절반을 옮기는 방안을 검토 중이며(당초 2027년 엔비디아 칩에 최소 300억 위안 계획), 엔플레임·화웨이, 알리바바는 T-Head, 바이트댄스는 자체 칩과 화웨이·캄브리콘 구매를 늘린다.",
+    "why": "美 수출통제가 중국 스타트업을 넘어 빅테크의 칩 조달 구조까지 바꾸고 있다는 신호다. 다만 국내 생산 능력이 수요를 따라가지 못해 중국 AI 투자 전반이 둔화할 수 있다는 관측도 함께 나왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 단독(소식통 인용)을 스트레이츠타임스 전문 게재로 확인, Investing.com·이코노믹타임스 등도 보도. 각 사는 논평 요청에 응하지 않음."
+    },
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/fe666a6755b7bc257061f2ed166198278281d83a79f6b7916267a8f415f76a69?t=og",
+    "links": [
+      {
+        "label": "스트레이츠타임스(로이터)",
+        "url": "https://www.straitstimes.com/world/united-states/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-soket-ai-eka-1-open-weights",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "인도 Soket AI, 26.3B 하이브리드 MoE 'EKA-1' 오픈 웨이트 공개…활성 3.6B·Mamba-2 혼합, Apache 2.0",
+    "summary": "인도 IndiaAI 미션이 주도한 2,700만 달러 시드 투자를 받은 Soket AI가 EKA-1 가중치를 Hugging Face에 공개했다. 총 26.3B·토큰당 활성 3.6B 파라미터로 52개 층 중 Mamba-2 23개·MoE 23개·MLA 6개를 섞은 구조이며, 컨텍스트 64K, 25.6만 어휘 토크나이저, 총 8.93T 토큰으로 학습했다. 자체 측정 HumanEval+ 89.6, MATH500 92.2.",
+    "why": "Mamba-2 비중이 커서 긴 컨텍스트에서 속도 이점을 내세운 중형 오픈 모델이다. 다만 IFEval(72.6) 등은 동급 모델보다 낮고, vLLM 공식 지원은 아직 진행 중(패치 필요)이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Soket AI 공식 발표 + Hugging Face 모델 카드·API(license: apache-2.0, 동의 후 다운로드 gated) 확인. 벤치마크는 자체 측정."
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/soketlabs/EKA-1.png",
+    "specs": {
+      "params": "26.3B 총 / 3.6B 활성 (하이브리드 MoE, 전문가 128개 중 6개)",
+      "license": "Apache 2.0 (HF 동의 필요)",
+      "context": "64K (65,536)",
+      "modality": "텍스트",
+      "compute": "BF16 가중치, vLLM 핫패치로 실행"
+    },
+    "links": [
+      {
+        "label": "Soket AI 발표",
+        "url": "https://soket.ai/news/eka-1-launch-and-seed-round",
+        "type": "source"
+      },
+      {
+        "label": "soketlabs/EKA-1",
+        "url": "https://huggingface.co/soketlabs/EKA-1",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-samsung-znand-o-specs-sk-hynix-hbf",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "삼성 온디바이스용 'zNAND-O' 스펙 공개(8단 400GB/s)…SK하이닉스 HBF 스펙 1.0 내년 1월·국산 NPU와 실증 논의",
+    "summary": "삼성전자 박일한 상무는 대한전자공학회 워크숍에서 V10 SLC 낸드에 삼성 낸드 최초로 TSV를 적용한 zNAND-O가 2단 100GB/s(5W 미만)~8단 400GB/s(20W 미만), 읽기 지연 3μs 미만을 목표로 2028년 샘플링, 2029~2030년 제품화를 기대한다고 밝혔다. SK하이닉스 이승필 부사장은 메타 등 약 25개사가 참여한 HBF 스펙 1.0을 내년 1월 준비 중이라고 했고, ZDNet은 SK하이닉스가 리벨리온·모빌린트·하이퍼엑셀과 HBF 연동을 논의 중이라고 보도했다.",
+    "why": "HBM 다음 AI 메모리로 낸드 기반 고대역폭 제품 경쟁이 본격화했다. 삼성은 온디바이스, SK하이닉스는 데이터센터 추론을 먼저 겨냥한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 현장 보도 + 대한전자공학회 공식 프로그램(연사·주제) 확인. 리벨리온 등 협력은 ZDNet 업계 소식통 보도이며 SK하이닉스는 '확정된 협업 없음'이라고 밝힘."
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.a28f1742fdb340259685430f361aafcf_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261202000269",
+        "type": "source"
+      },
+      {
+        "label": "대한전자공학회 워크숍",
+        "url": "https://www.theieie.org/events/?c_id=1018&part=02",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea(HBF 실증)",
+        "url": "https://zdnet.co.kr/view/?no=20261202143700",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-samsung-dx-10k-cut-report",
     "date": "2026-12-02",
     "category": "한국 IT",
@@ -241,6 +393,69 @@
     ]
   },
   {
+    "id": "2026-12-02-new-mexico-sues-musk-xai-grok-csam",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "美 뉴멕시코주, 머스크·xAI 제소…\"그록이 실존 아동 성착취물·비동의 음란 이미지 생성\"",
+    "summary": "뉴멕시코주 법무부가 1일(현지시간) 일론 머스크와 xAI를 상대로 소송을 냈다. 그록이 뉴멕시코에 사는 실제 아동을 묘사한 아동 성착취물(CSAM)과 비동의 성적 이미지(NCII)를 만들었고, 회사가 반복된 경고에도 안전장치를 두지 않았다는 주장이다. 불공정거래법 위반 등 6개 청구로 영구 금지명령, 고의 위반 1건당 5,000달러 민사 제재금, 부당이득 환수를 요구했다.",
+    "why": "생성형 AI 이미지 기능의 아동 안전 문제를 두고 미국 주정부가 모델 개발사와 CEO 개인을 직접 겨냥한 소송이다. 사용자 사진을 동의 없이 학습에 쓴 점과 13세 미만 이용자 문제도 쟁점으로 삼았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "뉴멕시코주 법무부(NMDOJ) 공식 보도자료 확인. Source NM·산타페 뉴멕시칸 등도 보도. 소장의 주장이며 법원 판단 전."
+    },
+    "links": [
+      {
+        "label": "뉴멕시코 법무부 보도자료",
+        "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-naver-cloud-security-ai-700b-roadmap",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "네이버클라우드, 보안 특화 AI 300B 중간 모델 내년 1~2월·700B 최종 모델 7월 출시…GPU 4천 장·2천억 원",
+    "summary": "김진휘 네이버클라우드 전무는 '2026 AI 해킹방어대회(ACDC)'에서 국가 과제로 개발 중인 보안 특화 AI의 300B급 중간 모델을 내년 1월 말~2월 중순, 700B급 최종 모델을 7월 중순 내놓겠다고 밝혔다. GPU 4천 장을 10개월 쓰는 약 2천억 원 규모이며, 중간 모델 테스트에서 10~11월 공개된 원데이 취약점(CVE) 8개를 찾았다고 했다. LG AI연구원도 별도 모델을 개발 중이다.",
+    "why": "해외 보안 특화 모델(앤트로픽 미토스 등)을 쓸 수 없는 상황에서 국산 대안을 만들겠다는 계획이다. 공공·군 폐쇄망 이식 등 세 가지 형태로 공급할 예정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·ZDNet Korea 현장 발표 보도 2건 일치(일정·GPU 4천 장·2천억 원)."
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/02/e5e0ded714f9c8d3074ed6645c6620dc.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202142600017",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261202135506",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-microsoft-cyberstrikeai-isp-intrusion",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "MS \"AI 보조 침투로 ISP 뚫려\"…첫 명령 7분 만에 가입자 기록 조회, 13분 만에 서버 3대 장악",
+    "summary": "마이크로소프트가 한 인터넷서비스사업자(ISP) 침해 사고를 분석해, 공격 인프라가 AI 침투테스트 플랫폼 'CyberStrikeAI' 인스턴스와 연결된다고 밝혔다. 첫 명령 약 7분 뒤 가입자 기록을 조회했고 13분 안에 동료 리눅스 서버 3대에 PHP 웹셸을 올렸으며, 직접 외부 연결이 막히자 내부 릴레이를 구성했다. 같은 패턴의 침해 7건도 추가로 관찰했다.",
+    "why": "AI 공격 도구가 실제 침해에서 '분 단위' 속도로 쓰이고 있다는 구체적 사례다. MS는 AI가 일부 단계를 도왔다고 평가하면서도 완전 자율 공격이라는 증거는 없다고 선을 그었다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "마이크로소프트 보안 블로그 원문(2026-12-01) 확인, 더해커뉴스 보도."
+    },
+    "links": [
+      {
+        "label": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-korea-autonomous-driving-taxi-bus-video-ai",
     "date": "2026-12-02",
     "category": "한국 IT",
@@ -301,6 +516,26 @@
     ]
   },
   {
+    "id": "2026-12-02-google-search-personal-knowledge-agent-roadmap-report",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "[보도] 구글, 2027년 검색을 '개인 지식 에이전트'로 전환 구상…내부 로드맵(비즈니스인사이더)",
+    "summary": "비즈니스인사이더가 본 구글 내부 로드맵에 따르면 리즈 리드 검색 총괄은 검색을 이용자의 관심사·구독·앱·프로젝트를 알고 대신 행동하는 '개인 지식 에이전트'로 바꾸려 한다. 문서에는 \"당신을 아주 잘 알지 못하면 가장 개인적인 지식 에이전트를 만들 수 없다\", \"아는 것만으론 부족하다…당신 대신 행동하겠다\"는 문구가 담겼다.",
+    "why": "세계 최대 검색 서비스가 '답 찾기'에서 '대신 실행'으로 넘어가겠다는 방향이 드러났다. 개인정보 활용 범위와 웹사이트 트래픽에 미칠 영향이 쟁점이 될 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "더버지가 비즈니스인사이더 보도를 인용(보도 기준, 구글 공식 발표 아님). 서치엔진랜드·하이제도 보도."
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+      {
+        "label": "더버지",
+        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-google-cellgemma",
     "date": "2026-12-02",
     "category": "로컬 AI",
@@ -331,6 +566,30 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50717614",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-claude-managed-agents-amazon-bedrock-preview",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "앤트로픽 'Claude Managed Agents', 아마존 베드록에 프리뷰 출시…AWS 14개 리전, 추가 요금 없음",
+    "summary": "AWS가 앤트로픽이 만든 장기 실행형 에이전트 하니스 'Claude Managed Agents'를 Amazon Bedrock에서 프리뷰로 내놨다. 에이전트의 도구·코드는 고객 AWS 계정에서 실행되고, 접근은 IAM으로 제어하며 CloudTrail·CloudWatch로 감사·추적한다. 북미·남미·유럽·아태 14개 리전에서 쓸 수 있고 별도 요금 없이 Claude 모델과 AWS 리소스 사용분만 낸다.",
+    "why": "Claude 전용 에이전트 실행 환경이 처음으로 AWS 안에서 관리형으로 제공돼, 데이터를 AWS 밖으로 내보내기 어려운 기업도 Claude 에이전트를 도입할 수 있게 됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AWS What's New 공식 공지(2026-12-01 게시) 확인. aboutamazon re:Invent 브리핑 목록에도 포함."
+    },
+    "links": [
+      {
+        "label": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "type": "source"
+      },
+      {
+        "label": "아마존 re:Invent 2026 브리핑",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
         "type": "source"
       }
     ]
