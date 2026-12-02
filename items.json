@@ -30,6 +30,61 @@
     ]
   },
   {
+    "id": "2026-12-02-update-modu-ai-brand-services",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "업데이트: '모두의 AI' 공동 브랜드 확정…SKT '에이닷올'(전화·문자)·카카오 '톡톡박사'(카톡)·KT '이음큐브'(TV) 15일 동시 출시",
+    "summary": "과기정통부는 SK텔레콤·카카오·KT 3개 컨소시엄이 국내 AI 모델로 만든 대국민 서비스를 15일 공동 브랜드 '모두의 AI'로 동시 출시한다고 밝혔다. 서비스명은 SKT '에이닷올'(전화·문자로 이용), 카카오 '톡톡박사'(카카오톡에서 캐릭터 '복심이'와 질문·확인·신청까지), KT '이음큐브'(부동산·쇼핑 등 생활 정보, TV에서도 이용)다.",
+    "why": "출시일(15일)에 이어 실제 이용 창구가 확정됐다. 스마트폰 앱에 익숙하지 않은 사람도 전화·카톡·TV로 국산 AI를 쓰게 하겠다는 구상이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "과기정통부 발표를 연합뉴스·지디넷코리아가 각각 보도, 내용 일치"
+    },
+    "image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/23/PYH2026112316700001300_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202047600017",
+        "type": "source"
+      },
+      {
+        "label": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20261202110001",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-update-megaspeed-records-reuters",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "업데이트: [보도] 로이터 \"메가스피드 내부 문건에 엔비디아 장비 관련 계약 110건·133억 달러…알리바바 싱가포르 법인 대형 항목\"·루비오 \"조사해야\"",
+    "summary": "로이터는 메가스피드 내부 문건에서 2024~2025년 수출통제 대상 엔비디아 하드웨어 관련 계약 승인 110건, 총 133억 달러(보증금·대출·중복 거래 포함)가 확인됐다고 1일 보도했다. 알리바바 소유 싱가포르 법인 에이펙스 관련 항목에는 2025년 3월 컴퓨팅 시스템 615개에 대한 환불 가능 보증금 21억 2,000만 달러, 블랙웰 시스템 440개 15억 2,000만 달러가 있었고, 말레이시아 자회사는 미 블랙리스트 기업 인스퍼와 지분 관계가 있는 아이브레스에서 GB300 모듈 249개(8억 400만 달러) 등을 샀다. 문건은 장비가 중국에 들어갔다는 사실까지는 보여주지 않는다. 마코 루비오 국무장관은 칩 유출 가능성은 조사해야 할 국가안보 문제라고 말했다.",
+    "why": "젠슨 황이 하원에서 \"내가 아는 한 메가스피드는 칩을 빼돌리지 않았다\"고 증언하기 몇 시간 전 나온 문건이라, 12월 3일 상원 은행위 공개 증언에서 쟁점이 될 전망이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 단독(내부 문건) 내용을 스트레이츠타임스(로이터 전문)·더버지·지디넷코리아로 확인. 로이터는 실제 이행 여부·최종 사용자는 확인 못 했다고 밝힘. 루비오 발언은 블룸버그·CNBC 보도 기준(지디넷코리아 인용)"
+    },
+    "image": "https://image.zdnet.co.kr/2024/11/19/f238aa2a8b0e7e871dc84dfe6c3ea7a6.jpg",
+    "links": [
+      {
+        "label": "스트레이츠타임스(로이터)",
+        "url": "https://www.straitstimes.com/business/megaspeed-records-reveal-us13-billion-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier",
+        "type": "source"
+      },
+      {
+        "label": "더버지",
+        "url": "https://www.theverge.com/tech/1047920/megaspeed-reportedly-recorded-13-3-billion-in-nvidia-ai-hardware-contracts",
+        "type": "source"
+      },
+      {
+        "label": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20261202094149",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-update-jensen-huang-house-testimony",
     "date": "2026-12-02",
     "category": "AI·IT",
@@ -186,6 +241,36 @@
     ]
   },
   {
+    "id": "2026-12-02-korea-autonomous-driving-taxi-bus-video-ai",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "정부, 택시·버스 원본 영상으로 자율주행 AI 학습 허용…실증차 3,000대·예산 610억→8,240억 원(전기차 경쟁력 강화방안)",
+    "summary": "정부가 비상경제장관회의에서 발표한 '전기차 산업 경쟁력 강화방안'에서 AI 학습 목적에 한해 택시·버스 운송회사·보험사 등 제3자가 가진 원본 영상 데이터를 자율주행 AI 학습에 쓰도록 실증특례를 적용하고, 개인정보보호법 개정을 검토하기로 했다. 자율주행 실증도시를 내년 4~5곳 추가하고 실증차를 3,000대로 늘리며 관련 예산은 올해 610억 원에서 내년 8,240억 원으로 늘린다. 한국형 자율주행 AI 모델(E2E·VLA)에 국비 549억 원을 투입해 2028년 선도국 수준 상용화를 목표로 한다.",
+    "why": "정부는 한국의 자율주행 기술이 미국보다 13.6개월 뒤처졌다고 본다. 가장 큰 약점인 주행 데이터 부족을 개인정보 규제 완화로 풀겠다는 것으로, 무인 자율주행 사업자 제도화와 전국 50개 노선·구역 무인 DRT(내년 6월~)도 함께 담겼다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·이투데이·뉴스핌·전자신문 등 복수 보도에서 관계부처 합동 발표 내용 일치 확인"
+    },
+    "image": "https://img7.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113010330005400_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스(자율주행)",
+        "url": "https://www.yna.co.kr/view/AKR20261202087500003",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261201187000002",
+        "type": "source"
+      },
+      {
+        "label": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2655515",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-ibm-granite-docling-v2-2b",
     "date": "2026-12-02",
     "category": "로컬 AI",
@@ -246,6 +331,167 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50717614",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-chatgpt-korea-in-app-revenue-no1-sensortower",
+    "date": "2026-12-02",
+    "category": "한국 IT",
+    "title": "챗GPT, 올해 국내 모바일 앱 인앱결제 수익 1위…게임 제쳐, 클로드의 약 8배(센서타워)",
+    "summary": "센서타워에 따르면 챗GPT가 올해 게임을 포함한 국내 모든 모바일 앱 가운데 인앱결제 수익 1위를 차지했고, AI 어시스턴트 2위 클로드의 약 8배였다. 11월 수익은 국내 출시 후 월간 최대였고, 앱·웹 합산 국내 월평균 이용자는 약 3,000만 명으로 추산됐다. 8월 시작한 챗GPT 광고는 여행·관광이 24.1%로 가장 많았다.",
+    "why": "전통적으로 모바일 게임이 독식하던 한국 앱 매출 1위를 AI 구독 서비스가 차지했다. 국내 AI 시장에서 외산 서비스 쏠림이 수치로 확인된 셈으로, 15일 출시되는 정부 '모두의 AI'와 대비된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "센서타워 분석을 연합뉴스·중앙이코노미뉴스·컨슈머타임스 등이 보도, 수치 일치"
+    },
+    "image": "https://img3.yna.co.kr/photo/ap/2026/10/16/PAP20261016025401009_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202038200017",
+        "type": "source"
+      },
+      {
+        "label": "중앙이코노미뉴스",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=568075",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-cerebras-nvidia-disaggregated-inference",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "세레브라스·엔비디아 다년 협력…GB300이 프리필, CS-3가 토큰 생성 맡는 '분리 추론', 세레브라스 주가 17%↑",
+    "summary": "세레브라스와 엔비디아가 프롬프트 처리(prefill)는 엔비디아 GB300 NVL72, 토큰 생성(decode)은 세레브라스 CS-3가 맡고 엔비디아 오픈소스 Dynamo가 조율하는 분리 추론 협력을 발표했다. 연내 세레브라스 클라우드에서 제공하고 고객 데이터센터 배치도 시작했으며, 2027년 로드맵에는 베라 루빈 NVL72와 CS-4·CS-5가 들어간다. 발표 뒤 세레브라스 주가는 17.29% 올랐다(CNBC).",
+    "why": "추론 시장에서 경쟁하던 두 회사가 손잡았다. 에이전트 시대에 '빠른 토큰 생성'이 별도 시장이 됐다는 뜻이고, 엔비디아가 경쟁 칩까지 자기 소프트웨어(Dynamo) 생태계로 끌어들이는 모양새다. 다만 엔비디아 조합의 성능 수치는 발표되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "세레브라스 공식 보도자료(GLOBE NEWSWIRE) + CNBC 보도 교차 확인"
+    },
+    "image": "https://cdn.sanity.io/images/e4qjo92p/production/21fa43f6d541115e57887beb1155bddc7541ae71-2400x1260.jpg?w=1200&h=630&fit=max&auto=format",
+    "links": [
+      {
+        "label": "세레브라스 보도자료",
+        "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-caveling-2-mini",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "'Caveling-2-Mini' 공개…Inkling-2-Mini의 과잉 사고 줄인 후학습판, 추론 토큰 43.1%↓·정확도 100.5% 유지 주장, Apache 2.0",
+    "summary": "caveman.so가 Thinking Machines의 Inkling-2-Mini(26B/활성 3.4B 루프형 MoE)를 후학습해 반복 자기검증·막다른 추론을 줄인 Caveling-2-Mini를 공개했다. 자체 측정으로 xhigh 설정 9개 벤치마크에서 기본 모델 정확도의 100.5%를 유지하면서 추론 토큰을 43.1% 줄였고(답변 완료까지 추정 1.71배 빠름), 학습하지 않은 비전 벤치마크에서도 정확도 99.3%·출력 토큰 54.0% 감소였다고 밝혔다. 아키텍처·토크나이저·채팅 템플릿은 그대로다.",
+    "why": "Inkling-2-Mini는 로컬에서 인기지만 생각이 길다는 지적을 받아 왔다. 같은 하드웨어에서 답을 더 빨리 받을 수 있는 그대로 교체형 대안이다. 단, 대부분 단일 실행 결과이고 신뢰구간은 계산하지 않았다고 스스로 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "제작사 공식 블로그 + Hugging Face 모델 카드(Apache 2.0, base_model Inkling-2-Mini) 확인. 성능 수치는 제작사 자체 측정. HN 토론 81점"
+    },
+    "image": "https://caveman.so/news/introducing-caveling-2-mini/og.png",
+    "specs": {
+      "params": "26B 총 / 3.4B 활성 (Inkling-2-Mini 기반)",
+      "license": "Apache 2.0",
+      "context": "1M",
+      "modality": "텍스트·이미지"
+    },
+    "links": [
+      {
+        "label": "caveman.so 블로그",
+        "url": "https://caveman.so/news/introducing-caveling-2-mini",
+        "type": "source"
+      },
+      {
+        "label": "caveman-so/caveling-2-mini",
+        "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+        "type": "huggingface"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50721160",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-aws-trainium3sr-graviton5-p7-verarubin",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "AWS, SRAM 칩 결합 추론 시스템 'Trainium3SR'·Graviton5 인스턴스 6종·Nitro v7·P7-VeraRubin 공개…엔비디아 GPU 2028년까지 200만 개 추가",
+    "summary": "AWS가 Trainium3에 새 SRAM 기반 칩을 짝지어 추론을 더 빠르고 전력 효율적으로 만든 Trainium3SR, Graviton5 인스턴스 6종, Nitro v7, 엔비디아 베라 루빈 기반 EC2 P7-VeraRubin 울트라서버·P7-Rubin 인스턴스를 발표했다. 내년 출시 예정인 Trainium4는 성능 목표를 이미 넘어서고 있다고 했고, 가먼 CEO는 2028년 말까지 엔비디아 GPU 200만 개를 추가하며 현재 '14초마다 AI 칩 1개'를 설치 중이라고 말했다(DCD).",
+    "why": "자체 칩(Trainium)과 엔비디아 GPU를 동시에 늘리는 '양손 전략'이 수치로 드러났다. 추론 수요 폭증에 대응해 SRAM으로 속도를 끌어올리는 흐름(세레브라스·그록 등)에 AWS도 합류했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아마존 공식 뉴스 브리핑(Trainium3SR·Graviton5·Nitro v7·P7·14초) + 데이터센터다이내믹스(GPU 200만 개 발언) 교차 확인"
+    },
+    "image": "https://media.datacenterdynamics.com/media/images/MG_AWS.2e16d0ba.fill-1200x630.png",
+    "links": [
+      {
+        "label": "아마존 리인벤트 뉴스 브리핑",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+        "type": "source"
+      },
+      {
+        "label": "DCD(GPU 200만 개)",
+        "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-aws-greenlight-bedrock-gateway-agents",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "AWS 리인벤트: 에이전트 규칙 강제 'AWS Greenlight'·비용 통제 'Bedrock Gateway'·스마트 라우팅·에이전트용 IAM 공개",
+    "summary": "맷 가먼 AWS CEO 기조연설에서 자연어로 정한 업무 규칙을 자동 추론(automated reasoning)으로 결정적 규칙으로 바꿔 에이전트 바깥에서 행동을 검사·차단하는 AWS Greenlight(프리뷰)가 공개됐다. 사용자·그룹·IAM 역할별 달러 예산 한도를 거는 Amazon Bedrock Gateway와, 같은 모델 계열(앤트로픽·오픈AI) 안에서 요청 난이도에 맞춰 모델을 고르는 스마트 라우팅(둘 다 제한 프리뷰), 에이전트마다 별도 신원을 주는 AWS IAM for agents도 함께 나왔다.",
+    "why": "기업들이 에이전트를 시범 단계에서 실제 업무로 옮길 때 가장 걸리는 신뢰·비용·권한 문제를 클라우드 1위 사업자가 정면으로 겨냥했다. AWS는 Bedrock에서 추론을 돌리는 조직이 30만 곳이 넘는다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아마존 공식 리인벤트 뉴스 브리핑 + AWS 뉴스 블로그 원문 확인, 패스트컴퍼니 보도 교차"
+    },
+    "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/ambitious-agents.png",
+    "links": [
+      {
+        "label": "AWS 뉴스 블로그",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+        "type": "source"
+      },
+      {
+        "label": "아마존 리인벤트 뉴스 브리핑",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-aws-athena-duckdb",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "AWS, 분석 서비스 엔진을 DuckDB로 통일…Athena부터 프리뷰, EMR·Redshift로 2027년 확대",
+    "summary": "AWS가 Amazon Athena를 DuckDB 기반으로 바꾼 버전을 프리뷰로 내놓고, DuckDB를 AWS 분석 서비스 공통 엔진·DuckDB SQL을 공통 언어로 삼겠다고 밝혔다. EMR과 Redshift에도 DuckDB를 넣고 2027년 동안 다른 서비스로 넓힌다. 더뉴스택에 따르면 AWS는 Athena 엔진 v3 대비 최대 2배 빠른 쿼리, 100GB 이상 쿼리에서 최대 50% 비용 절감을 내세웠다.",
+    "why": "오픈소스 임베디드 분석 DB였던 DuckDB가 클라우드 1위 사업자의 표준 분석 엔진이 된다. AWS는 개발사 인수(약 3개월 전) 이후 에이전트가 쏟아내는 대량 쿼리에 맞춰 분석 스택을 재편하고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아마존 공식 뉴스 브리핑 + 더뉴스택 보도 교차 확인(성능 수치는 AWS 주장)"
+    },
+    "image": "https://cdn.thenewstack.io/media/2026/12/62cd75e9-img_6136-1-scaled.jpg",
+    "links": [
+      {
+        "label": "아마존 리인벤트 뉴스 브리핑",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+        "type": "source"
+      },
+      {
+        "label": "더뉴스택",
+        "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/",
         "type": "source"
       }
     ]
@@ -348,6 +594,41 @@
         "label": "영국 NCSC 블로그",
         "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-ai2-dr-tulu-2-4b",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "Ai2 'DR Tulu 2' 공개…4B 완전 공개 딥리서치 에이전트, 오픈 DR 에이전트 10개 중 9개 벤치마크 1위 주장, Apache 2.0",
+    "summary": "Ai2가 Qwen3.5-4B에 증류 없이 강화학습만 적용한 딥리서치 에이전트 DR-Tulu2-4B와, 문서 모음으로 오프라인 검색 학습 환경을 자동으로 만드는 프레임워크 DR-Anything을 공개했다. 오픈 DR 에이전트 중 10개 벤치마크 중 9개에서 최고 성능이며, 가장 강한 오픈 기준(Tongyi DeepResearch)보다 평균 9.7점 높다고 밝혔다. 시뮬레이션 학습의 검색 API 비용은 17.52달러로 실제 웹(4,548달러)보다 크게 낮았다고 한다.",
+    "why": "4B면 노트북·소형 GPU에서도 돌릴 수 있는 크기다. 가중치·학습 코드·환경까지 모두 공개돼, 유료 검색 API 없이 자기 문서로 딥리서치 에이전트를 직접 학습시킬 수 있는 길이 열렸다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ai2 공식 블로그 + Hugging Face 모델 카드 + GitHub 저장소 확인(성능은 Ai2 자체 평가)"
+    },
+    "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png",
+    "specs": {
+      "params": "4B (Qwen3.5-4B 기반)",
+      "license": "Apache 2.0",
+      "modality": "텍스트(검색 에이전트)"
+    },
+    "links": [
+      {
+        "label": "Ai2 블로그",
+        "url": "https://allenai.org/blog/dr-tulu2",
+        "type": "source"
+      },
+      {
+        "label": "allenai/DR-Tulu2-4B",
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+        "type": "huggingface"
+      },
+      {
+        "label": "allenai/dr-tulu2",
+        "url": "https://github.com/allenai/dr-tulu2",
+        "type": "github"
       }
     ]
   },
