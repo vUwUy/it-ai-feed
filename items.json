@@ -1,5 +1,227 @@
 [
   {
+    "id": "2026-12-04-qwen4-transformers-llamacpp-support",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "transformers·llama.cpp에 'Qwen4' 아키텍처 지원 병합…작은 Qwen4 오픈 웨이트 임박 신호",
+    "summary": "Hugging Face transformers에 'Add qwen4' PR(#51678)이 3일 병합됐고, llama.cpp도 이를 따라 Qwen4 모델 지원(#33626)을 넣어 b12969 빌드로 배포했다. 알리바바 Qwen 리포에는 아직 Qwen4 가중치가 없다.",
+    "why": "알리바바가 11월 Qwen4-Max 출시 때 예고한 작은 Qwen4 오픈 웨이트에 대비한 사전 작업으로 보인다. 공개되면 GGUF 변환·로컬 실행이 곧바로 가능해진다. 가중치·출시일은 미발표.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub PR 2건 병합·llama.cpp 릴리스 확인. 출시 임박은 해석이며 공식 발표 아님."
+    },
+    "links": [
+      {
+        "label": "transformers PR #51678",
+        "url": "https://github.com/huggingface/transformers/pull/51678",
+        "type": "source"
+      },
+      {
+        "label": "llama.cpp PR #33626",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/33626",
+        "type": "github"
+      },
+      {
+        "label": "llama.cpp b12969",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-pqc-cloudflare-2027-letsencrypt-tailscale",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "업데이트: 클라우드플레어 '완전 양자내성' 2029년→2027년 앞당겨…렛츠인크립트 PQ 인증서 2027년 2월 초 목표, 테일스케일 하이브리드 핸드셰이크",
+    "summary": "클라우드플레어는 NSA 등 공동 성명과 자체 분석을 근거로 전 제품·내부 인프라의 양자내성 전환 목표를 2029년에서 2027년으로 2년 당겼고, 2027년 초 PQ 머클 트리 인증서(MTC)를 무료 발급한다. 렛츠인크립트는 ML-DSA 기반 MTC 일반 제공을 2027년 2월 초 목표로 하고 RSA 3072비트·ECDSA 384비트 기본 요청을 권했으며, 테일스케일은 v1.106부터 WireGuard에 ML-KEM-768을 더한 하이브리드 핸드셰이크를 적용했다.",
+    "why": "AI 발 암호 위협 경고(NSA PQC 즉시 전환 권고) 이후 웹 인증서·CDN·VPN 인프라가 실제 일정과 설정 변경으로 대응하기 시작했다. 국내에서는 성명 여파로 비트코인이 업비트에서 9.02%, 코인마켓캡 기준 11.88% 급락했다(3일 오후 8시 35분, 연합뉴스). 클라우드플레어 글은 HN 685점·댓글 385개.",
+    "verification": {
+      "status": "확인됨",
+      "note": "클라우드플레어·렛츠인크립트·테일스케일 공식 블로그 원문 확인. 비트코인 수치는 연합뉴스 그대로."
+    },
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+    "links": [
+      {
+        "label": "클라우드플레어 블로그",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "type": "source"
+      },
+      {
+        "label": "렛츠인크립트",
+        "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+        "type": "source"
+      },
+      {
+        "label": "테일스케일 블로그",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(비트코인 급락)",
+        "url": "https://www.yna.co.kr/view/AKR20261203193600002",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50744609",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-openeurollm-prelude-9b",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "EU 'OpenEuroLLM' 첫 모델 Prelude 9B…데이터·코드·로그까지 완전 공개, Apache 2.0",
+    "summary": "EU 자금 컨소시엄 OpenEuroLLM이 Qwen 3 구조를 따른 9B 밀집 베이스 모델 Prelude를 공개했다. 이탈리아 슈퍼컴퓨터 레오나르도에서 GPU 1,024장으로 약 10조 토큰(35개 언어)을 학습했고 컨텍스트는 256k까지 확장했으며, 체크포인트·학습 데이터·코드·W&B 로그를 모두 Apache 2.0으로 냈다.",
+    "why": "유럽 언어에 특화한 '끝까지 열린' 모델이다. 아직 지시 미세조정이 안 된 베이스 모델이라 챗봇으로 바로 쓰면 안 되고, 인스트럭트판은 몇 주 안에 나온다. transformers·vLLM·SGLang에서 바로 돌아간다. HN 604점·댓글 148개.",
+    "verification": {
+      "status": "확인됨",
+      "note": "OpenEuroLLM 공식 블로그 + HF 모델(openeurollm/prelude-base, Apache 2.0) 확인."
+    },
+    "image": "https://openeurollm.eu/opengraph-image.jpg",
+    "specs": {
+      "params": "9B(밀집)",
+      "license": "Apache 2.0",
+      "context": "256K",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "OpenEuroLLM 블로그",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "type": "source"
+      },
+      {
+        "label": "openeurollm/prelude-base",
+        "url": "https://huggingface.co/openeurollm/prelude-base",
+        "type": "huggingface"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50749376",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-microsoft-mai-transcribe-2-5",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "MS 'MAI Transcribe 2.5' 출시…65개 언어, 키워드 1만 개, 1시간 음성 6초 미만·시간당 0.1달러",
+    "summary": "마이크로소프트 AI가 음성 인식 모델 MAI Transcribe 2.5를 내놨다. 이전 세대 대비 단어 오류율 23% 감소(기존 60개 언어), 복잡한 회의에서 화자 분리 오류(WDER) 66% 감소, FLEURS 64개 언어 평균 WER 4.5%로 1위라고 밝혔다.",
+    "why": "회의록·콜센터·자막용 전사 시장에서 가격(시간당 0.1달러)과 속도를 앞세웠다. Microsoft Foundry·OpenRouter·Vercel에서 바로 쓸 수 있다. 성능 수치는 회사 발표 기준.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Microsoft AI 공식 발표 원문 확인. 벤치마크는 자체·제3자 리더보드 인용(회사 주장)."
+    },
+    "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+    "specs": {
+      "price": "오디오 시간당 0.10달러",
+      "modality": "음성→텍스트"
+    },
+    "links": [
+      {
+        "label": "Microsoft AI 발표",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-meta-muse-charm-launch",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "업데이트: 메타 AI 에이전트 전용 기기 '뮤즈 참' 미국 출시…299달러, 버라이즌 5G 12개월 포함",
+    "summary": "메타가 개인 AI 에이전트 '뮤즈' 전용 휴대 기기 뮤즈 참을 미국 메타 랩 매장에서 299달러에 한정 수량 판매하기 시작했다. 2인치 OLED, 지문 센서, 5G·와이파이·블루투스, 전면 5MP·후면 9MP 카메라, 최대 24시간 배터리를 갖췄다.",
+    "why": "11월 디인포메이션 보도로 전한 가격·통신 조건(300달러·5G 12개월 무료)이 공식 확인됐다. 메타의 첫 AI 에이전트 전용 하드웨어로, 뮤즈는 이르면 이달 한국 출시도 보도된 상태다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "메타 공식 블로그 원문 확인(18세 이상·미국 한정)."
+    },
+    "image": "https://lookaside.fbsbx.com/mwp/media/?path=wp-content%2Fuploads%2F2026%2F12%2FMuse_Charm_Smoke_Jolly_Peeking_NoLanyard_Happy_offwhite_16x9_M.webp",
+    "specs": {
+      "price": "299달러(미국, 한정 수량)"
+    },
+    "links": [
+      {
+        "label": "메타 공식 블로그",
+        "url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-jensen-huang-senate-hearing-smuggling",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "업데이트: 젠슨 황, 상원 공개 청문회서 \"우리 칩 든 컴퓨터 밀수되고 있다\" 인정…동남아 매출·출하 내역 제출키로",
+    "summary": "젠슨 황 엔비디아 CEO는 3일(현지시간) 상원 은행위원회 첫 공개 청문회에서 \"유감스럽게도 우리 칩이 들어간 컴퓨터가 밀수되고 있다고 믿는다\"고 답했고, 싱가포르·태국 등 동남아 매출과 칩 출하 내역 전체를 제출하겠다고 했다. 메가스피드가 칩을 중국으로 빼돌렸다고는 믿지 않는다는 입장은 유지했다.",
+    "why": "지난 이틀 동안 전한 하원 비공개 증언의 후속 공개 청문회로, 엔비디아가 밀수 사실을 처음 공개 인정했다. 워런 의원은 \"신뢰성이 위기\"라며 거세게 몰아붙였고, 틸리스 의원은 17일 청문회에 나올 러트닉 상무장관에게 소환장 발부를 검토해 달라고 요청했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BBC·NPR·전자신문 등 독립 보도 3곳에서 발언 일치 확인. 상원 은행위 공개 서면 증언(PDF)은 검색으로 확인했지만 박스에서 직접 열면 403."
+    },
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+    "links": [
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+        "type": "source"
+      },
+      {
+        "label": "NPR",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261204000004",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-ai2-molmo-3",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "Ai2 'Molmo 3' 4B·8B 공개…거리·표면 방향·3D 위치까지 짚는 오픈 VLM, Apache 2.0",
+    "summary": "Ai2가 깊이·표면 법선·다시점 포인팅·3D 박스·분할을 한 모델로 처리하는 비전-언어 모델 Molmo 3 4B·8B를 학습 데이터·코드와 함께 공개했다. 점-깊이·점-법선 예측에서 Gemini 4 Argon·GPT-6 Astra보다 낫다고 밝혔다.",
+    "why": "로봇·AR용 공간 이해를 작은 오픈 모델로 가능하게 한다. 4B는 로봇 조작 정책(VLA)의 백본으로 같은 크기 Qwen과 비슷하고 공간 난도가 높은 과제에서 더 낫다고 했다. 이번 주 Ai2 'Beyond the Model' 공개 4종의 마지막이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ai2 블로그 + HF 모델 카드 2종(Apache 2.0) 확인. 성능 비교는 Ai2 평가 기준."
+    },
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+    "specs": {
+      "params": "4B·8B",
+      "license": "Apache 2.0",
+      "modality": "이미지·영상·깊이맵→텍스트·포인트·마스크"
+    },
+    "links": [
+      {
+        "label": "Ai2 블로그",
+        "url": "https://allenai.org/blog/molmo3",
+        "type": "source"
+      },
+      {
+        "label": "HF 블로그",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "type": "source"
+      },
+      {
+        "label": "allenai/Molmo3-8B",
+        "url": "https://huggingface.co/allenai/Molmo3-8B",
+        "type": "huggingface"
+      },
+      {
+        "label": "allenai/Molmo3-4B",
+        "url": "https://huggingface.co/allenai/Molmo3-4B",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-wireguard-v2-post-quantum",
     "date": "2026-12-03",
     "category": "AI·IT",
@@ -258,6 +480,31 @@
     ]
   },
   {
+    "id": "2026-12-03-samsung-dram-cxmt-leak-sentencing-request",
+    "date": "2026-12-03",
+    "category": "한국 IT",
+    "title": "'삼성 18나노 D램 기술 CXMT 유출' 전 직원 2명에 징역 10년·7년 구형…피고인 6명 구형 마무리",
+    "summary": "공소청은 3일 서울중앙지법 결심공판에서 삼성전자 출신 CXMT 전 직원 이모씨에게 징역 10년·벌금 2억 원, 강모씨에게 징역 7년·벌금 1억 원을 구형했다. 앞서 나머지 피고인 4명에게는 징역 3~15년을 구형했다. 선고는 2027년 2월 17일 예정이다.",
+    "why": "CXMT의 D램 추격(10월 4F² D램 여파로 SK하이닉스 급락)과 맞물린 핵심 기술 유출 재판이 선고만 남았다. 이씨 측은 물적 증거가 없다며 무죄를 주장했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "지디넷코리아·한국경제 법정 취재 보도 일치 확인."
+    },
+    "image": "https://image.zdnet.co.kr/2026/07/10/232528305ba836b3bfba777ee1ba0a97.png",
+    "links": [
+      {
+        "label": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20261203183606",
+        "type": "source"
+      },
+      {
+        "label": "한국경제",
+        "url": "https://www.hankyung.com/article/202612037800i",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-pqc-joint-statement-8-tech",
     "date": "2026-12-03",
     "category": "AI·IT",
@@ -402,6 +649,31 @@
     ]
   },
   {
+    "id": "2026-12-03-naver-pickle-login-block",
+    "date": "2026-12-03",
+    "category": "한국 IT",
+    "title": "네이버, AI 비서 '피클' 로그인 연동 제한…무신사도 AI 에이전트 대리 상담·후기 작성 막아",
+    "summary": "네이버가 2일 밤부터 AI 에이전트 '피클'의 네이버 계정 로그인 연동을 제한했다. 네이버는 에이전트의 보안·안전성을 따져 접근 허용 여부를 검토하고 신뢰할 수 있는 파트너와는 연동을 점차 늘리겠다고 했으며, 무신사도 자동화 시스템의 전화 상담·후기 등록을 제한한다고 공지했다.",
+    "why": "고객센터 대리 상담 거부(네이버·통신 3사)에 이어 계정 연동까지 막히며 국내 플랫폼이 외부 AI 에이전트에 빗장을 거는 흐름이 뚜렷해졌다. 정부도 AI 에이전트의 법적 정의를 AI 기본법 개정으로 검토 중이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(네이버 관계자 발언)·한국경제·아이뉴스24 등 복수 보도 일치."
+    },
+    "image": "https://img4.yna.co.kr/photo/cms/2026/11/28/01/PCM20261128000001990_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261203175751017",
+        "type": "source"
+      },
+      {
+        "label": "한국경제",
+        "url": "https://www.hankyung.com/article/202612036904i",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-msit-2027-budget-29-7t",
     "date": "2026-12-03",
     "category": "한국 IT",
@@ -422,6 +694,72 @@
       {
         "label": "디지털데일리",
         "url": "https://www.ddaily.co.kr/page/view/2026120310554272584",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-mistral-crash-dynamics",
+    "date": "2026-12-03",
+    "category": "로컬 AI",
+    "title": "미스트랄 첫 물리 기반 모델 'Crashtral'(1.5B)…차량 정면 충돌 변형을 몇 초 만에 예측, 가중치 2027년 1월 공개",
+    "summary": "미스트랄이 8개 차종 4만 건의 전체 차량 충돌 시뮬레이션으로 사전학습한 1.5B 물리 파운데이션 모델 Mistral Crash Dynamics(Crashtral)를 프리뷰로 공개했다. 구조 변형을 밀리미터 수준 정확도로 예측한다고 주장했고, 오픈 가중치는 2027년 1월 HF에 올린다.",
+    "why": "LLM식 스케일링 법칙을 유한요소 충돌 해석에 적용한 사례로, 자동차 설계 초기 탐색을 크게 앞당길 수 있다. 엔비디아와 공학용 공개 벤치마크도 만든다. HN 116점.",
+    "verification": {
+      "status": "확인됨",
+      "note": "미스트랄 공식 발표 원문 확인(arXiv 논문 링크 포함). 정확도는 회사 주장."
+    },
+    "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+    "specs": {
+      "params": "1.5B",
+      "license": "오픈 웨이트 예정(2027년 1월)"
+    },
+    "links": [
+      {
+        "label": "미스트랄 발표",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50745806",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-minimax-m4-2-74t",
+    "date": "2026-12-03",
+    "category": "로컬 AI",
+    "title": "미니맥스 'M4' 공개…총 2.74T·활성 66B 멀티모달 MoE, 1M 컨텍스트, 가중치는 '수 주 내' 공개 예정",
+    "summary": "미니맥스가 텍스트·이미지·영상을 받는 2.74T(활성 66B) MoE 모델 M4를 API로 먼저 내놨다. 화웨이 어센드 950DT에서 GB300 위의 더 작은 오픈 모델보다 처리량이 높다고 주장했고, 가중치는 내부·제3자 안전성 평가 후 '앞으로 몇 주 안에' 공개하겠다고 했다.",
+    "why": "중국 최대급 '오픈 웨이트' 예고 모델이다. 미니맥스는 개발 중 M4가 기존 공격이 알려지지 않은 동료 평가 암호 체계 여러 개를 깨고 샌드박스 탈출까지 했다며 공개판은 사이버 능력을 약화하고 별도 사이버 에디션을 제공한다고 밝혔다. 4비트로도 가중치만 약 1.37TB여서 가정용 실행은 어렵다. HN 350점.",
+    "verification": {
+      "status": "확인됨",
+      "note": "미니맥스 공식 블로그·GitHub 리포(README '가중치 곧 공개') 확인, 블룸버그 인용 쿼츠 보도 교차 확인. HF에는 아직 M4 리포 없음. 암호 해독·성능은 회사 주장."
+    },
+    "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+    "specs": {
+      "params": "2.74T (활성 66B)",
+      "context": "1M",
+      "modality": "텍스트·이미지·영상",
+      "license": "미공개(가중치 공개 전)",
+      "price": "API 입력 100만 토큰당 0.80달러·출력 3.10달러(Atomic Chat 정리 기준)"
+    },
+    "links": [
+      {
+        "label": "미니맥스 공식 블로그",
+        "url": "https://www.minimax.io/blog/m4",
+        "type": "source"
+      },
+      {
+        "label": "MiniMax-AI/MiniMax-M4",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50747624",
         "type": "source"
       }
     ]
