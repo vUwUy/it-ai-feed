@@ -162,6 +162,30 @@
     ]
   },
   {
+    "id": "2026-12-03-openai-spacex-grok-build-deal",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "오픈AI, 스페이스X와 새 계약…Grok Build(옛 Cursor) 모델 공급 중단 계획 철회",
+    "summary": "오픈AI가 스페이스X와 새 합의를 맺어 Grok Build(옛 Cursor)에 모델 공급을 이어 가고 Astra 모델 접근을 더 많은 개발자·기업으로 넓힌다고 밝혔다(로이터). Grok Build는 Astra·Sol 6.2를 포함한 GPT-6 계열을 제공한다고 확인했고, 계약에는 모델과 출력 사용에 관한 보호 조항 강화가 들어갔다. 금액은 공개되지 않았다.",
+    "why": "오픈AI는 8월 스페이스X 인수 뒤 약관 준수를 확신할 수 없다며 11월 12일 공급 종료를 통보했었다. 이를 뒤집은 것으로, Grok Build 사용자의 GPT-6 계열 사용이 유지된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터(오픈AI 발표·Grok Build 확인 인용) + 테크크런치 독립 보도 확인."
+    },
+    "links": [
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/openai-reverses-plan-to-cut-spacexowned-grok-build-access-to-its-models-5063024",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-nsa-oncd-cisa-pqc-ai-crypto-discoveries",
     "date": "2026-12-03",
     "category": "AI·IT",
@@ -257,6 +281,30 @@
     ]
   },
   {
+    "id": "2026-12-03-google-play-korea-outlink-dec31",
+    "date": "2026-12-03",
+    "category": "한국 IT",
+    "title": "구글, 12월 31일부터 구글플레이 외부결제(아웃링크) 허용·수수료 개편…방미통위 시정명령 이행",
+    "summary": "구글 부사장단이 3일 김종철 방미통위 위원장과 면담하고 31일부터 구글플레이 외부결제 허용과 결제 수수료 개편을 시행하겠다고 밝혔다. 결제 방식별 최종 금액 표시, 제3자 결제 간소화, 앱 심사 진행 상황·지연 사유 안내도 도입한다.",
+    "why": "방미통위가 10월 28일 의결한 시정명령·과징금 429억 원의 후속 조치다. 방미통위는 UX 가이드라인과 앱 심사 개선이 구글 글로벌 정책에도 반영돼 해외에도 적용될 예정이라고 했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·뉴시스 독립 보도(방미통위 발표 기반) 확인."
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261203116400017",
+        "type": "source"
+      },
+      {
+        "label": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261203_0003894151",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-google-georgia-17b-data-center",
     "date": "2026-12-03",
     "category": "AI·IT",
@@ -302,6 +350,30 @@
       {
         "label": "TPS 체인지로그",
         "url": "https://tpsreport.news/changelog",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-foxconn-whitearmor-breach",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "폭스콘, 사이버 공격 확인…해커 그룹 WhiteArmor '55GB 탈취'·1,500만 달러 요구",
+    "summary": "폭스콘(훙하이)이 일부 그룹 정보 시스템이 공격받았다고 12월 2일 확인했다. WhiteArmor는 채용·직원 기록 등 파일 30,120개, 55GB를 훔쳤다며 비트코인 1,500만 달러를 요구했다. 폭스콘은 해당 서버를 격리·패치했고 IT 서비스와 운영은 정상이며 악성 암호화는 탐지되지 않았다고 했지만, 유출 데이터 종류·규모는 확인하지 않았다.",
+    "why": "애플·엔비디아 등의 핵심 위탁생산·AI 서버 업체가 침해를 공식 인정한 사건으로, 공급망 보안 측면에서 주목된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "폭스콘 공식 확인을 BleepingComputer·The Record가 각각 보도. 탈취 규모·요구액은 해커 측 주장."
+    },
+    "links": [
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+        "type": "source"
+      },
+      {
+        "label": "The Record",
+        "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
         "type": "source"
       }
     ]
