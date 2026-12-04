@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-04-samsung-hynix-drop-openai",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "삼성전자·SK하이닉스 장 초반 급등하다 6%대 급락…7일 연속 상승 멈춰",
+    "summary": "4일 삼성전자는 6.07% 내린 18만8,800원, SK하이닉스는 6.28% 내린 125만3,000원으로 마감했습니다. 오픈AI 매출 둔화 보도와 차익실현, 외국인 순매도가 겹쳤습니다.",
+    "why": "AI 수익화 의구심이 국내 메모리 대표주에 바로 번졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 종합 기사 확인"
+    },
+    "image": "https://img2.yna.co.kr/photo/cms/2026/10/29/29/PCM20261029000029990_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261204041351008",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-salesforce-sov-omni-1-mini",
     "date": "2026-12-04",
     "category": "로컬 AI",
@@ -176,6 +196,55 @@
     ]
   },
   {
+    "id": "2026-12-04-openai-q4-revenue-miss-wsj",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "[보도] 오픈AI 11월 연환산 매출 약 500억 달러로 정체…4분기 내부 목표보다 약 20% 낮아(WSJ)",
+    "summary": "WSJ에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억 달러로 두 달 전과 비슷했고, 내부 분기 목표보다 약 20% 낮았습니다. 둔화의 큰 원인으로 GPT-6.2의 부진한 데뷔가 꼽혔고, 오픈AI는 논평을 거부했습니다.",
+    "why": "AI 수익화 우려를 다시 키워 소프트뱅크(도쿄 장중 최대 10%↓)와 국내 반도체주가 함께 흔들렸습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "WSJ 보도를 Business Times(블룸버그)·연합뉴스가 인용 보도, 오픈AI 공식 확인 없음"
+    },
+    "image": "https://img2.yna.co.kr/photo/cms/2026/10/29/29/PCM20261029000029990_P4.jpg",
+    "links": [
+      {
+        "label": "Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(시장 반응)",
+        "url": "https://www.yna.co.kr/view/AKR20261204041351008",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-ollama-v0-40-21-qwen4",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "Ollama v0.40.21, Qwen4-35B-A3B 지원(llama.cpp b12973 반영)",
+    "summary": "Ollama 새 릴리스에서 알리바바 Qwen4-35B-A3B를 바로 받아 쓸 수 있게 됐고, 내장 llama.cpp가 b12973으로 올라갔습니다.",
+    "why": "오늘 나온 Qwen4 첫 오픈 웨이트를 Ollama에서 명령 한 줄로 돌릴 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트 확인"
+    },
+    "links": [
+      {
+        "label": "GitHub 릴리스",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "type": "source"
+      },
+      {
+        "label": "ollama/ollama",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-nvidia-teter-mellanox-china-agreement",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -201,6 +270,67 @@
     ]
   },
   {
+    "id": "2026-12-04-msit-ai-agent-marketplace",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "과기정통부 'AI 에이전트 마켓플레이스'·여행 에이전트 'AI 노리' 공개",
+    "summary": "과기정통부와 NIA가 카카오·카카오엔터프라이즈가 구축한 AI 에이전트 장터를 공개했습니다. 필요한 일을 자연어로 말하면 에이전트를 추천·체험할 수 있고, 놀유니버스와 만든 여행 에이전트 등 12종을 등록할 계획입니다.",
+    "why": "정부가 직접 에이전트 유통 창구를 열고 검수·안전성 검증까지 맡습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(과기정통부 발표) 확인"
+    },
+    "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203145200017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261203145200017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-minicpm5-15b-a2-5b",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "OpenBMB 'MiniCPM5-15B-A2.5B' 공개…폰·PC용 15B MoE(활성 2.5B), Apache 2.0",
+    "summary": "온디바이스 에이전트용 희소 MoE 모델로, 52만4,288 토큰 컨텍스트와 하이브리드 사고를 지원합니다. OpenBMB는 iPhone 18 Pro Max에서 초당 52토큰 디코딩을 냈다고 밝혔고, GGUF Q4_K_M은 8.49GiB, MLX 4비트 버전도 있습니다.",
+    "why": "8GB대 양자화로 노트북·폰에서 코딩·도구 호출 에이전트를 돌릴 수 있는 크기입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + 공식 GitHub 배포 문서 확인(속도는 회사 주장)"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM5-15B-A2.5B.png",
+    "specs": {
+      "params": "15B(활성 2.5B) MoE",
+      "license": "Apache 2.0",
+      "memory": "Q4_K_M 8.49GiB",
+      "context": "524K"
+    },
+    "links": [
+      {
+        "label": "HF 모델 카드",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "type": "source"
+      },
+      {
+        "label": "openbmb/MiniCPM5-15B-A2.5B",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "type": "huggingface"
+      },
+      {
+        "label": "openbmb/MiniCPM5-15B-A2.5B-MLX",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-MLX",
+        "type": "huggingface"
+      },
+      {
+        "label": "OpenBMB/MiniCPM",
+        "url": "https://github.com/OpenBMB/MiniCPM/blob/main/docs/deployment/minicpm5-15b-a2.5b/llama_cpp.md",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-microsoft-mai-transcribe-2-5",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -220,6 +350,31 @@
       {
         "label": "Microsoft AI 발표",
         "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-meta-muse-smartwatch-phone",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "메타 CTO 보즈워스 \"Muse로 스마트워치 부활, 스마트폰형 기기도 검토\"",
+    "summary": "앤드루 보즈워스 메타 CTO는 블룸버그 팟캐스트에서 이미 만들어 둔 스마트워치 설계를 Muse 덕분에 다시 추진하고, 큰 터치스크린의 스마트폰형 기기도 '검토하겠다'고 말했습니다. 구체적 제품·가격·출시일은 발표되지 않았습니다.",
+    "why": "뮤즈 참 이후 메타가 AI 에이전트 중심 기기 라인업을 넓히려 합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그 인터뷰를 MacRumors·9to5Google이 각각 보도"
+    },
+    "image": "https://images.macrumors.com/t/3pVQK-1LdtYzUGh0Iue-lJkVD1g=/2500x/article-new/2026/12/muse-charm.jpg",
+    "links": [
+      {
+        "label": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+        "type": "source"
+      },
+      {
+        "label": "9to5Google",
+        "url": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",
         "type": "source"
       }
     ]
@@ -346,6 +501,36 @@
     ]
   },
   {
+    "id": "2026-12-04-google-labs-pillowfort",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "구글 랩스 'Pillowfort' 공개…말·스케치로 2D·3D 게임 만드는 실험 도구",
+    "summary": "구글 랩스가 Gemini 4 모델로 2D·3D 브라우저 게임을 만들고 편집·공유·내보내기할 수 있는 무료 실험 도구 Pillowfort를 내놨습니다. ustwo 등 인디 개발사와 함께 만들었고, 미국·인도·일본 등 일부 국가의 18세 이상만 쓸 수 있습니다(한국 미포함).",
+    "why": "바이브 코딩이 게임 제작으로 넓어지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + 랩스 소개 페이지 + TechCrunch"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "type": "source"
+      },
+      {
+        "label": "Pillowfort",
+        "url": "https://labs.google.com/pillowfort/about",
+        "type": "buy"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-gemini-api-mid-conversation-instructions",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -426,6 +611,30 @@
     ]
   },
   {
+    "id": "2026-12-04-congress-chip-bills-ndaa",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "[보도] 美 의회, AI Overwatch·Chip Security·MATCH 법안을 국방수권법(NDAA)에 붙이기로…엔비디아·ASML 겨냥",
+    "summary": "블룸버그 보도에 따르면 팀 스콧 상원 은행위원장이 마지막으로 동의하면서, AI 칩 수출에 의회 심사를 넣는 AI Overwatch Act, 해외 칩 추적을 의무화하는 Chip Security Act, 동맹국 장비 수출 제한을 압박하는 MATCH Act가 국방 법안에 포함되게 됐습니다. 국방 법안이 양원을 통과하고 대통령이 서명해야 시행됩니다.",
+    "why": "행정부 재량으로 오락가락하던 대중 칩 규제가 법으로 굳어질 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그 보도를 AI Weekly·Business Standard(로이터) 등 복수 매체가 전함, 법안 미시행"
+    },
+    "links": [
+      {
+        "label": "AI Weekly(블룸버그 인용)",
+        "url": "https://aiweekly.co/alerts/scott-clears-ai-overwatch-chip-security-match-acts-for-ndaa",
+        "type": "source"
+      },
+      {
+        "label": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/us-congress-moves-closer-to-tougher-curbs-on-nvidia-chip-sales-to-china-126120400074_1.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-bfl-flux-3-1-image",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -471,6 +680,55 @@
       {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-aws-trainium4-cptc-4bit",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "AWS Trainium4, 하드웨어 내장 '트렐리스 코딩'으로 4비트 정밀도 이론 한계의 98% 달성",
+    "summary": "아마존은 Trainium4가 칩 안에서 CPTC(computed-permutation trellis coding)로 4비트 값을 묶어 인코딩해 이론적 정밀도 한계의 98%에 이른다고 밝혔습니다. AI 에이전트로 회로 전력 최적화를 1주 안에 끝내 핵심 회로 에너지 효율을 30% 높였다고도 했습니다.",
+    "why": "4비트 추론의 품질 손실을 하드웨어로 줄이겠다는 접근으로, 토큰 단가 경쟁과 직결됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Amazon Science 공식 블로그(re:Invent 기조연설 확장본) + arXiv 논문, 실사용 성능은 미측정"
+    },
+    "image": "https://cdn.amazon.science/dims4/default/8ba1302/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F39%2Fff%2F1bd73bdd467585886cb22b17edb4%2Fcptc-hero-buildin-dots-1920x1080.gif",
+    "links": [
+      {
+        "label": "Amazon Science",
+        "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+        "type": "source"
+      },
+      {
+        "label": "arXiv 2611.22019",
+        "url": "https://arxiv.org/pdf/2611.22019",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-anthropic-nasdaq-100",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "앤트로픽, 12월 21일 나스닥100 편입 확정(패스트 엔트리)",
+    "summary": "나스닥은 앤트로픽(ANT)이 신규 상장사 조기 편입 규정(Fast Entry)에 따라 12월 21일(미국 시간) 개장 전 나스닥100에 편입된다고 발표했습니다. 다른 편입·제외 종목은 12월 11일 장 마감 후 공개됩니다.",
+    "why": "지난달 상장한 앤트로픽에 지수 추종 자금이 대거 들어올 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "나스닥 공식 보도자료 + CNBC 보도"
+    },
+    "links": [
+      {
+        "label": "나스닥 보도자료",
+        "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
         "type": "source"
       }
     ]
