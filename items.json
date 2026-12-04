@@ -182,6 +182,66 @@
     ]
   },
   {
+    "id": "2026-12-04-doordash-ai-assisted-breach",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "도어대시, AI 도구 쓴 공격으로 이용자 정보 유출…이름·이메일·전화번호·배달 주소",
+    "summary": "도어대시는 11월 '무단 행위자'가 자동화된 AI 도구로 이용자 정보에 접근한 사실을 발견했다고 밝혔다. 유출 정보는 대부분 이름, 이메일, 전화번호, 배달 주소 등 연락처이고, 은행 계좌 전체 정보·결제 카드·비밀번호는 접근되지 않았다. 접근을 차단·패치하고 수사기관에 알렸으며 외부 보안업체를 투입했다.",
+    "why": "대형 플랫폼이 공격에 AI 도구가 쓰였다고 공식 확인한 사례다. 피해 이용자는 피싱에 주의해야 한다. 영향 받은 이용자 수는 공개되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "도어대시 공식 고객센터 공지 + 로이터·CBC 보도 확인. 피해 규모 미공개."
+    },
+    "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB226Y_L.jpg",
+    "links": [
+      {
+        "label": "도어대시 공식 공지",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com 전재)",
+        "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782",
+        "type": "source"
+      },
+      {
+        "label": "CBC",
+        "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-deepseek-open-weight-risk-tiers",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "딥시크, 오픈 웨이트 공개에 3단계 위험 등급 도입…프런티어급은 가중치 비공개 가능",
+    "summary": "딥시크가 'AI 시스템성 위험 관리 정책 요약'을 공개했다. 사이버 공격, 화학·생물 위협, 유해한 조작, 통제 상실 4개 영역에서 모델을 L1~L3로 나누고, 세계 최고 수준(L3)이면 레드라인 분석에서 내부 문서화된 안전 마진이 나와야만 공개 다운로드를 진행한다고 밝혔다. L2 이상은 7인 이상의 AI 기술 윤리위원회 승인이 필요하고, 공개 대상 모델은 온라인 서비스용 안전 필터 없이 테스트한다.",
+    "why": "가장 강력한 중국 오픈 웨이트 공급처가 최상위 모델은 공개하지 않을 수 있다고 처음 문서로 밝혔다. 로컬에서 받아 쓰던 딥시크 차기 플래그십의 공개 여부가 불확실해진다. 로이터는 알리바바·텐센트·문샷도 최근 비슷한 조치를 밝혔다고 전했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "딥시크 공식 정책 PDF(2026년 12월) + 로이터·블룸버그 보도 확인. 발표는 12월 3일(현지)."
+    },
+    "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB21HL_L.jpg",
+    "links": [
+      {
+        "label": "딥시크 정책 요약(PDF, 중문)",
+        "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com 전재)",
+        "url": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966",
+        "type": "source"
+      },
+      {
+        "label": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/artificial-intelligence/deepseek-may-limit-open-source-releases-citing-safety-issues",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-ai2-molmo-3",
     "date": "2026-12-04",
     "category": "로컬 AI",
