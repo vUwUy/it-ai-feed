@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-04-salesforce-sov-omni-1-mini",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "세일즈포스 'SOV-Omni-1-Mini' 오픈 웨이트 음성 이해·추론 모델(Apache 2.0)",
+    "summary": "음성 인코더와 Gemma 4 31B 백본을 한 모델로 묶어 말을 이해하고 도구를 호출하는 음성 에이전트용 모델로, 세일즈포스는 AA τ-Voice 2.0·Scale Audio MultiChallenge·VoiceBench에서 오픈 웨이트 1위라고 밝혔습니다.",
+    "why": "캐스케이드(STT→LLM) 없이 음성을 바로 추론하는 오픈 모델이 기업 쪽에서 나왔습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 공식 블로그 + 모델 저장소 확인(순위는 회사 주장)"
+    },
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/6962d3267513fcf314118d5f/PynIfcn1MpeyAeugOKFjk.png",
+    "specs": {
+      "params": "Gemma 4 31B 백본+음성 인코더",
+      "license": "Apache 2.0",
+      "modality": "음성→텍스트·도구 호출"
+    },
+    "links": [
+      {
+        "label": "HF 블로그",
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "type": "source"
+      },
+      {
+        "label": "SOV-Omni-1-Mini",
+        "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-qwen4-transformers-llamacpp-support",
     "date": "2026-12-04",
     "category": "로컬 AI",
@@ -25,6 +55,47 @@
         "label": "llama.cpp b12969",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-qwen4-35b-a3b-open-weights",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "업데이트: 알리바바 Qwen4 첫 오픈 웨이트 'Qwen4-35B-A3B' 공개…활성 ~3.8B, 1M 컨텍스트, Apache 2.0",
+    "summary": "약 35B 파라미터(토큰당 활성 ~3.8B)에 층별 N-gram 임베딩 ~20.5B를 더한(총 ~56B) 네이티브 멀티모달 MoE로, 텍스트·이미지·영상 입력과 1M 토큰 컨텍스트를 지원합니다. BF16·FP8·GGUF 등 체크포인트와 transformers·llama.cpp·vLLM·SGLang·MLX 0일 지원이 함께 나왔습니다.",
+    "why": "오전에 아키텍처 지원만 병합됐던 Qwen4의 실제 가중치가 풀렸고, 활성 3.8B급이라 로컬 실행 수요가 큰 모델입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 공식 블로그 + Qwen 모델 카드(Apache-2.0) 확인, HN 토론 진행 중"
+    },
+    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+    "specs": {
+      "params": "35B(활성 ~3.8B)+PLE ~20.5B",
+      "license": "Apache 2.0",
+      "context": "1M",
+      "modality": "텍스트·이미지·영상→텍스트"
+    },
+    "links": [
+      {
+        "label": "HF 블로그",
+        "url": "https://huggingface.co/blog/qwen4",
+        "type": "source"
+      },
+      {
+        "label": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "type": "huggingface"
+      },
+      {
+        "label": "unsloth GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50755448",
+        "type": "source"
       }
     ]
   },
@@ -105,6 +176,31 @@
     ]
   },
   {
+    "id": "2026-12-04-nvidia-teter-mellanox-china-agreement",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "업데이트: 엔비디아 법무총괄 테터 하원 증언…무렌가 \"멜라녹스 인수 조건으로 中과 '핵심 기술 미국 이전 안 한다' 비밀 합의\"",
+    "summary": "하원 중국특위·외교위가 팀 테터 법무총괄을 비공개로 조사한 뒤 무렌가 위원장은 엔비디아가 멜라녹스 인수 승인 조건으로 중국과 핵심 기술을 미국으로 옮기지 않기로 합의했다고 밝혔고, 매스트 위원장은 테터 증언이 젠슨 황 증언과 어긋났다고 말했습니다.",
+    "why": "젠슨 황 청문회에 이어 엔비디아 수출통제·대중 관계 논란이 회사 차원으로 번지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "하원 중국특위 보도자료 + CBS News 독립 보도(주장은 의원 측 발표)"
+    },
+    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/a3ee6e0b-000e-4412-bb3e-226675349527/thumbnail/1200x630/e509aa31f825c88a4b91c448e57aa472/gettyimages-2307380657.jpg",
+    "links": [
+      {
+        "label": "하원 중국특위",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+        "type": "source"
+      },
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-microsoft-mai-transcribe-2-5",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -152,6 +248,74 @@
     ]
   },
   {
+    "id": "2026-12-04-medgemma-2",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "구글 'MedGemma 2' 공개…Gemma 4 기반 의료 오픈 모델, 26B MoE·E4B 두 크기",
+    "summary": "Gemma 4 기반으로 FHIR·SQL 전자의무기록 조회, 임상 점수 계산, 가이드라인·문헌 근거 제시 등 네이티브 의료 도구 호출을 더했고 서버용과 엣지용 두 크기로 나왔습니다. 구글은 1세대 MedGemma가 1,000만 회 이상 다운로드됐다고 밝혔습니다.",
+    "why": "병원 내부 데이터로 로컬·온프레미스 실행 가능한 의료 특화 오픈 모델의 주요 업데이트입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Google Research 블로그 + HF 모델 페이지 + 조선비즈 보도"
+    },
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+    "specs": {
+      "params": "26B MoE / E4B",
+      "license": "Health AI Developer Foundations 약관(동의 필요)"
+    },
+    "links": [
+      {
+        "label": "Google Research 블로그",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "type": "source"
+      },
+      {
+        "label": "google/medgemma-2-E4B-it",
+        "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-kakao-kanana-2-audio-encoder",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "카카오, 자체 오디오 인코더 'Kanana-2-audio-encoder' 2종 오픈소스 공개",
+    "summary": "약 6억 파라미터 'Medium Plus'와 약 1.2억 'Tiny'를 허깅페이스에 공개했고, 80ms 실시간 인식에서 한국어 평균 CER 6.52%·7.69%로 Nemotron-3.5·Voxtral-Mini-4B보다 낮았다고 밝혔습니다. 옴니 모델 'Kanana-o'도 연내 공개 예정입니다.",
+    "why": "한국어 음성 인식에 강한 작은 인코더가 공개돼 국내 음성 AI 개발에 바로 쓸 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 보도자료 + HF 모델 저장소 + 뉴스1 보도"
+    },
+    "image": "https://t1.kakaocdn.net/kakaocorp/kakaocorp/admin/news/3e4f854801a200001.png?type=thumb&opt=C800x400",
+    "specs": {
+      "params": "~600M / ~120M",
+      "modality": "음성 인코더"
+    },
+    "links": [
+      {
+        "label": "카카오 보도자료",
+        "url": "https://www.kakaocorp.com/page/detail/12215",
+        "type": "source"
+      },
+      {
+        "label": "kanana-2-audio-encoder-mediumplus",
+        "url": "https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus",
+        "type": "huggingface"
+      },
+      {
+        "label": "kanana-2-audio-encoder-tiny",
+        "url": "https://huggingface.co/kakaocorp/kanana-2-audio-encoder-tiny",
+        "type": "huggingface"
+      },
+      {
+        "label": "뉴스1",
+        "url": "https://www.news1.kr/it-science/internet-platform/6375991",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-jensen-huang-senate-hearing-smuggling",
     "date": "2026-12-04",
     "category": "AI·IT",
@@ -177,6 +341,26 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261204000004",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-gemini-api-mid-conversation-instructions",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "Gemini API, 대화 중간에 시스템 지시·도구 교체해도 프롬프트 캐시 유지(프리뷰)",
+    "summary": "Interactions API에서 어느 턴에든 `system_input` 단계를 보내 시스템 지시나 도구를 바꿀 수 있고, 최상위 시스템 지시와 같은 권한을 가지며 캐시는 그대로 유지됩니다.",
+    "why": "장시간 에이전트의 비용·지연을 줄이는 실용적인 API 변화입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
         "type": "source"
       }
     ]
@@ -242,6 +426,111 @@
     ]
   },
   {
+    "id": "2026-12-04-bfl-flux-3-1-image",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "블랙포레스트랩스 'FLUX 3.1 Image'…생성·편집 3초, API 전용",
+    "summary": "BFL은 FLUX 3.1이 이미지를 3초 안에 생성·편집하며 품질이 Nano Banana 2.1보다 앞선다고 밝혔고, 정가는 1K 이미지 기준 Fast 0.015달러·Quality 0.03달러(12월 17일까지 50% 할인)입니다. 오픈 웨이트는 아닙니다.",
+    "why": "빠르고 저렴한 이미지 생성·편집 경쟁이 이어집니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BFL 공식 블로그 + 가격 페이지(품질 비교는 회사 주장)"
+    },
+    "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+    "links": [
+      {
+        "label": "BFL 블로그",
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "type": "source"
+      },
+      {
+        "label": "가격",
+        "url": "https://bfl.ai/pricing",
+        "type": "buy"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-baseten-series-g-3b",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "추론 스타트업 베이스텐, 30억 달러 시리즈 G…기업가치 300억 달러",
+    "summary": "샌즈캐피털·알티미터가 주도하고 엔비디아·캐피털G 등이 참여했으며, 베이스텐은 직전 투자 이후 ARR이 3배 늘었다고 밝혔습니다. 테크크런치는 투자가 260억·300억 달러 가치 두 단계로 나뉘었다고 전했습니다.",
+    "why": "오픈 모델 운영(추론) 인프라 수요가 대형 투자로 이어지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "베이스텐 공식 블로그 + TechCrunch"
+    },
+    "image": "https://www.datocms-assets.com/104802/1796268518-blog.png?auto=format&w=1600",
+    "links": [
+      {
+        "label": "베이스텐 블로그",
+        "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-anthropic-honeytokens-terraform",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "앤트로픽, '허니토큰'으로 AI 에이전트 이탈 탐지·차단 연구 공개…Claude 플랫폼 테라폼 프로바이더 베타",
+    "summary": "프런티어 레드팀은 미끼 데이터에 거부 문자열을 결합해 추론 훅으로 범위를 넘거나 샌드박스를 벗어나려는 에이전트를 탐지하고 멈추는 방법을 공개했습니다. 같은 날 워크스페이스·서비스 계정·Managed Agents 리소스를 코드로 관리하는 테라폼 프로바이더 베타도 나왔습니다.",
+    "why": "AI 에이전트 공격 사례가 잇따르는 가운데 나온 실전형 방어 기법입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 연구 글 + Claude Platform 릴리스 노트"
+    },
+    "image": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
+    "links": [
+      {
+        "label": "앤트로픽 연구",
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "type": "source"
+      },
+      {
+        "label": "릴리스 노트",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "type": "source"
+      },
+      {
+        "label": "terraform-provider-anthropic",
+        "url": "https://github.com/anthropics/terraform-provider-anthropic/releases",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-amazon-trainium4-hbm4-samsung-skhynix",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "아마존 차세대 AI칩에 삼성·SK하이닉스 HBM4·HBM4E 탑재 협력",
+    "summary": "AWS 고위 임원이 한국경제에 차세대 AI 프로세서에 삼성전자·SK하이닉스의 HBM4·HBM4E를 쓰기 위해 협력 중이라고 밝혔습니다. ZDNet Korea는 AWS가 트레이니움4 목표로 연산 10배·메모리 대역폭 5배를 제시했다고 전했습니다.",
+    "why": "엔비디아 외 빅테크 자체 칩에서도 국내 HBM 수요가 이어진다는 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "한국경제(KED Global) 인터뷰 + ZDNet Korea 독립 보도"
+    },
+    "image": "https://www.kedglobal.com/data/ked/image/2026/12/03/ked202612030059.jpg",
+    "links": [
+      {
+        "label": "KED Global",
+        "url": "https://www.kedglobal.com/us/korean-chipmakers/newsView/ked202612030015",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261204033834",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-ai2-molmo-3",
     "date": "2026-12-04",
     "category": "로컬 AI",
@@ -278,6 +567,30 @@
         "label": "allenai/Molmo3-4B",
         "url": "https://huggingface.co/allenai/Molmo3-4B",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-ai-task-force-safety-auditor-deadline",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "美 AI 태스크포스, 6개 프런티어 기업에 '12월 31일까지 안전팀·외부 감사인' 시한",
+    "summary": "제이 클레이턴 의장이 이끄는 태스크포스가 스페이스X·구글·메타·엔비디아·오픈AI·앤트로픽에 12월 31일까지 내부 안전팀 구성과 외부 감사인 선임, 1월 31일까지 독립 준수 위원회 구성을 요구했습니다. 협약은 구속력이 없습니다.",
+    "why": "9월 발표된 자율 협약에 처음으로 구체적 시한이 붙었습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "세마포 보도 + 블룸버그 로 인용 보도"
+    },
+    "links": [
+      {
+        "label": "Semafor",
+        "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+        "type": "source"
+      },
+      {
+        "label": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/artificial-intelligence/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor",
+        "type": "source"
       }
     ]
   },
