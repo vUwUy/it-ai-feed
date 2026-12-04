@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-04-woolworths-cyber-incident",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "호주 울워스, 고객 DB 해킹…회원·고객 기록 약 1,400만 건 접근",
+    "summary": "울워스 그룹은 사이버 범죄자가 고객 데이터베이스에 무단 접근했다고 밝혔다. 해당 DB에는 호주 회원·고객 기록 약 1,400만 건이 있으며, 이름·생년월일·주소·이메일·전화번호·Everyday Rewards 카드 번호가 접근됐다. 신용카드·은행 정보·비밀번호는 영향이 없고, 실제 피해 규모는 파악 중이다.",
+    "why": "로이터 보도에 따르면 호주 인구의 약 절반 규모 기록이다. 예방 조치로 Everyday Rewards 앱·웹 접근이 제한됐고, 피싱·스캠 주의가 필요하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "울워스 그룹 공식 발표 + 로이터·ABC·SBS 보도"
+    },
+    "image": "https://woolworthsgroup.scene7.com/is/image/woolworthsgroupltd/woolworths-group-logo?ts=1796356001504&dpr=off",
+    "links": [
+      {
+        "label": "울워스 그룹 공식 발표",
+        "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "type": "source"
+      },
+      {
+        "label": "로이터",
+        "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-samsung-hynix-drop-openai",
     "date": "2026-12-04",
     "category": "한국 IT",
@@ -428,6 +453,31 @@
         "label": "google/medgemma-2-E4B-it",
         "url": "https://huggingface.co/google/medgemma-2-E4B-it",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-kdb-retirement-banking-hack",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황…고객정보 유출 가능성 조사",
+    "summary": "한국산업은행은 3일 퇴직연금·뱅킹 시스템에서 비정상적인 외부 접근 정황을 확인해 IP 차단 등 긴급 조치를 했다. 일부 고객의 퇴직연금 가입정보 등 개인(신용)정보가 외부로 유출됐을 가능성이 있다며 정확한 유출 여부와 범위를 조사하고 있다.",
+    "why": "금융공공기관이 해킹 정황을 공식 확인한 사안이다. 금융당국은 5일 현장점검에 나갈 예정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "산업은행 발표를 인용한 연합뉴스·조선비즈·뉴스핌 보도(유출 범위는 미확정)"
+    },
+    "image": "https://img0.yna.co.kr/photo/cms/2026/02/16/42/PCM20260216000042895_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261204156900002",
+        "type": "source"
+      },
+      {
+        "label": "조선비즈",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/04/GNRGGZRSMVSTKZTBGU3DQOBSGY/",
+        "type": "source"
       }
     ]
   },
