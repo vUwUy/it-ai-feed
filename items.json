@@ -68,6 +68,30 @@
     ]
   },
   {
+    "id": "2026-12-05-pipedream-security-incident-offline",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "파이프드림, 보안 사고로 서비스 전체 중단…일부 고객의 최종 사용자 API 키 탈취",
+    "summary": "워크플로 자동화·통합 플랫폼 파이프드림이 12월 3일 보안 사고를 인지한 뒤 예방 차원에서 서비스를 내렸고(상태 페이지 12/4 17:27 UTC 공지), 일부 고객의 최종 사용자 API 키가 탈취됐다고 밝혔다. 회사는 '최신 멀티 에이전트 프레임워크로 초기 접근 후 빠르게 수평 이동하는 광범위한 공격 패턴과 일치한다'고 설명했으며, 상태 페이지는 여전히 전 구성요소 Major Outage다.",
+    "why": "파이프드림 커넥터를 쓰는 서비스(퍼플렉시티 Computer 등)까지 영향이 번졌다. 파이프드림·연동 서비스에 입력한 API 키는 교체·폐기를 검토할 만하다. AI 에이전트를 이용한 공격이 실제 대형 침해로 이어진 사례다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "파이프드림 공식 상태 페이지 + 퍼플렉시티 상태 페이지(영향 고객 연락·파이프드림 커넥터 비활성화)"
+    },
+    "links": [
+      {
+        "label": "파이프드림 상태 페이지",
+        "url": "https://status.pipedream.com/",
+        "type": "source"
+      },
+      {
+        "label": "퍼플렉시티 상태 페이지",
+        "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-openai-math-exotic-four-spheres",
     "date": "2026-12-05",
     "category": "AI·IT",
