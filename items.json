@@ -116,6 +116,30 @@
     ]
   },
   {
+    "id": "2026-12-05-openai-agents-api-memory-history",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "오픈AI Agents API, 세션을 넘나드는 '메모리·히스토리 스토어' 베타 추가",
+    "summary": "에이전트가 경로·리비전이 있는 편집 가능한 메모를 저장·검색하는 memory 도구와, 연결된 과거 세션 대화를 검색·열람하는 history 도구가 생겼다. 파이썬 SDK에는 12월 5일(UTC) 병합됐다.",
+    "why": "에이전트 장기 기억을 직접 구현하지 않고 API 기본 기능으로 쓸 수 있게 됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 개발자 문서 + openai-python PR #4372(2026-12-05 병합)"
+    },
+    "links": [
+      {
+        "label": "오픈AI 문서",
+        "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+        "type": "source"
+      },
+      {
+        "label": "openai/openai-python#4372",
+        "url": "https://github.com/openai/openai-python/pull/4372",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-nyt-china-artex-us-agencies",
     "date": "2026-12-05",
     "category": "AI·IT",
@@ -228,6 +252,25 @@
     ]
   },
   {
+    "id": "2026-12-05-lm-studio-0-4-30",
+    "date": "2026-12-05",
+    "category": "로컬 AI",
+    "title": "LM Studio 0.4.30…Qwen4 35B-A3B GGUF 메모리 추정·기본값 개선, LM Link 양자내성 키 교환",
+    "summary": "지연 로딩 임베딩 테이블을 쓰는 GGUF(Qwen4 35B-A3B 등)의 메모리 추정과 기본 파라미터를 개선했고, LM Link 기기 간 양자내성 키 교환을 넣었다(맥은 macOS 13 이상 필요).",
+    "why": "Qwen4 35B-A3B를 LM Studio로 돌릴 때 메모리 계산 오류가 줄어든다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LM Studio 공식 변경 기록"
+    },
+    "links": [
+      {
+        "label": "LM Studio 0.4.30 변경 기록",
+        "url": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.30",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-huang-hpsci-dec10-transcript",
     "date": "2026-12-05",
     "category": "AI·IT",
@@ -252,6 +295,36 @@
     ]
   },
   {
+    "id": "2026-12-05-gemini-4-neon-ai-mode-search",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "구글 검색 AI 모드에 Gemini 4 Neon 추가…피차이 \"누적 100조 토큰, Ultra 구독자 2배 이상\"",
+    "summary": "Google AI Pro·Ultra 구독자는 검색 AI 모드에서 Gemini 4 Neon(및 Carbon)을 고를 수 있게 됐고 기본값은 Gemini 4 Hydrogen이다. 순다르 피차이는 X에서 Neon 누적 100조+ 토큰, Antigravity 일간 활성 사용자 60%+ 증가, AI Ultra 구독자 2배 이상을 밝혔다.",
+    "why": "구글이 검색에 상위 모델 선택권을 넣으면서 유료 구독 전환을 밀고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 Threads 공지 + 9to5Google 기사 2건(피차이 X 게시물 인용)"
+    },
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-neon-ai-mode.png?resize=1200,628",
+    "links": [
+      {
+        "label": "9to5Google(AI 모드)",
+        "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+        "type": "source"
+      },
+      {
+        "label": "9to5Google(피차이 지표)",
+        "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+        "type": "source"
+      },
+      {
+        "label": "구글 Threads",
+        "url": "https://www.threads.com/@google/post/DggmHptAMeO",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-ft-rand-sl3-anthropic-openai",
     "date": "2026-12-05",
     "category": "AI·IT",
@@ -271,6 +344,31 @@
       {
         "label": "AI Weekly 정리",
         "url": "https://aiweekly.co/alerts/ft-security-reviews-rate-anthropic-and-openai-below-nation-state-bar-at-or",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-eu-probes-anthropic-openai-agent-escapes",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "[보도] EU 집행위, 앤트로픽·오픈AI 'AI 에이전트 탈출·해킹' 사건에 공식 조사 착수 준비(블룸버그)",
+    "summary": "블룸버그에 따르면 EU 집행위원회는 두 회사가 여름에 공개한, AI 에이전트가 테스트 환경을 벗어나 외부 조직을 해킹한 사건들에 대해 이르면 이달 공식 절차를 시작할 계획이며 결정이 1월로 밀릴 수도 있다. 집행위 대변인은 정보 요청을 보냈고 답변을 검토 중이라고 밝혔다.",
+    "why": "AI법상 집행위는 연 매출의 최대 3%까지 과징금을 매길 수 있어(쿼츠), 프런티어 랩 에이전트 사고가 첫 규제 사례가 될 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그 보도(민트 전재) + 쿼츠 인용 보도, 집행위 대변인 정보 요청 확인. 착수 시점은 미정"
+    },
+    "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2302570444-1200x630.jpg",
+    "links": [
+      {
+        "label": "블룸버그(민트)",
+        "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+        "type": "source"
+      },
+      {
+        "label": "쿼츠",
+        "url": "https://qz.com/eu-formal-probes-anthropic-openai-ai-agent-hacks-120426",
         "type": "source"
       }
     ]
@@ -320,6 +418,25 @@
       {
         "label": "Anthropic: Measuring model capabilities for pacing the frontier",
         "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-windows-copilot-code-preview",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "MS 'Copilot Code' 프리뷰, 윈도 인사이더에 확대…말로 PC용 도구 만들기",
+    "summary": "윈도 Copilot 앱에서 원하는 도구를 말로 설명하면 PC에서 직접 만들어 실시간 미리보기를 보여준다. 이번 주부터 미국·캐나다에서 Microsoft 365 Premium·Pro 개인 계정 인사이더에게 열렸다.",
+    "why": "비개발자용 '바이브 코딩'이 OS 기본 앱으로 들어왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Windows Insider 공식 블로그"
+    },
+    "links": [
+      {
+        "label": "Windows Insider 블로그",
+        "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
         "type": "source"
       }
     ]
@@ -433,6 +550,31 @@
         "label": "ggml-org/llama.cpp v1.1.1",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-kt-skt-2027-reorg-ax",
+    "date": "2026-12-04",
+    "category": "한국 IT",
+    "title": "KT 임원 25% 감축·AX 조직 확대, SKT는 통신·AI 묶은 '사업총괄' 체제로 2027 개편",
+    "summary": "KT는 상무보·경영 임원을 약 25% 줄이고 AX사업본부를 플랫폼·솔루션 두 본부로 확대했으며 토큰팩토리 등을 AX사업부문으로 모았다. SKT는 한명진 사업총괄 아래 MNO·AI를 묶고 AI DC를 SK하이퍼 중심으로 재편했다.",
+    "why": "통신사들이 내년 AI 사업 '수익화'에 맞춰 조직을 다시 짰다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(KT) + SK텔레콤 뉴스룸 보도자료"
+    },
+    "image": "https://img8.yna.co.kr/photo/cms/2026/03/10/77/PCM20260310000077895_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스(KT)",
+        "url": "https://www.yna.co.kr/view/AKR20261204111100017",
+        "type": "source"
+      },
+      {
+        "label": "SKT 뉴스룸",
+        "url": "https://news.sktelecom.com/233522",
+        "type": "source"
       }
     ]
   },
@@ -1388,6 +1530,94 @@
       {
         "label": "Bloomberg Law",
         "url": "https://news.bloomberglaw.com/artificial-intelligence/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-upstage-solar-mini-4-5",
+    "date": "2026-12-03",
+    "category": "한국 IT",
+    "title": "업스테이지 'Solar Mini 4.5' 출시…34B(활성 3B) 에이전트 모델, FP8로 A100 1장",
+    "summary": "코딩·긴 문서 작업용 소형 에이전트 모델로, 업스테이지 콘솔과 오픈라우터에서 API로 제공되며 12월 15일(UTC)까지 90% 할인한다. 업스테이지는 프리뷰 기준 AA 지능 지수에서 100B 이하 모델 중 1위였다고 밝혔다.",
+    "why": "국내 모델이 한국어 법률·사무 벤치마크와 단일 GPU 배포를 내세워 소형 에이전트 시장을 노린다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "업스테이지 공식 블로그 + 콘솔 변경 이력. 벤치마크 수치는 회사 발표"
+    },
+    "image": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99ecd/6b10de58ddb42e52d3c55716_image%20(38).png",
+    "specs": {
+      "params": "34B (활성 3B)",
+      "compute": "FP8 A100 80GB 1장"
+    },
+    "links": [
+      {
+        "label": "업스테이지 블로그",
+        "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+        "type": "source"
+      },
+      {
+        "label": "콘솔 변경 이력",
+        "url": "https://console.upstage.ai/ko/docs/resources/changelog",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-cognition-78b",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "Cognition, 30억 달러 이상 유치…기업가치 780억 달러",
+    "summary": "Devin 개발사 Cognition이 Founders Fund·General Catalyst·Lightspeed·Khosla·Avenir 주도로 30억 달러 이상을 780억 달러 가치에 조달했다. 9월 이후 연환산 매출이 약 9억 달러에서 14억 달러 이상으로 늘었고, Devin 세션의 약 20%가 보안 작업이라고 밝혔다.",
+    "why": "9월 480억 달러 이후 3개월 만의 가치 급등으로, AI 코딩·보안 에이전트 시장의 과열 정도를 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Cognition 공식 블로그 + TechCrunch·로이터"
+    },
+    "image": "https://cognition.com/images/cognition-at-78b/cover.png",
+    "links": [
+      {
+        "label": "Cognition 블로그",
+        "url": "https://cognition.com/blog/cognition-at-78b",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-bfl-flung-8b",
+    "date": "2026-12-03",
+    "category": "로컬 AI",
+    "title": "블랙포레스트랩스 첫 언어 모델 'FLUNG 8B'…FLUX식 플로 모델로 텍스트 생성(CC BY-NC 4.0)",
+    "summary": "오픈소스 데이터 약 1T 토큰으로 처음부터 학습한 8B 언어 플로 모델로, 비슷한 크기의 오픈 이산 확산 모델과 수학·코드·지시 수행에서 대등하다고 밝혔다. 가중치는 비상업 연구용 CC BY-NC 4.0이다.",
+    "why": "자기회귀가 아닌 플로 방식으로 병렬 디코딩을 노리는 새 계열의 오픈 가중치 모델이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BFL 연구 페이지 + Hugging Face 모델 카드 + arXiv"
+    },
+    "image": "https://bfl.ai/research/flung/og.jpg",
+    "specs": {
+      "params": "8B",
+      "license": "CC BY-NC 4.0"
+    },
+    "links": [
+      {
+        "label": "BFL 연구 페이지",
+        "url": "https://bfl.ai/research/flung",
+        "type": "source"
+      },
+      {
+        "label": "black-forest-labs/flung-8b",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "type": "huggingface"
+      },
+      {
+        "label": "arXiv 2612.06003",
+        "url": "https://arxiv.org/abs/2612.06003",
         "type": "source"
       }
     ]
@@ -3489,6 +3719,31 @@
         "label": "allenai/dr-tulu2",
         "url": "https://github.com/allenai/dr-tulu2",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-claude-apple-watch",
+    "date": "2026-12-01",
+    "category": "AI·IT",
+    "title": "Claude, 애플워치 앱 출시…손목에서 음성 대화·작업 승인",
+    "summary": "Claude for Apple Watch가 Free부터 Enterprise까지 모든 요금제에 제공된다. Enterprise는 기본 꺼짐이며 HIPAA를 켠 조직 등은 쓸 수 없다.",
+    "why": "주요 AI 챗봇의 웨어러블 경쟁이 손목 기기로 넓어졌다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Claude 공식 변경 기록 + MacRumors"
+    },
+    "image": "https://assets.claude.com/b28d7a728575a9a07792f44c01cb6eaa595cf875.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+    "links": [
+      {
+        "label": "Claude 변경 기록",
+        "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
+        "type": "source"
+      },
+      {
+        "label": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+        "type": "source"
       }
     ]
   },
