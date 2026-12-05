@@ -1,5 +1,102 @@
 [
   {
+    "id": "2026-12-05-tsmc-arizona-fab5",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "TSMC 애리조나 5공장 착공…'1천억 달러 추가'는 기존 2,650억 달러에 포함이라고 해명",
+    "summary": "TSMC가 트럼프 대통령 참석 속에 애리조나 5번째 팹을 착공하고 남측 캠퍼스를 공개했다. 웨이저자 회장이 1천억 달러 투자를 언급했지만 TSMC는 로이터에 공식 애리조나 투자액은 여전히 2,650억 달러라고 밝혔다(백악관은 3,650억 달러 주장).",
+    "why": "4·3·2나노와 A14, 첨단 패키징까지 미국 내 생산 체계가 커지고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "TSMC 보도자료 + 로이터"
+    },
+    "links": [
+      {
+        "label": "TSMC 보도자료",
+        "url": "https://pr.tsmc.com/english/news/3358",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-solidigm-ny-nand-fab-withdrawn",
+    "date": "2026-12-05",
+    "category": "한국 IT",
+    "title": "[보도] SK하이닉스 자회사 솔리다임, 美 뉴욕주 450억 달러 낸드 공장 계획 철회(로이터)",
+    "summary": "로이터는 솔리다임이 뉴욕주 낸드플래시 공장 건설 계획(450억 달러)을 철회했다고 보도했고 호컬 주지사 대변인이 확인했다. SK하이닉스는 '현 시점에서 구체적으로 확정된 계획은 없다'고 밝혔다.",
+    "why": "AI 메모리 투자가 HBM 중심으로 쏠리는 가운데 미국 낸드 생산 거점 계획이 무산됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 보도를 연합뉴스가 인용, 뉴욕주 측 확인·SK하이닉스 입장 포함"
+    },
+    "image": "https://img3.yna.co.kr/mpic/YH/2026/12/05/MYH20261205002500038_P1.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/MYH20261205002500038",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-second-circuit-raw-story-openai",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "美 2순회항소법원, 로스토리·얼터넷의 오픈AI 저작권(DMCA) 소송 되살려",
+    "summary": "항소법원은 1심의 각하를 취소하고, 오픈AI가 학습용 텍스트 추출 과정에서 기사 제목·저자명 등 저작권 관리 정보를 지운 것이 원고 적격을 인정할 만한 복제라고 판단해 소장 수정을 허용했다.",
+    "why": "AI 학습 데이터의 '저작권 관리 정보 제거'를 문제 삼는 언론사 소송의 길이 다시 열렸다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "항소법원 판결문 + Courthouse News"
+    },
+    "links": [
+      {
+        "label": "2순회항소법원 판결문(PDF)",
+        "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/25-1756_complete_opn.pdf",
+        "type": "source"
+      },
+      {
+        "label": "Courthouse News",
+        "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-openai-math-exotic-four-spheres",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "오픈AI, '매끄러운 4차원 푸앵카레 추측' 반증 주장 논문 6편 공개…Lean 증명은 일부만",
+    "summary": "오픈AI가 openai/math 저장소에 이색 4차원 구면(exotic four-sphere)을 Khovanov 호몰로지와 비가환 모노폴 두 방식으로 구성한다는 원고 6편을 추가했다. 함께 공개한 Lean 증명은 '표준 4차원 구면과 위상동형이지만 미분동형이 아닌 매끄러운 4차원 다양체가 존재한다'는 부분만 형식화했다.",
+    "why": "사실이라면 수십 년 된 위상수학 난제를 AI가 푼 사례가 되지만, 저장소 스스로 검증 단계가 제각각인 연구 결과라고 밝혀 외부 수학자 검증이 관건이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "openai/math 저장소 history.md 직접 확인(공개 사실). 수학적 정당성은 외부 검증 전"
+    },
+    "links": [
+      {
+        "label": "openai/math history.md",
+        "url": "https://github.com/openai/math/blob/main/history.md",
+        "type": "github"
+      },
+      {
+        "label": "Unite.AI 보도",
+        "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50769076",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-openai-california-statewide",
     "date": "2026-12-05",
     "category": "AI·IT",
@@ -72,6 +169,138 @@
       {
         "label": "CNBC",
         "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-msit-ai-agent-council",
+    "date": "2026-12-05",
+    "category": "한국 IT",
+    "title": "과기정통부, 오픈AI·구글·피클·네카오·통신3사와 AI 에이전트 협의체 가동",
+    "summary": "과기정통부와 인터넷기업협회가 AI 에이전트 기능·위험성 간담회를 열었고, 참석자들은 새 규제보다 사업자 간 협력으로 해법을 찾자는 데 의견을 모았다. 정부는 협의체를 계속 운영하며 위임 확인·개인정보·책임 소재 문제를 다룰 계획이다.",
+    "why": "피클 로그인 연동 제한 논란 뒤 정부가 에이전트-플랫폼 연동 규칙 마련에 나섰다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea(과기정통부 발표 인용)"
+    },
+    "image": "https://image.zdnet.co.kr/2026/02/03/c4a6972a57954ca191cc448b7d9fc5a0.jpg",
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261204142058",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-microsoft-sico-gui",
+    "date": "2026-12-05",
+    "category": "로컬 AI",
+    "title": "마이크로소프트 'Sico-GUI' 0.8B~9B 안드로이드 GUI 에이전트 공개(MIT)",
+    "summary": "스크린샷을 보고 탭·입력·스크롤 등 행동을 내는 Qwen3.5 기반 안드로이드 에이전트 4종이다. 모델 카드 기준 AndroidWorld 성공률은 9B 61.5%, 4B 54.3%, 2B 41.1%, 0.8B 29.0%이다.",
+    "why": "작은 오픈 모델로 폰 조작 에이전트를 로컬에서 돌릴 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드·API 직접 확인"
+    },
+    "specs": {
+      "params": "0.8B·2B·4B·9B",
+      "license": "MIT",
+      "modality": "텍스트·이미지"
+    },
+    "links": [
+      {
+        "label": "Sico-GUI-9B 모델 카드",
+        "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+        "type": "source"
+      },
+      {
+        "label": "microsoft/Sico-GUI-9B",
+        "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+        "type": "huggingface"
+      },
+      {
+        "label": "Sico-GUI 컬렉션",
+        "url": "https://huggingface.co/collections/microsoft/sico-gui",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-huang-hpsci-dec10-transcript",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "업데이트: 젠슨 황, 12월 10일 하원 정보위 비공개 기밀 청문회 출석…12월 1일 증언 녹취록 공개",
+    "summary": "릭 크로퍼드 하원 정보위원장은 젠슨 황 엔비디아 CEO가 12월 10일 기밀 청문회에서 증언하기로 했다고 밝혔다. 하원 외교위·중국특위는 12월 1일 비공개 면담의 전체 녹취록을 공개했다.",
+    "why": "엔비디아 수출·방첩 의혹 조사가 정보위원회로까지 넓어졌다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC + 하원 중국특위 보도자료"
+    },
+    "links": [
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+        "type": "source"
+      },
+      {
+        "label": "하원 중국특위 녹취록 공개",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-ft-rand-sl3-anthropic-openai",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "[보도] FT \"앤트로픽·오픈AI 보안, RAND SL-3 수준 이하…국가 배후 해커 못 막아\"",
+    "summary": "파이낸셜타임스는 보안 검토 결과 앤트로픽과 오픈AI가 모델 가중치 보호 기준인 RAND 5단계 중 3단계(SL-3) 수준이거나 그에 못 미쳐, 중국 등 국가 배후 해커의 가중치·연구 탈취에 취약하다고 보도했다. 앤트로픽은 해당 평가는 RAND가 자사 시스템 접근 없이 한 것이라고 밝혔다.",
+    "why": "프런티어 모델 가중치 유출 위험이 미 의회·행정부의 AI 안보 규제 논의로 이어질 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "FT 보도를 로이터가 인용·앤트로픽 반론 확인, AI Weekly 교차 확인"
+    },
+    "links": [
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+        "type": "source"
+      },
+      {
+        "label": "AI Weekly 정리",
+        "url": "https://aiweekly.co/alerts/ft-security-reviews-rate-anthropic-and-openai-below-nation-state-bar-at-or",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-apollo-openai-embedded-eval-dispute",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "아폴로 리서치 \"오픈AI가 외부 안전평가 범위를 '한 모델 학습의 한 부분'으로 제한\"…오픈AI \"왜곡\"",
+    "summary": "오픈AI 임베디드 평가 파일럿에 참여한 아폴로 리서치의 알렉스 마인케 연구총괄이 오픈AI가 평가 범위를 지나치게 좁혔다고 주장했다. 마크 첸 오픈AI 연구총괄은 초기 접근 계획을 잘못 전한 것이라고 반박했다.",
+    "why": "오픈AI가 정부 규제 대신 내세운 '제3자 평가' 모델의 신뢰성이 시험대에 올랐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "TechCrunch 보도 + 오픈AI·아폴로 공식 글"
+    },
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+    "links": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "type": "source"
+      },
+      {
+        "label": "OpenAI: embedded assessments",
+        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+        "type": "source"
+      },
+      {
+        "label": "Apollo Research 블로그",
+        "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
         "type": "source"
       }
     ]
