@@ -55,6 +55,35 @@
     ]
   },
   {
+    "id": "2026-12-06-moe-university-ai-joint-subscription",
+    "date": "2026-12-06",
+    "category": "한국 IT",
+    "title": "교육부, 내년 3월부터 '대학생 AI 공동구독' 지원…약 200억 원 투입",
+    "summary": "교육부가 대학생이 개인 부담 없이 유료 생성형 AI를 쓰도록 2027년 3월 신학기부터 '대학생 AI 공동구독 지원 사업'을 추진하고 내년 약 200억 원을 대학에 지원한다고 6일 밝혔다. 수요조사에서 167개 대학이 참여를 희망했고, 대학 컨소시엄이 1~2월 공동계약해 비용을 낮추는 방식이다.",
+    "why": "대학별·개인별 AI 활용 격차를 정부 예산으로 줄이려는 첫 전국 단위 구독 지원이다. 지방 소규모 사립대처럼 여건이 어려운 곳일수록 정부 지원을 늘리고, 참여 신청은 이달 한국사학진흥재단 공고로 받는다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(교육부 발표 인용)·뉴스1·이투데이 독립 보도 교차 확인."
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261204155200530",
+        "type": "source"
+      },
+      {
+        "label": "뉴스1",
+        "url": "https://www.news1.kr/society/education/6376598",
+        "type": "source"
+      },
+      {
+        "label": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2657235",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-youtube-fully-ai-music-payouts",
     "date": "2026-12-05",
     "category": "AI·IT",
@@ -133,6 +162,40 @@
     ]
   },
   {
+    "id": "2026-12-06-openssh-default-ecdsa-p384",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "OpenSSH 개발 트리, ssh-keygen 기본 키를 Ed25519→ECDSA P-384로 변경(미출시)",
+    "summary": "OpenSSH 개발자 Damien Miller가 12월 3일(UTC) ssh-keygen의 기본 키 유형을 Ed25519에서 ECDSA NISTP384로, ECDSA 기본 길이를 256→384비트로 바꾸는 커밋을 올렸고 5일 포터블 저장소에 반영됐다. 최신 정식판 10.6p2(11월 5일)에는 들어 있지 않으며 커밋 메시지에 변경 이유는 없다.",
+    "why": "앤트로픽·오픈AI의 암호 약점 성명, 크롬의 P-256 CA 신뢰 중단 발표와 같은 주에 나온 변경이라 P-256 우려 흐름과 맞물려 화제가 됐다(HN 562점). -t 없이 ssh-keygen을 돌리는 스크립트는 다음 릴리스에서 결과가 달라질 수 있고, 기존 Ed25519 키는 계속 쓸 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "openssh-portable GitHub 커밋 5b63da2 직접 확인 + OpenSSH 공식 릴리스 노트(10.6p2가 최신) + 독립 분석 기사 교차 확인. 변경 이유는 공식적으로 밝혀지지 않음."
+    },
+    "links": [
+      {
+        "label": "openssh-portable 커밋 5b63da2",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "type": "github"
+      },
+      {
+        "label": "OpenSSH 릴리스 노트",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "type": "source"
+      },
+      {
+        "label": "P.K. Sharma 분석",
+        "url": "https://www.pk-sharma.com/briefing/openssh-switches-default-ssh-keygen-key-type-to-ecdsa-p384",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50772977",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-naver-ai-tab-shopping-ads",
     "date": "2026-12-05",
     "category": "한국 IT",
@@ -148,6 +211,35 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261205000099",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-mi6-chief-ai-catastrophic-risks",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "MI6 국장 \"AI, 잠재적으로 재앙적 위험\"…중국과도 'AI 위기 핫라인' 제안",
+    "summary": "영국 비밀정보부(MI6) 블레이즈 메트레웰리 국장이 5일 도하 포럼 연설에서 AI가 화학·생물·자율무기 개발, 핵심 기반시설 공격, 경제를 떠받치는 암호 체계 공격을 가속할 수 있는 '잠재적으로 재앙적인 위험'을 추적 중이라며 '광범위하고 복잡한 사이버 교란기'에 대비하라고 경고했다. 중국과도 위기 핫라인·사고 보고·시험평가에 합의할 수 있다고 했다.",
+    "why": "정보기관 수장이 '임박한 재귀적 자기개선'을 언급하며 출시 전 독립 검증과 인간 통제를 요구했다. 세계 AI 투자는 연 2조 파운드 이상인데 영국 AISI 예산은 연 8천만 파운드(0.004%)라며 업계의 방어 지원도 촉구했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GOV.UK 연설 전문 직접 확인 + ABC News(AP)·Euronews 독립 보도."
+    },
+    "links": [
+      {
+        "label": "GOV.UK 연설 전문",
+        "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+        "type": "source"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186",
+        "type": "source"
+      },
+      {
+        "label": "Euronews",
+        "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
         "type": "source"
       }
     ]
@@ -173,6 +265,31 @@
       {
         "label": "AP",
         "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-android-18-beta-1",
+    "date": "2026-12-05",
+    "category": "AI·IT",
+    "title": "구글, 안드로이드 18 베타 1 픽셀 배포…2주 주기 베타로 전환",
+    "summary": "구글이 4일(미국 시간) 안드로이드 18 첫 베타를 공개하고 2주 간격 베타 업데이트 주기를 시작했다. 백그라운드 서비스 프로세스별 소프트 메모리 한도, 포토 피커 인라인 카메라 타일, 모든 앱에 락프리 MessageQueue, ART 시간 기반 GC 기본화 등이 들어갔다.",
+    "why": "안드로이드 17 베타 1(올해 2월)보다 훨씬 이른 일정으로, 상시 Canary 채널 전환 이후 개발 주기가 빨라졌다. 메모리 한도 변경은 백그라운드 작업이 많은 앱에 영향이 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Android Developers 공식 블로그 직접 확인 + 9to5Google 보도."
+    },
+    "image": "https://developer.android.com/static/blog/assets/ABL_178_The_First_Beta_of_Android_18_DESIGN_Header_and_metadata_6c20f654c2_Z2aoDQH.webp",
+    "links": [
+      {
+        "label": "Android Developers 블로그",
+        "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+        "type": "source"
+      },
+      {
+        "label": "9to5Google",
+        "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
         "type": "source"
       }
     ]
@@ -2823,6 +2940,43 @@
         "label": "allenai/molmoweb",
         "url": "https://github.com/allenai/molmoweb",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-recursive-flint-1-1",
+    "date": "2026-12-02",
+    "category": "로컬 AI",
+    "title": "Recursive 'Flint 1.1' 공개…40B MoE(활성 약 2.5B) 코딩 에이전트 모델, 4비트 손실 1.2점",
+    "summary": "Recursive가 코딩 에이전트용 MoE 모델 Flint 1.1을 Apache 2.0으로 공개했다. 총 39.8B·토큰당 활성 약 2.5B, 262,144 토큰 컨텍스트이며 회사 측정 SWE-bench Verified 76.6%, Terminal-Bench 2.1 64.5%를 제시했다.",
+    "why": "6개 코딩 하네스(Claude Code·Cline·Codex 등)에서 실행 불가 툴 호출 오류를 0.4% 이하로 줄였고, 4비트 NVFP4에서 해결률 하락이 1.2점(92.0→90.8%)으로 이전 Flint(3.4점)보다 작다고 밝혔다. ggml-org GGUF Q4_K_M이 23.39GB라 24GB급 장비에서 로컬 코딩 에이전트로 쓸 만하다(벤치마크는 자체 측정).",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 공식 모델 카드(license: apache-2.0, 2026-12-02 생성) + ggml-org GGUF 저장소 파일 크기 + Ollama 라이브러리 페이지 확인. 벤치마크는 회사 자체 측정."
+    },
+    "image": "https://huggingface.co/RecursiveSI/flint-v1.1/resolve/main/assets/flint_1.1_benchmarks.png",
+    "specs": {
+      "params": "39.8B 총 / 약 2.5B 활성 (MoE, 전문가 256개 중 6개+공유 1개)",
+      "license": "Apache 2.0",
+      "memory": "GGUF Q4_K_M 23.39GB · NVFP4 22.62GB · Q8_0 42.35GB",
+      "context": "262,144 토큰",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "RecursiveSI/flint-v1.1",
+        "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "type": "huggingface"
+      },
+      {
+        "label": "ggml-org/Flint-v1.1-GGUF",
+        "url": "https://huggingface.co/ggml-org/Flint-v1.1-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "Ollama flint-1.1",
+        "url": "https://ollama.com/library/flint-1.1",
+        "type": "source"
       }
     ]
   },
