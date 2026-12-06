@@ -1,5 +1,185 @@
 [
   {
+    "id": "2026-12-07-openai-chatgpt-ads-3b-run-rate-one-day",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "오픈AI CFO \"챗GPT 광고 연환산 30억 달러\"…사이버먼데이 하루 매출을 연환산한 수치",
+    "summary": "사라 프라이어 CFO는 Axios AI+ 서밋에서 챗GPT 광고가 연환산 30억 달러에 도달했다면서, 이 수치가 사이버먼데이 하루 광고 매출을 연환산한 것이며 안정적 런레이트가 되려면 시간이 걸린다고 말했다. 애드위크는 광고가 90개국으로 확대됐고 광고주 10만 곳 이상이 썼다고 전했다.",
+    "why": "오픈AI의 IPO를 앞두고 광고가 핵심 성장축으로 부각되지만, 가장 비싼 광고일 하루를 연환산한 숫자라 실제 규모는 그보다 작을 수 있다. GeekNews 등에서도 화제가 됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "애드위크·OfficeChai 등 독립 보도 2곳이 같은 발언 인용"
+    },
+    "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1",
+    "links": [
+      {
+        "label": "Adweek",
+        "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+        "type": "source"
+      },
+      {
+        "label": "OfficeChai(발언 원문)",
+        "url": "https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-nsa-weighs-ai-crypto-research-restrictions",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "[보도] 美 NSA, AI 기업의 암호 해독 연구 규제 검토…구글·오픈AI·앤트로픽은 이미 연구 중단(로이터 단독)",
+    "summary": "로이터가 소식통 2명을 인용해, NSA가 AI 업계 인력의 민감한 암호 연구에 정부 보안 인가를 요구하고, 상업 AI 사용자가 암호 알고리즘 약점을 찾는 능력을 제한하며, AI 기반 암호 해독 성과를 NSA가 먼저 검토하는 방안을 검토 중이라고 보도했다. 구글은 11월, 앤트로픽은 10월부터 관련 연구를 사실상 멈췄다고 전했다.",
+    "why": "앤트로픽·오픈AI의 '암호 수학적 약점 발견' 공동 성명 직후 나온 후속 조치로, 민간 AI 연구에 대한 정부 통제가 암호 분야부터 시작될 수 있다는 신호다. 규정의 법적 근거·집행 기관은 로이터도 확인하지 못했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 단독(익명 소식통 2명) 보도. 정부·기업 공식 확인은 아직 없음 — 보도 단계"
+    },
+    "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50H9_L.jpg",
+    "links": [
+      {
+        "label": "로이터(Investing.com 전재)",
+        "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-doj-blanche-no-evidence-nvidia-crime",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "업데이트: 美 법무장관 \"엔비디아·젠슨 황 범죄 증거 없어…수출법 위반 조사는 계속\"",
+    "summary": "토드 블랜치 법무장관은 6일(현지) CBS '페이스 더 네이션'에서 엔비디아와 황 CEO가 법을 어겼다는 증거는 없고 엔비디아는 협조 중이라고 말했다. 다만 엔비디아 칩 탑재 서버의 중국 우회 반출과 관련해 수출법 위반 가능성이 있는 기업들에 대한 '여러 건의 조사'는 이어진다고 밝혔다.",
+    "why": "메가스피드 소환장·10-Q 연기 등으로 커진 엔비디아 리스크에서 법무부가 처음으로 '엔비디아는 표적이 아니다'에 가까운 입장을 공개적으로 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC·NBC·ABC 등 독립 보도 3곳 일치(방송 발언)"
+    },
+    "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
+    "links": [
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "type": "source"
+      },
+      {
+        "label": "NBC News",
+        "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+        "type": "source"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-apple-ai-agent-app-store-gurman",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "[보도] 애플, 서드파티 'AI 에이전트 앱스토어' 내부 논의(블룸버그 거먼)",
+    "summary": "블룸버그 마크 거먼은 6일 뉴스레터에서 애플이 AI 에이전트용 앱스토어 구축을 논의하고 있다고 전했다. 출시 시점·가격·권한·시리 연동은 정해지지 않은 내부 아이디어 단계라는 후속 보도가 나왔다.",
+    "why": "메타 뮤즈 참·오픈AI 닷츠 등 에이전트 경쟁 속에서 애플이 iOS 자체를 에이전트 중심으로 바꿀지 가늠할 수 있는 신호다.",
+    "verification": {
+      "status": "미확인",
+      "note": "블룸버그 단독 칼럼(Power On) 보도만 있고 애플 공식 확인 없음"
+    },
+    "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iEMsdnVkSiXk/v0/1200x800.jpg",
+    "links": [
+      {
+        "label": "Bloomberg Power On",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-naver-nclue-shutdown",
+    "date": "2026-12-06",
+    "category": "한국 IT",
+    "title": "네이버클라우드, 기업용 AI 'N클루' 2027년 1월 21일 종료…클로바X·큐에 이어 정리",
+    "summary": "네이버 클라우드 플랫폼 공지에 따르면 N클루 신규 신청은 2026년 12월 17일 18시, 서비스는 2027년 1월 21일 18시에 끝나며 종료 시점에 기존 데이터가 삭제된다. 파이낸셜뉴스는 네이버가 검색·쇼핑 AI와 AI 인프라에 집중하는 사업 재편의 일환이라고 전했다.",
+    "why": "올해 클로바X·큐: 종료에 이어 기업용 AI까지 접으면서, 네이버가 독립 AI 서비스보다 기존 플랫폼 내 AI·에이전트 앱으로 무게를 옮기고 있음을 보여준다. 이용 기업은 종료 전 데이터 백업이 필요하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "네이버 클라우드 플랫폼 공식 공지 + 파이낸셜뉴스·조선비즈·뉴시스 보도"
+    },
+    "image": "https://image.fnnews.com/resource/media/image/2026/12/06/202612060311009634_e.png",
+    "links": [
+      {
+        "label": "네이버 클라우드 공지",
+        "url": "https://www.ncloud.com/support/notice/all/2349",
+        "type": "source"
+      },
+      {
+        "label": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612052145043387",
+        "type": "source"
+      },
+      {
+        "label": "조선비즈",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/06/SADEIDS36VDZ5E6LKZAVZXLEJQ/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-meta-fair-mini-frontier-lab",
+    "date": "2026-12-06",
+    "category": "AI·IT",
+    "title": "메타 FAIR 'Mini-Frontier-Lab'…AI 에이전트가 LLM을 처음부터 학습시킬 수 있나 보는 29개 과제 벤치마크",
+    "summary": "과제마다 H100·H200 8장으로 최대 14시간, 연쇄 환경에선 H200 8장 54시간(1.5×10²¹ FLOP) 동안 사전학습부터 SFT·RL·RLHF까지 에이전트가 직접 수행한다. 공개 리더보드에서 전문가 기준선 도달 비율(Frontier rate)은 1위도 3.4%에 그쳤다.",
+    "why": "'AI가 AI 연구를 자동화하는가'를 실제 GPU 예산으로 재는 공개 벤치마크로, 현재 최상위 코딩 에이전트도 대부분 인간 전문가 기준에 못 미친다는 걸 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "facebookresearch GitHub 저장소 + 공식 사이트 리더보드 확인"
+    },
+    "links": [
+      {
+        "label": "공식 사이트·리더보드",
+        "url": "https://mini-frontier-lab.ai/",
+        "type": "source"
+      },
+      {
+        "label": "facebookresearch/Mini-Frontier-Lab",
+        "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-ista-qwen4-35b-a3b-gsq-rco-gguf",
+    "date": "2026-12-06",
+    "category": "로컬 AI",
+    "title": "ISTA, Qwen4-35B-A3B 비균일 GGUF 4종…IQ2_S는 VRAM 11.88GB",
+    "summary": "ISTA-DASLab이 텐서별 민감도에 따라 정밀도를 배분한 GSQ·RCO 양자화 GGUF를 IQ2_S(2.75bpw)·Q2_K_XL·IQ3_XXS·IQ3_S(3.50bpw) 네 크기로 공개했다. GPU 적재량은 11.88~15.11GB이고, n-그램 임베딩(BF16 40.96GB·Q8_0 21.76GB)은 별도 파일로 시스템 메모리에 둔다.",
+    "why": "이번 주 최대 화제인 Qwen4-35B-A3B를 12~16GB급 GPU에서 돌릴 수 있는 선택지다. 다만 n-그램 테이블 때문에 시스템 RAM은 넉넉해야 한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드·API(생성 2026-12-05 18:27 UTC) 확인"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+    "specs": {
+      "params": "35B(활성 3B)",
+      "license": "Apache 2.0",
+      "memory": "VRAM 11.88~15.11GB + n-그램 21.76~40.96GB(RAM)",
+      "context": "1M"
+    },
+    "links": [
+      {
+        "label": "모델 카드",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "type": "source"
+      },
+      {
+        "label": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-openssh-mldsa87-p384-composite",
     "date": "2026-12-06",
     "category": "AI·IT",
@@ -3134,6 +3314,35 @@
         "label": "allenai/molmoweb",
         "url": "https://github.com/allenai/molmoweb",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-tencent-hy4-hym140-open-math",
+    "date": "2026-12-02",
+    "category": "AI·IT",
+    "title": "텐센트, 미해결 수학 문제 140개 벤치마크 HYM140 공개…Hy4가 52개·HyProver로 13개 추가(회사 주장)",
+    "summary": "텐센트 Hy팀은 미해결 문제 140개를 모은 HYM140에서 오픈 웨이트 Hy4가 52개를 풀었고, 멀티 에이전트 증명 시스템 HyProver와 결합해 13개를 더 풀었다고 밝혔다. 성공·실패를 모두 포함한 원시 추론 기록과 HyProver를 공개했고, 1961년 해머의 X선 문제 미해결 사례 증명도 사례로 들었다.",
+    "why": "폐쇄형 모델 중심이던 'AI 수학 발견'을 오픈 모델과 전체 추론 기록으로 검증 가능하게 만든 시도다. 다만 해법 하나하나에 대한 독립 수학 검증은 아직이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "텐센트 Hy 공식 연구 글 + GitHub 공개 확인. '해결' 여부는 회사 주장으로 독립 검증 전"
+    },
+    "links": [
+      {
+        "label": "텐센트 Hy 연구 글",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "type": "source"
+      },
+      {
+        "label": "Tencent-Hunyuan/Hyra-results",
+        "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론(662점)",
+        "url": "https://news.ycombinator.com/item?id=50784883",
+        "type": "source"
       }
     ]
   },
