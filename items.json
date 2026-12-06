@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-06-openssh-mldsa87-p384-composite",
+    "date": "2026-12-06",
+    "category": "AI·IT",
+    "title": "업데이트: OpenSSH 개발 트리, ML-DSA-87+ECDSA P-384 복합 서명 'ssh-mldsa87-p384' 추가(기본값 아님)",
+    "summary": "OpenSSH 업스트림에 draft-ietf-sshm-composite-sigs-01 기반 양자내성 복합 서명 키 타입 'ssh-mldsa87-p384'와 인증서 타입이 추가됐다. 아직 기본으로 켜지지 않았고 정식 릴리스 전 개발 커밋이다.",
+    "why": "기본 키를 P-384로 바꾼 직전 커밋에 이어, SSH에 양자내성 서명이 실제 코드로 들어오기 시작했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "openssh-portable GitHub 커밋(검증된 서명) 직접 확인"
+    },
+    "links": [
+      {
+        "label": "OpenSSH 커밋 fc6f265",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50781297",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-nvidia-taiwan-shipments-review",
     "date": "2026-12-06",
     "category": "AI·IT",
@@ -25,6 +49,31 @@
       {
         "label": "Business Insider 녹취록",
         "url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-nscale-bytedance-loan-risk",
+    "date": "2026-12-06",
+    "category": "AI·IT",
+    "title": "[보도] 美 중국 AI 칩 접근 차단에 엔스케일 바이트댄스 연계 대출 최대 3억 3,200만 달러 위험(텔레그래프)",
+    "summary": "텔레그래프에 따르면 엔스케일은 바이트댄스 공급 계약에 묶인 차입이 최대 3억 3,200만 달러이며, 미 상무부의 해외 데이터센터 경유 엔비디아 칩 접근 단속으로 노르웨이·아이슬란드 사이트에서 바이트댄스에 서비스하려면 라이선스가 필요해졌다. 계약이 끊기면 대주 맥쿼리가 조기 상환을 요구할 수 있다.",
+    "why": "엔비디아 투자사이자 앤트로픽 컴퓨팅 파트너인 엔스케일의 재무와 350억 달러 규모 미국 IPO 계획에 미 수출통제가 직접 영향을 주는 사례.",
+    "verification": {
+      "status": "확인됨",
+      "note": "텔레그래프 단독 보도(AOL 전재) + 엔스케일 SEC 제출 문서(EX-10.22) 존재 확인. 대출 위험 해석은 보도 기준"
+    },
+    "image": "https://hermes.media.static.aol.com/media/2026/12/06/fa001807-c51a-3cb0-bda4-24d8b4feda00/8d0dace8-71a7-43b4-a537-8191e99a2fa8.jpeg",
+    "links": [
+      {
+        "label": "텔레그래프(AOL 전재)",
+        "url": "https://www.aol.com/articles/trump-crackdown-chinese-ai-puts-070000000.html",
+        "type": "source"
+      },
+      {
+        "label": "SEC 제출 문서 EX-10.22",
+        "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-ex10_22.htm",
         "type": "source"
       }
     ]
@@ -79,6 +128,86 @@
       {
         "label": "이투데이",
         "url": "https://www.etoday.co.kr/news/view/2657235",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-kefe-ai-adoption-survey",
+    "date": "2026-12-06",
+    "category": "한국 IT",
+    "title": "경총 조사: AI 활용 기업 96.2% \"업무시간 줄었다\"…43.7%는 청년·신입 채용 축소 전망",
+    "summary": "경총이 100인 이상 기업 395곳을 조사한 결과 99.5%가 업무에 AI를 쓰고 있고(공식 도입 53.9%), 활용 기업 96.2%가 업무시간 단축을 체감했지만 실근로시간 단축으로 이어진 곳은 12.4%였다. AI 확산이 청년·신입 채용을 줄일 것이란 응답(43.7%)이 늘릴 것(38.2%)보다 많았고 대기업은 49.5%가 축소를 예상했다.",
+    "why": "국내 기업 AI 도입의 생산성 효과와 신입 채용 위축 우려를 함께 보여주는 대규모 실태 자료.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문·연합뉴스 등 복수 매체가 경총 발표 동일 수치 보도"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/02/news-p.v1.20261202.64838d73e3c14fdb9ac5bd8358b2dcdd_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261206000031",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261206023100003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-binance-post-quantum-10m",
+    "date": "2026-12-06",
+    "category": "AI·IT",
+    "title": "바이낸스, AI발 암호 위협 대비 '포스트 양자 지원 프로그램'에 최소 1,000만 달러",
+    "summary": "오픈AI·앤트로픽의 암호 약점 공동 성명 이후 바이낸스가 업계 전반의 포스트 양자 연구·전환 도구·시범 프로젝트를 지원하는 최소 1,000만 달러 프로그램을 발표했다. 비트코인 코어·이더리움 개발자 지원을 포함하며 지원 대상은 외부 독립 심사위원회가 정한다.",
+    "why": "AI가 찾은 암호 약점 발표가 암호화폐 업계의 실제 PQC 전환 투자로 이어지기 시작했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "바이낸스 공식 공지 + 로이터 보도"
+    },
+    "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB405L_L.jpg",
+    "links": [
+      {
+        "label": "바이낸스 공지",
+        "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-antigravity-5m-wau",
+    "date": "2026-12-06",
+    "category": "AI·IT",
+    "title": "구글 Antigravity 주간 활성 사용자 500만 명…전원 Gemini 할당량 초기화, 원격 에이전트에 /swarm·브라우저 사용",
+    "summary": "구글 딥마인드 바룬 모한은 Antigravity가 주간 활성 사용자 500만 명을 넘었다며 모든 사용자의 Gemini 할당량을 초기화했다. 주말 직전 업데이트로 원격(클라우드) 에이전트에도 브라우저 사용, 예약 작업, /swarm 병렬 에이전트, 터미널, Git 연동이 추가됐다.",
+    "why": "구글 코딩 에이전트 사용 규모가 공개 수치로 확인됐고, 클라우드 에이전트 기능이 로컬 에이전트 수준으로 올라왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "바룬 모한 X 공식 게시물 2건 + 9to5Google 보도"
+    },
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-winter-theme.jpg?quality=82&strip=all&resize=1200,628",
+    "links": [
+      {
+        "label": "9to5Google",
+        "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+        "type": "source"
+      },
+      {
+        "label": "바룬 모한 X (500만)",
+        "url": "https://x.com/_mohansolo/status/2129336314948681895",
+        "type": "source"
+      },
+      {
+        "label": "바룬 모한 X (원격 에이전트)",
+        "url": "https://x.com/_mohansolo/status/2129020812846125450",
         "type": "source"
       }
     ]
@@ -1790,6 +1919,41 @@
     ]
   },
   {
+    "id": "2026-12-04-amazon-chronos-3",
+    "date": "2026-12-04",
+    "category": "로컬 AI",
+    "title": "아마존 'Chronos-3' 공개…자연어로 조종하는 시계열 예측 모델, 25M~1.5B 5종 Apache 2.0",
+    "summary": "아마존이 휴일·출시 같은 텍스트 맥락을 넣어 예측을 조정할 수 있는 시계열 파운데이션 모델 Chronos-3를 Tiny~Large 5가지 크기로 공개했다. 회사는 텍스트 맥락이 fev-text 벤치마크에서 예측 오차를 평균 약 30% 줄이고, Large가 fev-bench·GIFT-Eval·TIME 1위라고 밝혔다.",
+    "why": "작은 크기로 로컬에서 돌릴 수 있는 오픈 시계열 예측 모델로, 수치 공변량 대신 자연어 메모를 반영한다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Amazon Science 블로그 + Hugging Face 모델 카드(license: apache-2.0) 확인, 벤치마크는 회사 발표"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/amazon/chronos-3-large.png",
+    "specs": {
+      "params": "25M~1.5B (5종)",
+      "license": "Apache 2.0",
+      "modality": "시계열·텍스트"
+    },
+    "links": [
+      {
+        "label": "Amazon Science",
+        "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+        "type": "source"
+      },
+      {
+        "label": "amazon/chronos-3-base",
+        "url": "https://huggingface.co/amazon/chronos-3-base",
+        "type": "huggingface"
+      },
+      {
+        "label": "amazon-science/chronos-forecasting",
+        "url": "https://github.com/amazon-science/chronos-forecasting",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-ai2-molmo-3",
     "date": "2026-12-04",
     "category": "로컬 AI",
@@ -2643,6 +2807,36 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261203154900003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-intel-arc-pro-b65-super",
+    "date": "2026-12-03",
+    "category": "로컬 AI",
+    "title": "인텔 'Arc Pro B65 Super' 출시…32GB GDDR6·최대 260W, AI 추론 B70의 91%",
+    "summary": "인텔이 Xe2 코어 20개, 32GB GDDR6(608GB/s), 최대 2.75GHz 클럭의 워크스테이션 GPU Arc Pro B65 Super를 AIB 파트너를 통해 내놨다. 회사는 클럭·전력(최대 260W TBP) 상향으로 Arc Pro B70 AI 추론 성능의 최대 91%를 낸다고 밝혔고 가격은 공개하지 않았다.",
+    "why": "로컬 LLM용 32GB VRAM 카드 선택지가 늘었다. 메모리 부족·가격 상승 국면에서 엔비디아 대안으로 볼 만하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "인텔 뉴스룸 공식 발표 + VideoCardz·ServeTheHome 보도"
+    },
+    "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-arc-pro-b65super-logo.png",
+    "specs": {
+      "memory": "32GB GDDR6 (608GB/s)",
+      "compute": "Xe2 코어 20개, 최대 2.75GHz",
+      "price": "미공개(최대 260W TBP)"
+    },
+    "links": [
+      {
+        "label": "인텔 뉴스룸",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html",
+        "type": "source"
+      },
+      {
+        "label": "ServeTheHome",
+        "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
         "type": "source"
       }
     ]
