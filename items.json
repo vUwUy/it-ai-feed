@@ -123,6 +123,36 @@
     ]
   },
   {
+    "id": "2026-12-07-lges-ransomware-global-shutdown",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "LG에너지솔루션, 랜섬웨어 추정 사이버 공격에 전 세계 생산 중단…LG CNS도 계열사 클라우드PC 차단",
+    "summary": "LG에너지솔루션은 7일 공시에서 \"12월 6일 새벽 외부 사이버 공격 확인 후 선제적 네트워크 차단에 따라 생산활동을 중단한다\"고 밝혔다. 오창 1·2공장 등 국내외 전체 생산사업장(뉴스1 집계 15개 공장)이 대상이며 재개 시점은 미정이다. LG CNS도 6일 일부 계열사 클라우드PC(VDI)에서 침해 의심 정황을 확인해 접속을 일시 중단하고 KISA에 신고했으며, 개인·고객 정보 유출은 현재까지 확인되지 않았다.",
+    "why": "국내 대기업이 외부 공격으로 글로벌 생산을 한꺼번에 멈춘 이례적 사례로, 공시상 생산중단 분야 매출액은 7조 6615억 원(2025년 연결 매출의 32.4%)이다. LG 계열사 전반이 인트라넷을 끊고 점검 중이며 삼성전자 등도 보안 재점검에 나선 것으로 전해졌다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "DART 공시 내용을 인용한 연합뉴스·뉴스1 + LG CNS 입장문(지디넷코리아·조선비즈) 교차 확인. 공격 주체·원인은 아직 미공개"
+    },
+    "image": "https://img4.yna.co.kr/photo/cms/2023/07/13/32/PCM20230713000132003_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261207056351003",
+        "type": "source"
+      },
+      {
+        "label": "뉴스1",
+        "url": "https://www.news1.kr/industry/general-industry/6378291",
+        "type": "source"
+      },
+      {
+        "label": "지디넷코리아 (LG CNS)",
+        "url": "https://zdnet.co.kr/view/?no=20261207115036",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-lg-ces2027-agentic-ai-tv",
     "date": "2026-12-07",
     "category": "한국 IT",
