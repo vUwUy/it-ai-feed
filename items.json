@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-07-openai-mcpfs",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "오픈AI 'mcpfs' 공개…MCP 서버를 읽기 전용 파일시스템으로 마운트",
+    "summary": "mcpfs는 하나 이상의 MCP 서버를 리눅스 FUSE나 virtio-fs로 마운트해 리소스·스킬은 파일로, 도구는 셸 명령으로 쓰게 해주는 데모다. 오픈AI는 \"프로덕션용이 아니며 신뢰하는 MCP 서버에만 쓰라\"고 명시했다.",
+    "why": "에이전트가 ls·grep 같은 일반 유닉스 도구로 MCP를 다루게 하려는 실험으로, 셸 중심 코딩 에이전트와 MCP를 잇는 방식이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "openai/mcpfs GitHub README 확인"
+    },
+    "links": [
+      {
+        "label": "openai/mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50773105",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-openai-chatgpt-ads-3b-run-rate-one-day",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -75,6 +99,100 @@
     ]
   },
   {
+    "id": "2026-12-07-llama-cpp-b13040-anthropic-named-tools",
+    "date": "2026-12-07",
+    "category": "로컬 AI",
+    "title": "llama.cpp b13040…llama-server, Anthropic API '이름 지정 도구' 지원",
+    "summary": "6일(UTC) 나온 llama.cpp b13040 프리릴리스는 llama-server의 Anthropic 호환 API에 특정 도구를 이름으로 지정하는 기능(PR #33931)을 추가했다.",
+    "why": "Anthropic 형식 클라이언트(Claude Code류 에이전트)를 로컬 모델에 붙일 때 tool_choice로 특정 도구를 강제하는 흐름이 맞춰진다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 페이지 확인"
+    },
+    "links": [
+      {
+        "label": "릴리스 노트",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+        "type": "source"
+      },
+      {
+        "label": "ggml-org/llama.cpp b13040",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-lg-ces2027-agentic-ai-tv",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "LG전자, CES 2027 '더 프리뷰'서 에이전틱 AI 적용 2027년형 TV 공개 예고",
+    "summary": "LG전자는 2027년 1월 4일(현지) 라스베이거스 '더 프리뷰'에서 사용자 의도와 상황을 파악해 기능을 먼저 제안하는 신규 에이전틱 AI를 넣은 OLED·마이크로 RGB TV와 오디오·IT 기기를 공개한다고 밝혔다.",
+    "why": "TV 운영체제에도 '먼저 제안하는' 에이전트형 AI가 들어가며, 삼성과 CES AI TV 맞대결이 예고됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LG 글로벌 뉴스룸 + 전자신문"
+    },
+    "image": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-whats-next-in-home-entertainment-at-the-preview-during-ces-2027/main-image-desktopmobile-preview-464.png",
+    "links": [
+      {
+        "label": "LG 뉴스룸",
+        "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-whats-next-in-home-entertainment-at-the-preview-during-ces-2027/",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261207000156",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-kakao-kaist-mtm-neurips",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "카카오·KAIST 'MTM' 모델 병합 논문 뉴립스 2026 채택…수학·코딩·지시 이행 하나로",
+    "summary": "카카오는 전문 모델 학습 때 다른 분야 데이터를 섞은 뒤 병합하는 MTM(Mixture-Trained Merging) 논문이 NeurIPS 2026에 채택돼 8일 포스터 발표한다고 밝혔다. 다섯 개 벤치마크에서 MTM-Multi의 평균 점수가 기존 5가지 병합 방식보다 높았다고 했다.",
+    "why": "카카오는 이 기술을 '카나나-v-4b-hybrid' 같은 자체 하이브리드 모델 개선에 적용할 가능성을 확인했다고 밝혔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 공식 발표 + ZDNet Korea·전자신문 보도"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/07/aa6244b58c238d42544a22692cbca9ae.png",
+    "links": [
+      {
+        "label": "카카오 발표",
+        "url": "https://www.kakaocorp.com/page/detail/12218",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207095336",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-estsoft-albiseo-beta",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "이스트소프트, PC 설치형 AI 에이전트 '알비서' 14일 윈도 베타",
+    "summary": "알비서는 사용자 PC에 설치돼 쓰던 AI 계정을 연결하고 내장 브라우저를 직접 조작해 자료 조사·문서 작성·쇼핑·여행 예약을 돕는다. 작업 내용과 쓰는 정보를 사용자가 보고 허용하며, 결제는 사용자가 직접 결정한다.",
+    "why": "네카오·피클 등 국내 AI 에이전트 경쟁에 알툴즈 회사가 '로컬 설치·권한 확인'을 앞세워 합류했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "디지털데일리 보도(회사 발표 인용)"
+    },
+    "image": "https://www.ddaily.co.kr/photos/2026/12/07/2026120709344710523_l.png",
+    "links": [
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026120709381622435",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-doj-blanche-no-evidence-nvidia-crime",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -105,6 +223,35 @@
     ]
   },
   {
+    "id": "2026-12-07-claude-code-claude-drafted-feedback",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "Claude Code 'Claude가 쓰는 피드백 초안' 기능에 반발…\"사용자 토큰으로 버그 리포트 작성\"",
+    "summary": "Claude Code 문서에 따르면 SendFeedback 도구가 제품 문제나 Claude 자신의 행동에 대한 피드백 보고서를 초안으로 작성해 PC에 대기시키며, 사용자가 보내기 전엔 아무것도 전송하지 않는다(v2.1.238 이상). CLAUDE_CODE_SEND_FEEDBACK=0이나 feedbackDrafts 설정 off로 끌 수 있다.",
+    "why": "초안 작성이 세션 안의 도구 호출이라 사용자 토큰을 쓴다는 비판이 HN에서 170점 넘게 받으며 퍼졌다. 끄는 방법은 공식 문서에 나와 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Claude Code 공식 도구·환경변수 문서 확인. 토큰 소비 비판은 커뮤니티 주장"
+    },
+    "links": [
+      {
+        "label": "Claude Code 도구 문서",
+        "url": "https://code.claude.com/docs/en/tools-reference",
+        "type": "source"
+      },
+      {
+        "label": "환경변수 문서",
+        "url": "https://code.claude.com/docs/en/env-vars",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50788769",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-apple-ai-agent-app-store-gurman",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -120,6 +267,55 @@
       {
         "label": "Bloomberg Power On",
         "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-anonymous-lean-proof-resolution-of-singularities",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "익명 제보자, '특이점 해소' 정리 Lean 증명 약 450만 줄 공개…바트·콜라르가 대신 게시",
+    "summary": "바르가브 바트와 야노시 콜라르는 6일 익명의 인물이 양·혼합 표수에서의 특이점 해소와 반안정 환원에 대한 Lean 코드(약 450만 줄)를 보내왔고, 자신들의 컴퓨터에서 며칠에 걸쳐 컴파일됐다고 밝혔다. 함께 올린 설명 PDF는 LLM이 코드를 보고 생성한 것으로 정확성을 보장하지 않는다고 했다.",
+    "why": "수십 년간 미해결이던 대수기하 핵심 난제의 형식 증명이라는 주장으로, 작성자가 AI인지 등은 밝혀지지 않았다. 내용 검증은 아직 초기 단계다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "IAS 바트 교수 페이지 원문 확인(게시 사실). 수학적 타당성은 미검증"
+    },
+    "links": [
+      {
+        "label": "IAS 게시 페이지",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50790089",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-altman-us-gov-oversee-ai-cryptography",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "업데이트: 올트먼 \"AI 암호 연구, 미 정부가 순서·검증·공개 범위를 정할 것\"",
+    "summary": "샘 올트먼은 7일(현지 6일) 공개된 'The a16z Show'에서 AI 기업의 암호 연구에 대해 \"알고리즘 검증 방식, 누가 언제 무엇을 보는지는 정부가 정하는 게 맞다\"며 정부가 규칙을 주도할 것이라고 말했다.",
+    "why": "앤트로픽·오픈AI 공동 성명과 NSA 규제 검토 보도 이후, 업계 자율 대응에서 정부 감독으로 넘어간다는 것을 CEO가 처음으로 직접 확인한 발언이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AFP 기반 France24 보도가 팟캐스트 발언 직접 인용, 이코노믹타임스 관련 보도"
+    },
+    "image": "https://s.france24.com/media/display/f62ebb06-f1d4-11f1-a26a-39135063a4e7/w:1280/p:16x9/824be0d477997869e100df911a2bc0741966365b.jpg",
+    "links": [
+      {
+        "label": "France24(AFP)",
+        "url": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+        "type": "source"
+      },
+      {
+        "label": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/google-openai-anthropic-pause-ai-cryptography-research-as-us-nsa-weighs-curbs/articleshow/136511676.cms",
         "type": "source"
       }
     ]
@@ -1077,6 +1273,36 @@
         "label": "Anthropic: Measuring model capabilities for pacing the frontier",
         "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-aws-credential-daemon-credsd",
+    "date": "2026-12-04",
+    "category": "AI·IT",
+    "title": "AWS 'Credential Daemon(credsd)' 오픈소스 공개…로컬 AI 코딩 에이전트에 단기 자격증명만",
+    "summary": "AWS는 ~/.aws에 평문으로 남던 장기 키·세션 토큰을 하드웨어 기반 로컬 데몬에 보관하고, CLI·SDK·로컬 AI 코딩 에이전트에는 credential_process로 단기 자격증명만 내주는 credsd를 오픈소스로 공개하고 AWS CLI 연동을 프리뷰로 넣었다.",
+    "why": "같은 사용자 권한으로 도는 에이전트가 개발자의 모든 클라우드 권한을 물려받는 문제를 겨냥했다. --agentic 표시와 경계 정책으로 에이전트 세션 권한을 제한할 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AWS 보안 블로그 + AWS CLI 공식 문서 + GitHub 저장소"
+    },
+    "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/04/hardware-security.jpeg",
+    "links": [
+      {
+        "label": "AWS Security Blog",
+        "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+        "type": "source"
+      },
+      {
+        "label": "AWS CLI 문서",
+        "url": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-credsd-credential-process.html",
+        "type": "source"
+      },
+      {
+        "label": "aws/credential-daemon",
+        "url": "https://github.com/aws/credential-daemon",
+        "type": "github"
       }
     ]
   },
@@ -2223,6 +2449,55 @@
       {
         "label": "Bloomberg Law",
         "url": "https://news.bloomberglaw.com/artificial-intelligence/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-meta-muse-charm-device",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "메타 'Muse Charm' 출시…AI 에이전트 Muse 전용 299달러 휴대 기기",
+    "summary": "메타는 2인치 OLED, 5G·Wi-Fi, 앞뒤 카메라, 지문 센서를 넣은 손바닥 크기 기기 Muse Charm을 Muse와 메타 랩 매장에서 299달러에 한정 판매한다고 밝혔다. 버튼을 누르고 말하거나 보여주면 Muse가 일을 처리하는 방식이다.",
+    "why": "스마트폰·안경 다음의 '에이전트 전용 하드웨어'를 빅테크가 직접 내놓은 사례다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "메타 공식 뉴스룸 확인"
+    },
+    "links": [
+      {
+        "label": "Meta 뉴스룸",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-cbs-lutnick-impeded-nvidia-smuggling-probes",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "[보도] CBS \"러트닉·케슬러가 엔비디아 칩 밀수 수사 막아…조사관들 FBI로 사건 넘겨\"",
+    "summary": "CBS는 소식통 4명을 인용해 상무부 BIS 조사관들이 러트닉 장관과 케슬러 차관의 개입에 막히자 엔비디아 칩 관련 수사를 FBI로 넘겼고, 관련 조사가 '50~60건'이었다고 보도했다. 러트닉 측은 \"완전히 거짓\"이라고 부인했다.",
+    "why": "엔비디아 우회 수출 수사·의회 청문회가 이어지는 가운데 수출통제 집행 자체의 신뢰 문제로 번지고 있다. HN에서 480점 넘게 받으며 화제가 됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CBS 원보도 + 블룸버그 로 인용 보도. 내용은 익명 소식통 주장"
+    },
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/217988fa-2abb-435d-9ee9-49b84c517155/thumbnail/1200x630g2/88cf31f4769da6a944a89b3a4c9ad9ba/gettyimages-2288690347.jpg",
+    "links": [
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+        "type": "source"
+      },
+      {
+        "label": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/tech-and-telecom-law/lutnick-deputies-impeded-probes-into-nvidia-chip-smuggling-cbs",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50787332",
         "type": "source"
       }
     ]
