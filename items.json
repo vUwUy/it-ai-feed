@@ -45,6 +45,36 @@
     ]
   },
   {
+    "id": "2026-12-07-nhn-cloud-gwangju-breach-gpu-driver",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "NHN클라우드 광주 데이터센터 해킹…GPU 드라이버 취약점으로 침입, 개인정보 유출은 '미확인'",
+    "summary": "NHN클라우드는 6일 공지에서 외부인의 비인가 접근과 악성코드 설치에 따른 보안 침해사고가 있었다고 밝혔다. 최초 침입 시도는 11월 29일 오전 5시 25분께이며, 공격자는 엔비디아 GPU 드라이버 취약점을 통해 광주 데이터센터 내 컨테이너에 접근했고, 침해된 하이퍼바이저의 고객 인스턴스가 외부와 통신한 흔적이 확인됐다. 회사는 현재까지 개인정보 유출은 확인되지 않았다고 했다.",
+    "why": "공공·기업 고객이 많은 국내 대형 클라우드에서 하이퍼바이저 단까지 침해된 사고다. 외부 통신 IP로 84.32.70.155, 66.165.226.43을 공개했고 통신 이력이 있으면 분석을 지원한다고 밝혔으니, NHN클라우드를 쓰는 곳은 로그를 확인해 볼 만하다. KISA에 신고했고 피해구제 접수 창구를 운영 중이다(전자신문).",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·전자신문·뉴스1·IT조선 등 독립 보도가 NHN클라우드 6일 공지를 같은 내용으로 인용"
+    },
+    "image": "https://img4.yna.co.kr/photo/cms/2023/12/21/54/PCM20231221000254017_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261207000050",
+        "type": "source"
+      },
+      {
+        "label": "뉴스1",
+        "url": "https://www.news1.kr/it-science/security-hacking/6377862",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-doj-blanche-no-evidence-nvidia-crime",
     "date": "2026-12-07",
     "category": "AI·IT",
