@@ -1,5 +1,186 @@
 [
   {
+    "id": "2026-12-08-linux-tcp-port-hijack-cve",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "리눅스 커널 4.11 이후 TCP 포트 하이재킹 취약점(CVE-2026-143532)…비권한 사용자가 남의 포트 트래픽 가로채",
+    "summary": "2017년 v4.11 성능 최적화로 생긴 결함으로, 비권한 프로세스가 0.0.0.0에서 듣는 다른 사용자의 TCP 포트를 가로채 트래픽을 받을 수 있습니다(CVSS 7.8). 7.4-rc4와 안정 버전 6.1.194·6.6.164·6.12.121·6.18.67·7.3.8에서 고쳐졌습니다.",
+    "why": "설정과 상관없이 패치 안 된 모든 커널이 영향을 받아 커널 업데이트가 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "oss-security 공지 + 커널 CNA 링크"
+    },
+    "links": [
+      {
+        "label": "oss-security",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50800677",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-interoperable-context",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "오픈AI·MS·엔비디아·노션 'Interoperable Context' 공동 서약…에이전트 간 스킬·플러그인·지침 공유 표준",
+    "summary": "네 회사가 에이전트 간에 스킬·플러그인·지침 등 컨텍스트를 옮길 수 있게 기존 표준(MCP, AGENTS.md, Agent Skills 등)을 채택·확장하고, 없으면 함께 만들겠다는 공개 서한을 냈습니다. 대화 기록·메모리 등은 비공개로 둘 수 있다고 밝혔습니다.",
+    "why": "에이전트를 바꿔도 다시 가르칠 필요가 줄어드는 상호운용성 경쟁의 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "공식 서한 사이트 + The Verge 보도"
+    },
+    "links": [
+      {
+        "label": "공식 서한",
+        "url": "https://interoperable-context.org/letter",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-cohere-transcribe-2",
+    "date": "2026-12-08",
+    "category": "로컬 AI",
+    "title": "코히어 'Transcribe 2'(2B)·'Nano'(450M) 오픈 웨이트 음성인식, Apache 2.0…한국어 포함 14개 언어",
+    "summary": "코히어가 Open ASR 리더보드에서 가장 정확한 오픈 웨이트 모델이라고 밝힌 Transcribe 2와 450M 파라미터 Nano를 공개했습니다. 단어 단위 타임스탬프·언어 자동 감지·축어/정리 전사를 지원하고 vLLM용 체크포인트도 함께 올렸습니다.",
+    "why": "로컬 받아쓰기 앱(Superwhisper·Handy 등)에서 바로 쓸 수 있는 고성능 오픈 ASR입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "코히어 공식 블로그 + HF 모델 카드(성능 순위는 회사 주장)"
+    },
+    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+    "specs": {
+      "params": "2B / 450M(Nano)",
+      "license": "Apache 2.0",
+      "modality": "음성→텍스트"
+    },
+    "links": [
+      {
+        "label": "Cohere 블로그",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "type": "source"
+      },
+      {
+        "label": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "type": "huggingface"
+      },
+      {
+        "label": "CohereLabs/cohere-transcribe-2.0-nano",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+        "type": "huggingface"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50799662",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-anthropic-social-science-rct",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "앤트로픽 RCT: Claude Code 받은 사회과학자, 프로젝트 14% 더 시작했지만 6개월 내 논문 수는 그대로",
+    "summary": "코딩 에이전트 미사용 연구자 400명에게 Claude Code를 무작위 제공해 6개월 추적한 결과, 실증 연구 프로젝트는 대조군보다 14% 더 시작했지만 제출·게시 논문 수와 자동 채점 품질은 대조군과 비슷했습니다. 무료 기간 후 31%가 Claude Max를 결제(대조군 14%)했습니다.",
+    "why": "AI가 과학 생산성을 높인다는 주장을 무작위 대조 실험으로 검증한 드문 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 연구 글(회사 자체 연구)"
+    },
+    "image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+    "links": [
+      {
+        "label": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/social-science-rct",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-teamviewer-cve-cvss10",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "팀뷰어 클라이언트 원격 코드 실행 취약점 체인(CVSS 10.0)…15.84.7로 즉시 업데이트",
+    "summary": "팀뷰어가 네트워크로 기기에서 코드를 실행할 수 있는 치명적 취약점 체인(CVE-2026-125690, CVSS 10.0)을 고쳤다고 공지했습니다. 데스크톱 고정 버전은 15.84.7이고, 악용 정황은 없으며 기술 세부는 보류 중입니다.",
+    "why": "원격 접속 도구라 업데이트하지 않은 PC는 바로 위험에 노출됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "팀뷰어 공식 보안 공지(TV-2026-1017)"
+    },
+    "links": [
+      {
+        "label": "TeamViewer 보안 공지",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50793983",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-spacex-tesla-merger-off",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "스페이스X·테슬라 합병 검토 중단…가치평가 합의 실패로 특별위원회 해산",
+    "summary": "스페이스X와 테슬라가 가치평가 등 조건에 합의하지 못해 합병 검토를 중단하고 양측 특별위원회를 해산했다고 밝혔습니다.",
+    "why": "xAI를 품은 스페이스X와 테슬라의 AI·자율주행 사업 결합 시나리오가 일단 무산됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "스페이스X IR 공지 + 테슬라 SEC 공시 + AP 보도"
+    },
+    "links": [
+      {
+        "label": "SpaceX IR",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50794287",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-samsung-dram-q4-price-20",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "[보도] 삼성전자, 4분기 D램 가격 20% 안팎 또 인상…HBM·서버용 인상 폭 커",
+    "summary": "전자신문은 업계를 인용해 삼성전자가 4분기 D램 가격을 전 분기 대비 20% 안팎 올려 공급 중이며 HBM·서버용 D램 인상 폭이 특히 컸다고 보도했습니다. 삼성전자는 계약 가격은 공개할 수 없다고 밝혔습니다.",
+    "why": "AI 거품 우려 속에서도 메모리 공급 부족이 이어진다는 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도(업계 관계자 인용, 회사는 가격 비공개) — 수치는 보도 기준"
+    },
+    "image": "https://img.etnews.com/news/article/2026/03/18/news-p.v1.20260318.a1f4da1be09e4d9aa940c2e2bfacaa15_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261207000341",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-openai-seoul-chatgpt-popup",
     "date": "2026-12-07",
     "category": "한국 IT",
@@ -124,6 +305,31 @@
     ]
   },
   {
+    "id": "2026-12-07-msit-ai-safety-institute-basic-act",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "과기정통부 \"AI안전연구소 기능·예산 강화…AI기본법 개정은 합의 과제 중심\"",
+    "summary": "이진수 과기정통부 AI정책기획국장은 AI 안전·신뢰 마스터플랜 의견을 수렴 중이며 이르면 연말이나 내년 초 발표할 예정이고, AI안전연구소 예산·운영체계 보강을 담는다고 밝혔습니다. AI기본법은 연구반에서 합의·공감대가 형성된 사안 중심으로 개정을 추진합니다.",
+    "why": "고성능 AI 평가 역량과 AI기본법 손질 방향이 구체화되는 단계입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 현장 보도(국장 발언) + 매일경제 보도"
+    },
+    "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207125000017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261207125000017",
+        "type": "source"
+      },
+      {
+        "label": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12228035",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-moore-threads-20000-gpu-cluster",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -199,6 +405,37 @@
         "label": "ggml-org/llama.cpp b13040",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-ling-3-2-flash-weights",
+    "date": "2026-12-07",
+    "category": "로컬 AI",
+    "title": "업데이트: 앤트그룹 'Ling-3.2-flash' 가중치 공개…560B(활성 25B) 멀티모달 MoE, 1M 컨텍스트, MIT",
+    "summary": "11월 발표 때 미공개였던 Ling-3.2-flash 가중치(FP8)가 Hugging Face에 MIT 라이선스로 올라왔습니다. 텍스트·이미지·영상 입력, 1M 토큰 컨텍스트이며 회사는 DeepSWE 72.1%(이전 59.7%)를 제시했습니다.",
+    "why": "대형 오픈 멀티모달 MoE가 하나 더 풀렸지만 로컬 구동엔 서버급 자원이 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드(벤치마크는 회사 주장)"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.2-flash.png",
+    "specs": {
+      "params": "560B (활성 25B)",
+      "license": "MIT",
+      "context": "1M",
+      "modality": "텍스트·이미지·영상"
+    },
+    "links": [
+      {
+        "label": "HF 모델 카드",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "type": "source"
+      },
+      {
+        "label": "inclusionAI/Ling-3.2-flash",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "type": "huggingface"
       }
     ]
   },
@@ -303,6 +540,26 @@
       {
         "label": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261207095336",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-kakao-i-homepage-shutdown",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "카카오, '카카오 i' 브랜드 홈페이지·개발자 문서 21일 종료…카나나·에이전트 중심 재편",
+    "summary": "카카오 i 브랜드 홈페이지와 기술문서 사이트가 12월 21일 오전 8시 운영을 마칩니다. 기존 서비스·API·기술 지원은 유지됩니다.",
+    "why": "초기 음성 AI 브랜드를 정리하고 카나나 기반 에이전트 사업과 내년 2월 '카카오AI' 분할에 집중하는 흐름입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "디지털데일리 보도 + 카카오 i 홈페이지 공지 갈무리 인용"
+    },
+    "image": "https://www.ddaily.co.kr/photos/2026/12/07/2026120718001473947_l.png",
+    "links": [
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026120718012355081",
         "type": "source"
       }
     ]
@@ -472,6 +729,26 @@
       {
         "label": "초안 부속서 PDF(홍콩 TID)",
         "url": "https://www.tid.gov.hk/en/tradecircular/files/2026/ci9332026a.pdf",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-aside-seed-6m",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "한인 창업 AI 브라우저 '어사이드', 600만 달러(80억 원) 시드 유치…YC·베이스벤처스 참여",
+    "summary": "사용자 대신 웹 작업을 하는 AI 브라우저 어사이드가 와이콤비네이터·베이스벤처스와 버셀·리니어·클라우드플레어 경영진 등에게서 600만 달러를 유치했습니다. 회사는 사용자 25만 명 이상, 11월 연환산 매출 400만 달러(50억 원 이상)라고 밝혔습니다.",
+    "why": "국내에서 달아오른 AI 에이전트 경쟁이 데스크톱 브라우저로 번지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "머니투데이 보도(회사 발표) + 스타트업레시피 보도"
+    },
+    "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120710280017494_1.jpg",
+    "links": [
+      {
+        "label": "머니투데이",
+        "url": "https://www.mt.co.kr/future/2026/12/07/2026120710280017494",
         "type": "source"
       }
     ]
