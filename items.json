@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-07-openai-seoul-chatgpt-popup",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "오픈AI, 국내 첫 챗GPT 팝업 '닷생본부' 17~20일 성수동…AI 에이전트 '닷츠' 체험",
+    "summary": "오픈AI는 17~20일 서울 성수동 쎈느에서 챗GPT 팝업스토어 '닷생본부'를 열어 닷츠로 쇼핑·일정 관리·새해 목표 설정을 체험하게 한다고 밝혔다. 올리브영·무신사·NOL·G마켓·컬리·요기요·교보문고·하나투어 등 국내 8개사 연동을 보여주며, 사전 예약은 7일 오전 10시부터 네이버 지도에서 받는다.",
+    "why": "오픈AI의 첫 한국 오프라인 행사로, 국내 커머스와 연결된 에이전트 '닷츠'를 대중에게 본격 홍보하는 신호다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea(오픈AI 발표 인용) + 조선비즈 영문판 보도 확인"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/07/2c6049022573889df76d6a2e18c84c1a.jpg",
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207144443",
+        "type": "source"
+      },
+      {
+        "label": "조선비즈(영문)",
+        "url": "https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-openai-mcpfs",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -99,6 +124,61 @@
     ]
   },
   {
+    "id": "2026-12-07-moore-threads-20000-gpu-cluster",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "中 무어스레드, MTT S5000 2만 장 단일 AI 클러스터 납품 완료…\"전부 가동 시작\"",
+    "summary": "무어스레드는 공시에서 자사 MTT S5000 GPU 2만 장을 하나의 대형 학습용 클러스터에 납품 완료했고, 최종 고객이 클러스터를 모두 설치·점등했다고 밝혔다. 단일 클러스터 기준 최대 규모 납품이며 주로 대형 모델 학습에 쓰인다고 했지만 고객·금액은 공개하지 않았고, 추가 수주는 불확실하다고 명시했다.",
+    "why": "미국 수출통제 속에서 중국 국산 GPU가 2만 장급 학습 클러스터에 실제 투입된 사례라 '탈엔비디아' 흐름의 지표가 된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "상하이증권거래소 공시(cninfo, 공고 2026-047) 원문 + Yicai Global 보도 확인"
+    },
+    "image": "https://img.yicaiglobal.com/src/image/2026/12/137853582618309.jpg",
+    "links": [
+      {
+        "label": "무어스레드 공시(PDF)",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+        "type": "source"
+      },
+      {
+        "label": "Yicai Global",
+        "url": "https://www.yicaiglobal.com/news/chinas-moore-threads-gains-after-completing-largest-delivery-of-20000-gpus-to-single-ai-computing-cluster",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-microsoft-freehand-harness",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "MS리서치 'Freehand'…bash 하나·약 200단어 프롬프트로 Codex·Claude Code·Gemini CLI 앞섰다는 에이전트 하네스",
+    "summary": "Freehand는 모델에 약 200단어 런타임 설명, bash 도구 하나, 스스로 편집하는 컨텍스트만 주는 오픈소스(MIT) 코딩 에이전트 하네스로, 논문은 3개 모델 계열·11개 설정 모두에서 1차 하네스보다 평균 5.1점 높고 비용은 49% 낮았다고 주장한다. 다만 하위 티어 모델에선 기존 하네스가 더 나았고, 샌드박스·승인 프롬프트가 없어 컨테이너·VM 사용을 권고한다.",
+    "why": "'모델이 강해질수록 하네스는 덜 정해야 한다'는 주장을 벤치마크로 뒷받침해, 에이전트 도구 설계 방향 논쟁에 불을 붙였다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "microsoft/FreeHand GitHub README·보안 문서 + 프로젝트 페이지·arXiv 2612.02442 확인(성능 수치는 저자 주장)"
+    },
+    "image": "https://microsoft.github.io/FreeHand/social-preview.png",
+    "links": [
+      {
+        "label": "microsoft/FreeHand",
+        "url": "https://github.com/microsoft/freehand",
+        "type": "github"
+      },
+      {
+        "label": "프로젝트 페이지",
+        "url": "https://microsoft.github.io/FreeHand/",
+        "type": "source"
+      },
+      {
+        "label": "arXiv 2612.02442",
+        "url": "https://arxiv.org/abs/2612.02442",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-llama-cpp-b13040-anthropic-named-tools",
     "date": "2026-12-07",
     "category": "로컬 AI",
@@ -148,6 +228,31 @@
       {
         "label": "지디넷코리아 (LG CNS)",
         "url": "https://zdnet.co.kr/view/?no=20261207115036",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-lgensol-7-plants-resume",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "업데이트: LG에너지솔루션, 사이버 공격 후 글로벌 공장 15곳 중 7곳 생산 재개",
+    "summary": "LG에너지솔루션은 7일 오후 3시 기준 글로벌 생산시설 15곳 가운데 시스템 점검을 마친 7곳이 생산을 재개했고, 나머지도 안전성 점검을 거쳐 순차 재가동한다고 밝혔다. 정확한 경위와 피해 범위는 관계 기관과 조사 중이다.",
+    "why": "전 세계 생산 중단까지 갔던 랜섬웨어 추정 공격의 복구가 절반 정도 진행됐다는 첫 공식 수치다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·ZDNet Korea 보도(회사 발표 인용) 확인"
+    },
+    "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120712860001300_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261207130000003",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207160455",
         "type": "source"
       }
     ]
@@ -203,6 +308,36 @@
     ]
   },
   {
+    "id": "2026-12-07-hisense-tv-acr-fingerprint",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "하이센스 TV, 약 2.7초마다 시청 소리 지문을 광고사 넥센에 전송…'맞춤 광고 끔'으로도 안 멈춰",
+    "summary": "연구자 가브리엘 베르넥은 자신의 하이센스 VIDAA TV(영국 모델)를 분석해 HamService가 TV 출력 소리를 72비트 행으로 바꿔 약 2.7초마다 10행(90바이트)을 기기 ID·시각·입력·앱 이름과 함께 넥센(Nexxen)에 보낸다고 공개했다. HDMI 입력 소리도 대상이고 마이크는 쓰지 않으며, '자동 콘텐츠 인식(ACR)'·'Enhanced Viewing' 동의를 꺼야 멈춘다고 했다.",
+    "why": "스마트TV ACR이 게임기·셋톱박스 등 외부 입력까지 추적한다는 걸 패킷 수준으로 입증해, 국내에도 많이 팔리는 스마트TV의 개인정보 설정을 점검할 이유가 된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 GitHub 보고서(vidaa-tv-spyware) + Tom's Hardware 보도 확인(단일 모델·연구자 분석)"
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png",
+    "links": [
+      {
+        "label": "gwerneckp/vidaa-tv-spyware",
+        "url": "https://github.com/gwerneckp/vidaa-tv-spyware",
+        "type": "github"
+      },
+      {
+        "label": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50791344",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-estsoft-albiseo-beta",
     "date": "2026-12-07",
     "category": "한국 IT",
@@ -253,6 +388,36 @@
     ]
   },
   {
+    "id": "2026-12-07-deepmind-formal-papers",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "딥마인드 'Formal Papers' 공개…AI가 논문 약 2만 8천 편을 Lean 4로 형식화",
+    "summary": "구글 딥마인드가 주로 최근 arXiv 수학·CS 논문을 AI가 자율적으로 Lean 4로 옮기고 증명한 컬렉션과 공용 라이브러리 PaperLib을 공개했다(DailyAI 기준 약 2만 8천 편). 증명은 sorry 없이 Lean 커널 검사를 통과하지만, README는 \"실수가 있을 것으로 예상한다\"며 정의·정리 진술이 원 논문과 다를 수 있다고 경고한다.",
+    "why": "최신 연구 결과를 기계 검증·검색·재사용 가능한 형태로 대량 축적하는 시도로, 이제 병목이 '증명 생성'에서 '사람의 진술 검토'로 옮겨갔다는 점을 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "google-deepmind/formal-papers GitHub README·공식 사이트 + DailyAI 보도 확인(편수는 집계 시점마다 달라짐)"
+    },
+    "image": "https://dailyai.com/wp-content/uploads/2026/12/dai-house-17674.jpg",
+    "links": [
+      {
+        "label": "google-deepmind/formal-papers",
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "type": "github"
+      },
+      {
+        "label": "Formal Papers 사이트",
+        "url": "https://google-deepmind.github.io/formal-papers/",
+        "type": "source"
+      },
+      {
+        "label": "DailyAI",
+        "url": "https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-claude-code-claude-drafted-feedback",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -277,6 +442,36 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50788769",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-china-memory-bonding-export-draft-korea",
+    "date": "2026-12-07",
+    "category": "한국 IT",
+    "title": "업데이트: 中 기술수출 제한 목록 초안에 '본딩 3D 낸드·D램 설계 기술'…삼성·SK하이닉스 YMTC 특허 계약 영향 가능",
+    "summary": "중국 상무부·과기부의 10월 수출 금지·제한 기술 목록 개정 초안에는 저장 밀도 8Gb/mm² 이상·I/O 1.5Gbps 이상·본딩 기술 채택 중 하나라도 해당하는 3D 낸드 설계 기술과, 18nm 이하·수직 채널 트랜지스터·본딩을 쓰는 D램 설계 기술이 들어 있다. 트렌드포스는 이코노미트리뷴을 인용해 삼성전자·SK하이닉스가 YMTC와 맺은 것으로 알려진 특허 라이선스가 영향을 받을 수 있다고 전했으며, 목록은 아직 확정되지 않았다.",
+    "why": "웨이퍼 본딩을 쓰는 차세대 낸드(삼성 400단급, SK하이닉스 V10)와 연결될 수 있어 국내 메모리 업계의 공급망·특허 리스크가 된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "초안 부속서 원문(홍콩 TID 회람 PDF의 상무부 공고 제48호 첨부) 직접 확인 + 트렌드포스 보도. 기존 계약 적용 여부는 미확정"
+    },
+    "image": "https://img.trendforce.com/blog/wp-content/uploads/2026/08/24140158/YMTC-Xtacking-3D-NAND-20260824-624x352.jpg",
+    "links": [
+      {
+        "label": "TrendForce",
+        "url": "https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals/",
+        "type": "source"
+      },
+      {
+        "label": "상무부·과기부 공고 제48호",
+        "url": "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/dwmygl/art/2026/art_18f46d4079a8410a9ee81bc2745efa79.html",
+        "type": "source"
+      },
+      {
+        "label": "초안 부속서 PDF(홍콩 TID)",
+        "url": "https://www.tid.gov.hk/en/tradecircular/files/2026/ci9332026a.pdf",
         "type": "source"
       }
     ]
@@ -321,6 +516,41 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50790089",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-amodei-five-elements-reply",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "아모데이, '행동으로 평가하라' 비판에 반박…\"페이싱 에세이의 5개 요소 입법 지지할 것\"",
+    "summary": "다리오 아모데이는 X에서 앤트로픽이 내부 위험 평가, 의무 테스트·감사, 직원급 접근 권한의 내장 평가자, RSI 루프를 늦추는 대기 기간, 안전 차단 기반 페이싱 등 5개 요소를 지지할 것이며 \"곧 분명해질 것\"이라고 밝혔다. 유출된 연방 법안 초안에는 실수가 있었다고 인정했고, 별도 답글에서는 \"중국이 포함된 진정한 글로벌·검증 가능한 중단이라면 해야 한다\"면서도 일방적 중단에는 반대했다.",
+    "why": "프런티어 속도 조절 논쟁에서 앤트로픽이 지지할 입법 요소를 구체적으로 못 박은 것이라, 미국 연방·주 AI 안전법 논의에 영향을 줄 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아모데이 X 원문(2026-12-07 14:42 KST) + Business Today·The Tribune(ANI) 보도 확인"
+    },
+    "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1659f83c9da-dario-amodei-070214275-16x9.jpeg",
+    "links": [
+      {
+        "label": "아모데이 X 글",
+        "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+        "type": "source"
+      },
+      {
+        "label": "아모데이 X 답글(글로벌 중단)",
+        "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+        "type": "source"
+      },
+      {
+        "label": "Business Today",
+        "url": "https://www.businesstoday.in/technology/news/story/judge-anthropic-on-its-actions-researcher-challenges-amodeis-ai-safety-pledge-ceo-calls-it-a-misreading-571587-2026-12-07",
+        "type": "source"
+      },
+      {
+        "label": "The Tribune(ANI)",
+        "url": "https://www.tribuneindia.com/news/business/amodei-pledges-anthropic-support-for-stronger-ai-safety-laws-vows-active-role-in-us-legislation/",
         "type": "source"
       }
     ]
