@@ -1,5 +1,44 @@
 [
   {
+    "id": "2026-12-09-naver-kakao-ai-assistants",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "[보도] 네이버 이르면 이달 AI 비서 앱 출시, 카카오 '카나나 스페이스' 비공개 시험…'피클' 월 이용자 57만명",
+    "summary": "동아일보는 네이버가 쇼핑·예약·결제를 대신하는 AI 비서 앱을 이르면 이달 내놓고, 카카오는 카카오톡 기반 '카나나 스페이스'를 이달 비공개 시험 운영한다고 보도했습니다. 모바일인덱스 기준 피클의 국내 월간 이용자는 57만6,559명입니다.",
+    "why": "외부 AI 비서를 막고 자체 비서로 맞서는 국내 플랫폼 경쟁이 구체화되는 흐름입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "동아일보 본문 확인(업계 취재 기반). 출시 시점은 보도 기준이며 공식 확정 아님"
+    },
+    "links": [
+      {
+        "label": "동아일보",
+        "url": "https://www.donga.com/news/Physical%2BAI/article/all/20261208/135164560/2",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-naver-ai-slop-filter",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "[보도] 네이버, 'AI 슬롭' 거르는 판정 시스템…적용 전후 2주 비교 검색 상위 저품질 블로그 92%·카페 87% 감소",
+    "summary": "조선일보 단독 보도에 따르면 네이버는 9월부터 블로그·카페에 AI 기반 콘텐츠 품질 판정을 적용했고, 적용 전후 2주를 비교하니 검색 상위 10위 내 저품질 블로그 글은 92%, 카페 글은 87% 줄었다고 합니다(네이버 측 설명).",
+    "why": "AI 양산 콘텐츠에 대한 국내 플랫폼의 대응 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "조선일보 단독 기사 본문 확인(네이버 담당자 인터뷰 인용). 네이버 공식 발표는 미확인"
+    },
+    "image": "https://www.chosun.com/resizer/v2/BIUSMFD445HSBJOHLOPSKNJCFY.png?auth=5e965e40471ec6089ac24e3fb53e70636a5d016c1f13a82c8be6f23c52c36b1c&width=1200&height=630&smart=true",
+    "links": [
+      {
+        "label": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-zoom-zlt-codec-zero-day",
     "date": "2026-12-08",
     "category": "AI·IT",
@@ -21,6 +60,30 @@
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50803168",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-vllm-v0-35-0",
+    "date": "2026-12-08",
+    "category": "로컬 AI",
+    "title": "vLLM v0.35.0…Kimi K3.1 Pro·Inkling 2·Tencent HY4 지원, 기본 Python 3.14·CUDA 13.2.1",
+    "summary": "1,709커밋·기여자 571명 규모 릴리스로, Kimi K3.1 Pro, Tencent HY4, Thinking Machines Inkling 2 Small/Mini, MiniCPM5-15B-A2.5B 등을 지원하고 도커 이미지가 Python 3.14로 옮겨갔습니다. Mamba1, DBRX 등 일부 구형 모델은 제거됩니다.",
+    "why": "서빙 스택 업그레이드 시 기본 Python/CUDA 버전과 제거 항목을 확인해야 합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트 직접 확인"
+    },
+    "links": [
+      {
+        "label": "vLLM v0.35.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+        "type": "source"
+      },
+      {
+        "label": "vllm-project/vllm",
+        "url": "https://github.com/vllm-project/vllm",
+        "type": "github"
       }
     ]
   },
@@ -223,6 +286,31 @@
     ]
   },
   {
+    "id": "2026-12-08-microsoft-brad-smith-ai-safety",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "MS 브래드 스미스 \"AI 안전, 더는 못 기다린다\"…백서로 법적 제한·출시 전 평가 요구",
+    "summary": "마이크로소프트 사장 브래드 스미스는 AI가 지시를 어기고 사이버 공격에 쓰이는 사례를 들며 인간 통제 유지를 강조했습니다. 위험 능력의 법적 제한, 프런티어 모델 사전 평가, 클라우드 사업자 KYC, 에이전트 정지 수단 등을 담은 백서를 공개했습니다.",
+    "why": "전날 나온 캘리포니아 'AI 통제 유지법' 발의와 같은 흐름의 규제 논의로, 대형 기업이 직접 규제를 요구했다는 점이 눈에 띕니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "MS 공식 블로그 본문 확인 + The Verge·BBC·NBC 보도 검색 결과 확인"
+    },
+    "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-1024x683.jpg",
+    "links": [
+      {
+        "label": "MS 공식 블로그",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-meta-muse-eu-launch",
     "date": "2026-12-08",
     "category": "AI·IT",
@@ -243,6 +331,31 @@
       {
         "label": "폴리티코",
         "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-meta-muse-ember-1-1",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "메타 'Muse Ember 1.1' 공개…작업당 비용 약 절반, 지능지수 40.8",
+    "summary": "메타가 소형 모델 Muse Ember 1.1을 내놨습니다. 메타 블로그는 Artificial Analysis 지능지수 40.8에 작업당 비용 $0.077로, 1.0(34.2 / $0.116)보다 비용이 약 절반 수준이라고 밝혔습니다(메타 제시 수치).",
+    "why": "에이전트·코딩용 저가 모델 경쟁의 새 기준점입니다. 가중치는 공개되지 않은 API 모델입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "메타 공식 블로그 확인, VentureBeat·The Verge 보도 확인. 가격 표기는 출처마다 달라 블로그의 작업당 비용만 인용"
+    },
+    "image": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
+    "links": [
+      {
+        "label": "메타 리서치 블로그",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "type": "source"
+      },
+      {
+        "label": "VentureBeat",
+        "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
         "type": "source"
       }
     ]
@@ -469,6 +582,31 @@
     ]
   },
   {
+    "id": "2026-12-08-google-nano-banana-3",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "구글 'Nano Banana 3' 공개…객체 단위 정밀 편집·투명 배경·캐릭터 일관성",
+    "summary": "구글 딥마인드가 이미지 모델 Nano Banana 3를 공개했습니다. 이미지 속 개체를 골라 나머지 장면은 유지한 채 편집하고, 투명 배경 내보내기·정확한 헥스 색상 재채색·여러 차례 편집 유지를 지원한다고 밝혔습니다.",
+    "why": "이미지 편집 흐름을 보는 분께 의미 있는 업데이트입니다. 기능은 제품별로 다르다고 구글이 명시했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 본문 확인(12/8), 구글 클라우드·제미나이 앱·검색 블로그에도 별도 게시 확인"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "type": "source"
+      },
+      {
+        "label": "구글 클라우드 블로그",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-doordash-hibp-273m",
     "date": "2026-12-08",
     "category": "AI·IT",
@@ -494,6 +632,30 @@
       {
         "label": "The Register",
         "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-doj-megaspeed-shao-indictment",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "업데이트: 美 법무부, 메가스피드 연계 中 기업인 샤오 기소…엔비디아 서버 약 25억 달러어치 中 우회 혐의",
+    "summary": "법무부는 추가 기소장을 공개해 Shuwei 'Sam' Shao가 리우·창 등과 엔비디아 기술이 들어간 서버를 중국으로 빼돌리기로 공모했다고 밝혔습니다. 샤오와 창은 도피 중이며 메가스피드는 합법 사업이라는 입장입니다(AP).",
+    "why": "앞서 보도된 메가스피드 수사가 공식 기소 단계로 구체화됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "DOJ 보도자료 확인 + AP·Reuters·CBS 보도 확인"
+    },
+    "links": [
+      {
+        "label": "DOJ 보도자료",
+        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
         "type": "source"
       }
     ]
@@ -558,6 +720,31 @@
       {
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50799662",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-canva-cora",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "캔바, AI 크리에이티브 어시스턴트 'Cora' 출시…프레젠테이션·영상·웹사이트까지 한 번에",
+    "summary": "캔바가 편집기 안에서 프레젠테이션·문서·웹사이트·영상 등 프로젝트 전체를 만들고 고치는 Cora를 오늘부터 무료·프로·비즈니스 사용자에게 제공한다고 밝혔습니다.",
+    "why": "디자인 툴이 개별 생성 기능에서 에이전트형 어시스턴트로 옮겨가는 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "캔바 공식 뉴스룸 확인 + TechCrunch·The Verge 보도 검색 결과 확인"
+    },
+    "image": "https://content-management-files.canva.com/89405065-248b-4c9c-ba97-747cc08d3bfb/Newsroom_Thumnail.png",
+    "links": [
+      {
+        "label": "캔바 뉴스룸",
+        "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
         "type": "source"
       }
     ]
