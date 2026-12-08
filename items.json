@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-08-zoom-zlt-codec-zero-day",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "줌 자체 영상 코덱(zlt) 버퍼 오버플로 공개…연구자 \"미패치 제로데이 RCE\", 줌은 '정보성'으로 종결",
+    "summary": "연구자 MrBruh가 줌 자체 H.264 디코더(zlt.dll·libzlt.so)의 버퍼 오버플로로 로컬에서 명령 실행을 시연했습니다. 실제 회의에서 원격으로 터뜨리려면 'Scalable Video Coding'이 켜져야 해 원격 PoC는 못 했고, 줌은 8월 신고를 10월에 'Informative'로 닫았다고 밝혔습니다.",
+    "why": "널리 쓰는 화상회의 클라이언트의 미패치 결함이라 원격 악용 가능성 논란이 이어지고 있습니다(HN 168점).",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 1차 글(공개 타임라인 포함). CVE·패치 없음, 원격 악용은 미입증"
+    },
+    "image": "https://mrbruh.com/zoom/zoom_ida_function_count.avif",
+    "links": [
+      {
+        "label": "MrBruh 블로그",
+        "url": "https://mrbruh.com/zoom/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50803168",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-transformers-v5-27-cohere-asr-v2",
+    "date": "2026-12-08",
+    "category": "로컬 AI",
+    "title": "업데이트: transformers v5.27, 코히어 음성인식 v2(2.15B·0.45B Nano) 정식 지원",
+    "summary": "허깅페이스 transformers v5.27.0에 Cohere ASR v2가 추가돼 14개 언어 전사, 언어 감지, 장문 오디오 분할, 단어 단위 타임스탬프를 바로 쓸 수 있습니다. Granite Docling v2 이름 변경, Experts 'auto' 기본 구현 등 호환성 깨지는 변경도 있습니다.",
+    "why": "오전에 소개한 Cohere Transcribe 2를 별도 코드 없이 표준 라이브러리로 돌릴 수 있게 됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 공식 릴리스 노트"
+    },
+    "specs": {
+      "params": "2.15B / 0.45B",
+      "license": "Apache 2.0"
+    },
+    "links": [
+      {
+        "label": "transformers v5.27.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+        "type": "source"
+      },
+      {
+        "label": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-skt-rebellions-rebelserver-40",
     "date": "2026-12-08",
     "category": "한국 IT",
@@ -45,6 +98,37 @@
     ]
   },
   {
+    "id": "2026-12-08-sii-nex-n3-266b-base",
+    "date": "2026-12-08",
+    "category": "로컬 AI",
+    "title": "상하이혁신연구원 'Nex N3-266B-Base' 공개…266B(활성 13.8B) MoE 베이스, 1M 컨텍스트, Apache 2.0",
+    "summary": "사후 어닐링 베이스(15.8T 토큰)와 지속 사전학습용 Phase3 체크포인트 두 개를 내놓았고, 검증된 사전학습 데이터 약 513.9B 토큰과 처리 과정, Tiny-SFT 평가 레시피도 함께 공개했습니다. 채팅용이 아닌 후속 학습·평가용 베이스 모델입니다.",
+    "why": "대형 MoE 가중치뿐 아니라 수천억 토큰 규모 학습 데이터까지 연 드문 공개입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "공식 GitHub + HF 모델 카드(라이선스 apache-2.0) 확인"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nex-agi/Nex-N3-266B-Base.png",
+    "specs": {
+      "params": "265.4B (활성 13.8B)",
+      "license": "Apache 2.0",
+      "context": "1M",
+      "modality": "텍스트(베이스)"
+    },
+    "links": [
+      {
+        "label": "sii-nex/Nex-N3-266B-Base",
+        "url": "https://github.com/sii-nex/Nex-N3-266B-Base",
+        "type": "source"
+      },
+      {
+        "label": "nex-agi/Nex-N3-266B-Base",
+        "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-nhn-payco-breach-5-7m",
     "date": "2026-12-08",
     "category": "한국 IT",
@@ -65,6 +149,75 @@
       {
         "label": "한국경제",
         "url": "https://www.hankyung.com/article/2026120865667",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-naver-cloud-defense-ai-27-partners",
+    "date": "2026-12-08",
+    "category": "한국 IT",
+    "title": "[보도] 네이버클라우드, K-DEX 2026서 국방 AI 파트너 27개사 공개 예정",
+    "summary": "매일경제 단독에 따르면 네이버클라우드가 인프라·기반 모델을 대고 피지컬 AI 10곳(레인보우로보틱스·노타 등), AI 에이전트 17곳(마키나락스·솔트룩스·티오리 등) 등 11개 분야 27개사가 국방 특화 서비스를 만듭니다.",
+    "why": "네이버가 폐쇄망 국방 AI 시장에서 인프라 공급을 넘어 플랫폼 사업자로 자리 잡으려는 움직임입니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "매일경제 단독(국·영문) 단일 출처, 네이버 공식 발표 전"
+    },
+    "image": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.b58e3a95a2874436be79fd4031e82161_R.jpg",
+    "links": [
+      {
+        "label": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12228806",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-msit-nvidia-ai-ran-open-hub",
+    "date": "2026-12-08",
+    "category": "한국 IT",
+    "title": "과기정통부·엔비디아 AI-RAN MOU…엔비디아 장비 현물 지원으로 연세대에 개방형 연구 거점",
+    "summary": "엔비디아가 대규모 연구장비를 현물로 지원하고 연세대 캠퍼스에 국내 산·학·연이 함께 쓰는 '6G AI-RAN Research and Education Open Hub'를 세웁니다. 과기정통부는 2030년까지 전국 500개 거점에 AI-RAN을 구축한다는 목표를 제시했습니다.",
+    "why": "전자신문은 글로벌 선도 기업이 국내 지능형 네트워크 생태계에 대규모 현물투자를 하는 첫 사례라고 전했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 + 코리아타임스 + 뉴스핌 보도"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261208000108",
+        "type": "source"
+      },
+      {
+        "label": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261208/govt-nvidia-join-hands-to-establish-ai-ran-research-and-testing-hub-in-korea",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-mobile-korea-kt-nvidia-samsung-ai-vran",
+    "date": "2026-12-08",
+    "category": "한국 IT",
+    "title": "모바일 코리아 2026: KT·엔비디아 AI 기반 6G 협력, 삼성 'AI vRAN' 현장 성과 발표",
+    "summary": "KT는 내년부터 일부 통신국사에 엔비디아 GPU를 붙여 '마이크로 AI 엣지'로 검증하고 시맨틱 통신·AI-RAN을 공동 연구합니다. 삼성리서치는 여러 나라 현장 시험에서 AI vRAN 적용 후 다운로드 약 30%·업로드 약 50% 개선, 연결 실패 최대 40% 감소를 밝혔습니다.",
+    "why": "통신국사를 로봇·피지컬 AI용 분산 연산 거점으로 바꾸려는 국내 통신·장비 업계의 방향이 드러났습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문(KT) + 디지털타임스(삼성) 보도, 각 사 발표 인용"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.06fa096070464820b57af154508901eb_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문(KT)",
+        "url": "https://www.etnews.com/20261208000310",
+        "type": "source"
+      },
+      {
+        "label": "디지털타임스(삼성)",
+        "url": "https://www.dt.co.kr/article/12099530",
         "type": "source"
       }
     ]
@@ -396,6 +549,35 @@
     ]
   },
   {
+    "id": "2026-12-08-alpoge-abc-claude-claim",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "[주장] 수학자 알푀게 \"Claude 적극 활용해 abc 추측 등 증명\"…공개된 Lean 파일은 명제뿐",
+    "summary": "레벤트 알푀게가 익명 동료와 'Claude를 아주 많이 써서' 수체 위 abc 추측, 효과적 Roth·Mordell, Vojta 추측 등을 얻었다고 X에 밝혔습니다. 함께 공개된 Lean 파일 41개는 증명이 'sorry'로 비어 있는 명제 진술뿐이며, 증명은 추후 공개한다고 했습니다.",
+    "why": "사실이라면 정수론 난제를 AI 도움으로 푼 사례가 되지만, 아직 증명이 공개·검증되지 않았습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "주장 자체는 본인 X 글로 확인. 증명은 미공개, 독립 검증 없음(워털루대 Rubinstein 교수의 Lean 파일 설명 문서)"
+    },
+    "links": [
+      {
+        "label": "알푀게 X 글",
+        "url": "https://x.com/__alpoge__/status/2130080183470411888",
+        "type": "source"
+      },
+      {
+        "label": "Lean 파일 41개 설명(Rubinstein)",
+        "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/alpoge-statements.pdf",
+        "type": "source"
+      },
+      {
+        "label": "GeekNews 토론",
+        "url": "https://news.hada.io/topic?id=38589",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-allstate-ceo-outage-intentional",
     "date": "2026-12-08",
     "category": "AI·IT",
@@ -412,6 +594,35 @@
         "label": "테크크런치",
         "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-alibaba-happywan-45s-video",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "알리바바 영상 모델 'HappyWan' 출시…한 번에 최대 45초, 참조 입력 최대 70개",
+    "summary": "한 번의 생성으로 최대 45초 영상을 만들고 대사·음악·효과음도 함께 생성하며, 이미지 50·영상 10·오디오 10 등 최대 70개 참조를 받습니다. 알리바바 클라우드 Model Studio API(happywan·happywan-prime, 480P~1080P)와 fal 등 파트너 플랫폼에서 제공됩니다.",
+    "why": "주류 영상 모델이 수 초~15초 클립 수준인 데서 한 번에 생성하는 길이를 크게 늘려, 광고·숏드라마처럼 클립을 이어 붙이던 작업을 겨냥합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "알리바바 클라우드 공식 API 문서·공식 GitHub + TechNode 보도"
+    },
+    "links": [
+      {
+        "label": "TechNode",
+        "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+        "type": "source"
+      },
+      {
+        "label": "Alibaba Cloud API 문서",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-api-reference",
+        "type": "source"
+      },
+      {
+        "label": "AlibabaCloud-Official/HappyWan",
+        "url": "https://github.com/AlibabaCloud-Official/HappyWan",
+        "type": "github"
       }
     ]
   },
