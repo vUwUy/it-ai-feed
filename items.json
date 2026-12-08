@@ -24,6 +24,26 @@
     ]
   },
   {
+    "id": "2026-12-08-lgensol-13-plants-resume",
+    "date": "2026-12-08",
+    "category": "한국 IT",
+    "title": "업데이트: LG에너지솔루션, 글로벌 공장 15곳 중 13곳 생산 재개",
+    "summary": "LG에너지솔루션은 8일 보도자료에서 오전 8시 기준 시스템 점검을 마친 13개 공장이 가동을 재개했고 나머지 2곳은 안전 점검 후 순차 재가동한다고 밝혔다.",
+    "why": "전 세계 생산을 멈췄던 사이버 공격의 복구가 전날 7곳에서 13곳으로 늘었다. 공격 주체와 피해 범위는 아직 공개되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(회사 보도자료 인용) 확인"
+    },
+    "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208001600320_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261208001600320",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-interoperable-context",
     "date": "2026-12-08",
     "category": "AI·IT",
@@ -43,6 +63,36 @@
       {
         "label": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-doordash-hibp-273m",
+    "date": "2026-12-08",
+    "category": "AI·IT",
+    "title": "업데이트: 도어대시 유출 규모, HIBP 기준 이메일 주소 2억 7,390만 개",
+    "summary": "해브아이빈폰드(HIBP)는 12월 7일 도어대시 2026 유출 데이터를 등록하며 영향받은 이메일 주소를 273.9M개로 집계했다. 'The Cabal'이라는 그룹이 범행을 주장하며 이름·이메일·전화번호·주소가 담긴 소비자 690만 행 샘플을 공개했고 '3억 행 이상'이라고 주장했다. 도어대시는 해커가 'AI 도구를 써서' 이용자 정보에 접근했다고 밝혔다.",
+    "why": "앞서 회사가 밝히지 않은 규모가 처음 수치로 나왔다. 집이나 직장 배달 주소까지 포함돼 민감하며, AI를 쓴 공격으로 생긴 대형 유출 사례다. 이메일 주소 기준 집계라서 실제 인원과는 다를 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HIBP 공식 유출 페이지 + 테크크런치·더레지스터 보도 교차 확인. 비밀번호·결제카드 정보는 접근되지 않았다는 게 회사 설명"
+    },
+    "image": "https://haveibeenpwned.com/Images/OG/DoorDash2026",
+    "links": [
+      {
+        "label": "HIBP: DoorDash (2026)",
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "type": "source"
+      },
+      {
+        "label": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
         "type": "source"
       }
     ]
