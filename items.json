@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-09-woolworths-online-shutdown",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "업데이트: 호주 울워스, 추가 무단 활동 탐지로 온라인 서비스 전면 중단…복구 시점 미정",
+    "summary": "울워스가 앞서 공개한 약 1,400만 고객 기록 유출에 이어 추가 무단 활동을 확인하고 웹사이트·앱을 중단했습니다. CEO는 복구 일정이 없다고 밝혔고 온라인 주문은 환불, 오프라인 매장은 정상 영업입니다.",
+    "why": "호주 최대 유통사의 장기 서비스 중단으로 정부가 긴급 회의를 소집한 대형 보안 사고입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BBC + ABC News 독립 보도 확인."
+    },
+    "links": [
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.com/news/articles/c8lydp7pgr76o",
+        "type": "source"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-upstage-solar-mini-4-5",
     "date": "2026-12-09",
     "category": "한국 IT",
@@ -221,6 +245,30 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261209000124",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-eu-dma-cloud-gatekeepers",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "EU, AWS·MS 애저를 클라우드 최초 DMA 게이트키퍼로 지정",
+    "summary": "유럽연합 집행위가 12월 8일 아마존(AWS)과 마이크로소프트(애저)를 클라우드 컴퓨팅 부문 첫 DMA 게이트키퍼로 지정했습니다. 두 회사는 약 6개월 내 의무를 이행해야 합니다.",
+    "why": "클라우드 사업자에 DMA 의무가 처음 적용되는 규제 결정으로, 종속·전환 비용 문제 대응과 AI 인프라 시장에 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "EU 집행위 공식 발표 + 네덜란드 ACM 발표 확인."
+    },
+    "links": [
+      {
+        "label": "EU 집행위 DMA 발표",
+        "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+        "type": "source"
+      },
+      {
+        "label": "네덜란드 ACM",
+        "url": "https://www.acm.nl/en/publications/european-commission-designates-microsoft-and-amazon-gatekeepers-cloud-computing-services-under-dma-following-investigation-acm",
         "type": "source"
       }
     ]
