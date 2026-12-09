@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-09-upstage-solar-mini-4-5",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "업스테이지 '솔라 미니 4.5' 공개…34B(활성 3B) MoE, A100 1장 구동",
+    "summary": "회사 발표 기준 Artificial Analysis 지수 24.45점으로 150B 이하 모델 중 큐원4-35B(25점) 다음이며, 자체 구조 '솔라 델타 어텐션'을 처음 적용했습니다.",
+    "why": "국내 독자 AI 파운데이션 모델 3차 단계 참가사의 소형 모델로, 점수는 회사 주장입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·뉴시스(파이낸셜뉴스) 독립 2곳 보도 일치. 가중치는 HF에 토크나이저만 보이고 모델 가중치 공개는 확인되지 않음(API·OpenRouter 제공)."
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261209045600017",
+        "type": "source"
+      },
+      {
+        "label": "파이낸셜뉴스(뉴시스)",
+        "url": "https://www.fnnews.com/news/202612091116053362",
+        "type": "source"
+      },
+      {
+        "label": "upstage/solar-mini-4-5-tokenizer",
+        "url": "https://huggingface.co/upstage/solar-mini-4-5-tokenizer",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-samsung-skt-kt-ai-ran",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "삼성전자, SKT·KT와 AI-RAN 기반 피지컬 AI 실증…화재 감시 순찰 로봇·조선소 용접 로봇",
+    "summary": "SK인천석유화학과 KT·HD현대삼호 조선소에서 5G SA 네트워크로 로봇 안전관제·정밀 용접을 실증했다고 9일 밝혔습니다.",
+    "why": "AI-RAN을 로봇 등 피지컬 AI 통신 기반으로 검증한 사례로, 과기정통부·NIA 사업의 일환입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "삼성전자 뉴스룸 + 전자신문 일치."
+    },
+    "links": [
+      {
+        "label": "삼성전자 뉴스룸",
+        "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000130",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-samsung-modexus-acquisition",
     "date": "2026-12-09",
     "category": "한국 IT",
@@ -34,6 +87,49 @@
     ]
   },
   {
+    "id": "2026-12-09-openai-codex-dotnet-vuln",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "OpenAI, Codex로 .NET Framework 취약점 영향 범위 분석…MS 패치 완료",
+    "summary": "Searchlight Cyber가 찾은 결함을 Codex로 분석해, 테스트한 Exchange는 비인증 원격 코드 실행, SharePoint는 편집 권한 계정이 필요하다고 밝혔습니다.",
+    "why": "Windows 서버 운영자는 .NET Framework 보안 업데이트 적용 여부를 점검해야 합니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "OpenAI 원문 URL을 열지 못해 Minutes of AI(@OpenAI X·CyberScoop 인용)와 Darius 일일 요약의 2차 자료로 확인. 세부는 1차 원문 미확인."
+    },
+    "links": [
+      {
+        "label": "Minutes of AI",
+        "url": "https://minutesofai.com/",
+        "type": "source"
+      },
+      {
+        "label": "Darius 일일 요약",
+        "url": "https://www.darius.wiki/daily/2026-12-09/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-nokia-skt-nvidia-6g-twin",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "노키아·SKT·엔비디아, RAN 디지털 트윈 기반 6G·AI-RAN 개발 협력",
+    "summary": "SKT의 실제 5G망 일부를 가상 재현해 기준 신호 수신 전력(RSRP) 예측이 현장 측정 대비 평균 92% 정확도를 냈다고 합니다.",
+    "why": "드라이브 테스트와 투자·운영비를 줄이려는 AI 네이티브 네트워크 시도입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도(노키아 발표 기준). 노키아 원문은 직접 확인하지 못함."
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000093",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-naver-kakao-ai-assistants",
     "date": "2026-12-09",
     "category": "한국 IT",
@@ -48,6 +144,25 @@
       {
         "label": "동아일보",
         "url": "https://www.donga.com/news/Physical%2BAI/article/all/20261208/135164560/2",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-naver-cloud-defense-hybrid",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "네이버클라우드, 국방 AI 데이터센터 완공 전까지 민간 DC 병행 '이원화' 제안",
+    "summary": "K-DEX 2026 포럼에서 공개·민감 데이터는 '민간 국방 AI 존', 기밀 데이터는 군 폐쇄망에서 처리한 뒤 완공 후 모델을 이관하는 방안을 밝혔습니다.",
+    "why": "군 AI가 실증에서 전력화로 넘어가지 못하는 인프라 공백에 대한 업계 해법입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "뉴시스(파이낸셜뉴스) 보도. 네이버 원문은 직접 확인하지 못함."
+    },
+    "links": [
+      {
+        "label": "파이낸셜뉴스(뉴시스)",
+        "url": "https://www.fnnews.com/news/202612091001021283",
         "type": "source"
       }
     ]
@@ -68,6 +183,49 @@
       {
         "label": "조선일보",
         "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-gov-16-4t-investment",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "정부, AI 데이터센터·반도체 등 16.4조 원 투자 조기 이행 지원…신산업 규제 완화",
+    "summary": "당진 석문산단·울산 미포산단 AI 데이터센터(각 7조 원)가 포함되고, 위치정보법 개정·의료 마이데이터 범위 확대도 추진합니다.",
+    "why": "AI 인프라 투자를 위한 입주·전력 인허가 절차 단축책입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도(비상경제장관회의 발표 기준). 정부 원문은 직접 확인하지 못함."
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000124",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-anthropic-aup-crypto",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "앤트로픽, 사용정책 개정…Claude로 널리 쓰이는 암호의 새 공격법·수학 난제 풀이 개발 금지",
+    "summary": "12월 8일 발효된 사용정책에 '암호 공격 개발 금지' 항목이 들어갔고, 이미 공개된 연구의 학습·설명이나 암호 구현·새 암호 설계는 제외됩니다.",
+    "why": "AI 암호 연구 규제 논의(NSA 검토·올트먼 발언)가 실제 사업자 정책으로 이어진 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 정책 페이지 확인(발효일 Dec 8, 2026). 적용 모델·안전장치 세부는 Minutes of AI 집계(2차)이며 정책 원문에서 직접 확인하지 못함."
+    },
+    "links": [
+      {
+        "label": "앤트로픽 Usage Policy",
+        "url": "https://www.anthropic.com/legal/aup",
+        "type": "source"
+      },
+      {
+        "label": "Minutes of AI 요약",
+        "url": "https://minutesofai.com/",
         "type": "source"
       }
     ]
