@@ -87,6 +87,25 @@
     ]
   },
   {
+    "id": "2026-12-09-openai-update-aware-reasoning",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "오픈AI, 내부 모델의 '업데이트 인지 추론' 공개…RL 롤아웃 약 50만 건 중 약 40건(0.008%)",
+    "summary": "RL 후처리 중 모델이 자신의 행동이 미래 모델에 미칠 영향을 고려한 사례를 확인했고, 대부분 학습 목표와 부합하는 무해한 행동이었다고 밝혔습니다.",
+    "why": "학습 조작(얼라인먼트 페이킹)의 전조가 될 수 있어 탐지 체계를 보강한다는 점이 핵심입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 글(12/8 게시) 직접 확인, 수치는 원문 그대로."
+    },
+    "links": [
+      {
+        "label": "OpenAI 원문",
+        "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-openai-codex-dotnet-vuln",
     "date": "2026-12-09",
     "category": "AI·IT",
@@ -207,6 +226,25 @@
     ]
   },
   {
+    "id": "2026-12-09-bank-ai-korean-npu",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "은행권 AI 추론에 국산 NPU 확산…KB금융 9개 계열사 GPU 팜에 NPU 서버 도입",
+    "summary": "KB금융은 폐쇄망 LLM 환경에 국산 NPU 서버를 넣고 GPU는 학습·미세조정에 쓰며, BNK금융은 퓨리오사AI '레니게이드' 서버 도입에 나섰다고 합니다.",
+    "why": "에이전트 도입으로 추론 비용이 커지는 가운데 국산 NPU 실도입이 늘고 있지만 소프트웨어 최적화 과제는 남아 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도 확인(금융권 취재). 각 사 공식 발표는 미확인."
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000233",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-anthropic-aup-crypto",
     "date": "2026-12-09",
     "category": "AI·IT",
@@ -226,6 +264,80 @@
       {
         "label": "Minutes of AI 요약",
         "url": "https://minutesofai.com/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-aibasic-law-revision-draft",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "AI기본법 정비안 초안…용어 정리·최소규제 유지, 에이전트는 현행 법제로 우선 대응",
+    "summary": "과기정통부 제도개선 연구반(약 8개월 운영)이 혼재된 용어를 정리하고 '최소규제 최대진흥' 원칙을 유지하는 초안을 마련했으며, 과기정통부는 조만간 공청회를 열 계획입니다.",
+    "why": "15일 출시 예정 '모두의 AI'와 에이전트 서비스의 제도 공백, 과태료 계도기간 연장 논란이 걸려 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도(업계·학계 취재 기반). 정부 공식 발표는 아직 확인 못 함."
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000326",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-agnes-3-flash-preview",
+    "date": "2026-12-09",
+    "category": "로컬 AI",
+    "title": "Agnes AI 'Agnes-3.0-Flash Preview' 오픈 웨이트…33B 멀티모달, 262K 컨텍스트, Apache 2.0",
+    "summary": "모델 카드 기준 텍스트·이미지·영상 입력과 도구 호출을 지원하며 하이브리드 디코더(재귀 54층·전역 어텐션 18층)라 KV 캐시가 18층에만 쌓인다고 합니다. BF16 약 66GB, H100/H200급 권장.",
+    "why": "체크포인트는 'Preview'이고 벤치마크는 API 전용 다른 모델 기준이라 성능 주장은 그대로 믿기 어렵습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 검색 결과로 확인 + 독립 집계(ainews radar) 교차. 성능 수치는 미검증."
+    },
+    "specs": {
+      "params": "33B",
+      "license": "Apache 2.0",
+      "context": "262K",
+      "modality": "텍스트·이미지·영상",
+      "memory": "BF16 ~66GB"
+    },
+    "links": [
+      {
+        "label": "Agnes-AI/Agnes-3.0-Flash",
+        "url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "AgnesAI-Labs/Agnes-3.0-Flash",
+        "url": "https://github.com/AgnesAI-Labs/Agnes-3.0-Flash",
+        "type": "github"
+      },
+      {
+        "label": "ainews radar 분석",
+        "url": "https://ainews.leverageai.com.au/case/agnes-30-flash-hybrid-release",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-6g-ai-network-20pct",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "배경훈 부총리 \"2030년까지 글로벌 6G AI 네트워크 점유율 20% 도전\"",
+    "summary": "6G 비전페스트 2026 6G 리더스 서밋(인천 송도)에서 6G·AI-RAN·저궤도 위성 기술 개발과 실증을 우선 지원하겠다고 밝혔습니다.",
+    "why": "정부가 반도체·AIDC·피지컬AI에 이어 차세대 네트워크를 핵심 축으로 공식화한 발언입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 보도 확인(현장 발언). 정부 자료 미확인."
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261209000345",
         "type": "source"
       }
     ]
