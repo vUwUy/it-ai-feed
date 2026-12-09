@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-09-samsung-modexus-acquisition",
+    "date": "2026-12-09",
+    "category": "한국 IT",
+    "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 인수…144억 6천만 달러, 삼성 역대 최대 M&A",
+    "summary": "삼성전자는 9일 임시 이사회에서 모덱서스 솔루션스 지분 100%를 144억 6천만 달러(약 19조 200억 원, 주당 267.35달러 현금)에 인수하는 계약을 승인했다. 주주총회와 각국 기업결합 심사를 거쳐 내년 중 마무리 예정이다.",
+    "why": "AI 데이터센터 냉각·공조 시장 확대를 겨냥한 삼성 역대 최대 규모 인수로, 반도체 밖 AI 인프라 사업 확장을 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "삼성 뉴스룸·모덱서스 보도자료(PR Newswire) 1차 출처 + 연합뉴스·CNBC·코리아중앙데일리 보도 일치. 종료 시점은 보도별 표현 차이(내년 3분기/2027 중반)."
+    },
+    "links": [
+      {
+        "label": "삼성전자 뉴스룸",
+        "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+        "type": "source"
+      },
+      {
+        "label": "PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261209022751003",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-naver-kakao-ai-assistants",
     "date": "2026-12-09",
     "category": "한국 IT",
