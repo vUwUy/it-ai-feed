@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-11-meta-universal-brain",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "메타 'Universal Brain Model' 공개…EEG·MEG·fMRI 등 뇌 신호 통합 모델",
+    "summary": "공개 기록 11만 3천 시간으로 사전학습, 공개 Base 가중치 인코더 85M이며 NeuralBench 5개 기기 벤치마크 선두라고 합니다(출처 주장).",
+    "why": "뇌 신호 파운데이션 모델의 오픈 가중치 공개입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF·GitHub 저장소 확인, 벤치마크는 제작사 주장"
+    },
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/facebookresearch/universal-brain/",
+        "type": "github"
+      },
+      {
+        "label": "HF",
+        "url": "https://huggingface.co/facebook/universal-brain-base",
+        "type": "huggingface"
+      },
+      {
+        "label": "모델 카드",
+        "url": "https://github.com/facebookresearch/universal-brain/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-gemini-transcribe-1",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "구글 'Gemini Transcribe 1' 음성인식 모델 공개",
+    "summary": "사전 녹음 오디오 최대 8시간, 93개 언어를 지원하고 단어 단위 타임스탬프·화자 분리·사용자 어휘를 제공하는 배치 음성 텍스트 변환 모델입니다(Gemini API).",
+    "why": "긴 녹취·회의록 처리용 API 선택지가 늘었습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그·AI Studio 문서 확인(공개일은 블로그 기준 미확정, 피드 등재일로 표기)"
+    },
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "type": "source"
+      },
+      {
+        "label": "API 문서",
+        "url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-deepseek-ipo-report",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "[보도] 딥시크, 상하이 STAR 시장 IPO 추진…기업가치 약 2,500억 달러 목표",
+    "summary": "로이터가 복수 소식통을 인용해 2027년 2월 6일께 상장 신청, 빠르면 2027년 중반 상장 가능성을 전했습니다. 가치·일정은 확정 전입니다.",
+    "why": "중국 대표 오픈 웨이트 AI 기업의 상장 움직임입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터 단독을 Bloomberg Law·Tech in Asia가 재인용(회사 공식 발표는 아님)"
+    },
+    "links": [
+      {
+        "label": "Reuters(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+        "type": "source"
+      },
+      {
+        "label": "Tech in Asia",
+        "url": "https://www.techinasia.com/news/deepseek-targets-250b-valuation-shanghai-ipo-sources",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-us-unemployment-sites-ai-attack",
     "date": "2026-12-10",
     "category": "AI·IT",
@@ -91,6 +168,35 @@
       {
         "label": "지디넷코리아(라인업·가격)",
         "url": "https://zdnet.co.kr/view/?no=20261112162741",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-qwen-svg",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "알리바바 Qwen, 'Qwen-SVG' 공개…이미지·영상·텍스트·오디오를 SVG 코드 하나로 생성",
+    "summary": "실험적 프로젝트로, 모델 가중치·API·릴리스 바이너리는 공개되지 않았습니다.",
+    "why": "HN에서 화제(540점 안팎)지만 실사용 가능한 가중치는 아직 없다는 점에 유의하세요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Qwen 블로그·GitHub + PC Watch 보도"
+    },
+    "links": [
+      {
+        "label": "Qwen 블로그",
+        "url": "https://qwen.ai/blog?id=qwen-svg",
+        "type": "source"
+      },
+      {
+        "label": "QwenLM/Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "type": "github"
+      },
+      {
+        "label": "PC Watch",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2163822.html",
         "type": "source"
       }
     ]
@@ -425,6 +531,25 @@
       {
         "label": "GIGAZINE",
         "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-etnews-public-ai-productivity",
+    "date": "2026-12-10",
+    "category": "한국 IT",
+    "title": "[보도] 공공 정보화 사업에 'AI 개발 생산성 측정' 과업 첫 반영",
+    "summary": "사업자가 AI 코딩 에이전트로 개발 환경을 꾸리고 투입 인력·기간·품질·비용 개선 정도를 검증하는 과업이 처음 포함됐다고 전자신문이 단독 보도했습니다.",
+    "why": "공공 SW 대가 산정 기준에 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 1곳, 정부 공식 자료 미확인"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/news/hot_content_list.html",
         "type": "source"
       }
     ]
@@ -874,6 +999,30 @@
     ]
   },
   {
+    "id": "2026-12-09-cma-meta-whatsapp-ai",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "영국 CMA, 메타의 WhatsApp 서드파티 AI 에이전트 차단 의혹 조사 착수",
+    "summary": "영국 경쟁시장청이 메타가 지배적 지위를 남용해 경쟁 AI 비서·에이전트의 WhatsApp 접근을 막았는지 조사하며, 잠정 조치(접근 조건 복원)를 부과할 방침이라고 밝혔습니다. 위반 여부는 아직 판단되지 않았습니다.",
+    "why": "AI 에이전트 유통 채널을 둘러싼 첫 대형 경쟁법 사건으로, EU 조사와 함께 플랫폼 정책에 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GOV.UK CMA 공식 발표 + 로이터·AP 보도"
+    },
+    "links": [
+      {
+        "label": "CMA 공식 발표",
+        "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-bank-ai-korean-npu",
     "date": "2026-12-09",
     "category": "한국 IT",
@@ -888,6 +1037,25 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261209000233",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-anthropic-robot-report",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "[보도] 앤트로픽, 자체 로봇 개발 정황…하드웨어 보안 연구원 채용",
+    "summary": "비즈니스인사이더 보도에 따르면 연봉 40만 달러 이상 조건의 로봇 보안 연구원 공고가 올라왔습니다. 회사의 공식 확인은 없습니다.",
+    "why": "소프트웨어를 넘어 하드웨어로 영역을 넓힐 가능성을 시사합니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "BI 보도를 전자신문이 재인용, 앤트로픽 공식 입장 미확인"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/news/hot_content_list.html",
         "type": "source"
       }
     ]
@@ -2139,6 +2307,44 @@
     ]
   },
   {
+    "id": "2026-12-07-minicpm5-15b-a2-5b",
+    "date": "2026-12-07",
+    "category": "로컬 AI",
+    "title": "OpenBMB 'MiniCPM5-15B-A2.5B' 공개…엣지용 MoE, GGUF·MLX 포함",
+    "summary": "총 15B·활성 2.5B MoE, Apache 2.0이며 BF16·GGUF·MLX·GPTQ 변형이 올라왔고 llama.cpp v1.1.1이 MiniCPM5 MoE를 지원합니다.",
+    "why": "저메모리 기기에서 돌릴 수 있는 새 계열입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + llama.cpp 릴리스 노트"
+    },
+    "specs": {
+      "params": "15B (활성 2.5B)",
+      "license": "Apache 2.0"
+    },
+    "links": [
+      {
+        "label": "openbmb/MiniCPM5-15B-A2.5B",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "type": "huggingface"
+      },
+      {
+        "label": "GGUF",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "llama.cpp v1.1.1",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+        "type": "github"
+      },
+      {
+        "label": "모델 카드",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-microsoft-freehand-harness",
     "date": "2026-12-07",
     "category": "AI·IT",
@@ -2220,6 +2426,36 @@
         "label": "inclusionAI/Ling-3.2-flash",
         "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-ling-3-2-flash",
+    "date": "2026-12-07",
+    "category": "로컬 AI",
+    "title": "inclusionAI 'Ling-3.2-flash' 오픈 웨이트…560B(활성 25B) 멀티모달 MoE, MIT",
+    "summary": "FP8 체크포인트 약 574.7GB, 텍스트·이미지·영상 입력을 지원하며 배포에는 H200급 8장 수준이 필요하다고 안내됩니다.",
+    "why": "MIT 라이선스 대형 멀티모달 오픈 모델로 개인용은 어렵고 서버·연구용입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 페이지·SGLang 문서"
+    },
+    "specs": {
+      "params": "560B (활성 25B)",
+      "license": "MIT",
+      "memory": "~575GB",
+      "modality": "텍스트·이미지·영상"
+    },
+    "links": [
+      {
+        "label": "inclusionAI/Ling-3.2-flash",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "SGLang 문서",
+        "url": "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.2-flash",
+        "type": "source"
       }
     ]
   },
@@ -5384,6 +5620,30 @@
       {
         "label": "디지털데일리",
         "url": "https://www.ddaily.co.kr/page/view/2026120310554272584",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-monitor-act-s5856",
+    "date": "2026-12-03",
+    "category": "AI·IT",
+    "title": "쉬프 의원, 프런티어 AI 감독 'MONITOR Act'(S.5856) 발의",
+    "summary": "상무부 AI 보증 사무소 신설, 개발사 안전계획 제출, 기업 내 독립 모니터 배치, 배포 전 연방 평가를 요구하는 법안으로 상원 상무위에 회부됐으며 더 진전되진 않았습니다.",
+    "why": "HN에서 417점으로 화제가 된 미국 연방 차원의 프런티어 AI 규제안입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Congress.gov·의원실 보도자료"
+    },
+    "links": [
+      {
+        "label": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856",
+        "type": "source"
+      },
+      {
+        "label": "쉬프 의원실",
+        "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
         "type": "source"
       }
     ]
