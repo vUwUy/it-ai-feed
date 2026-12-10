@@ -120,6 +120,30 @@
     ]
   },
   {
+    "id": "2026-12-10-nvidia-10q-export-fines",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "엔비디아 10-Q, 수출통제 위반 가능성으로 '중대한' 벌금 경고",
+    "summary": "블룸버그에 따르면 엔비디아는 지연 제출한 10-Q에서 특정 고객 1곳의 대만 통제품목 납품을 검토 중이며, 벌금·과징금이 '합리적으로 가능하고 중대할 수 있다'고 밝혔다. 메가스피드 등 고객과 관련해 정부기관 조사가 진행 중이라고도 했다.",
+    "why": "AI 칩 수출통제 집행이 엔비디아 실적 공시 리스크로 직결됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "블룸버그 뉴스레터와 블룸버그 로 두 기사가 같은 10-Q 내용 보도. SEC 원문은 직접 열람하지 못함."
+    },
+    "links": [
+      {
+        "label": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/artificial-intelligence/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+        "type": "source"
+      },
+      {
+        "label": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-reveals-possible-violations-of-us-export-controls-in-10-q-filings",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-nist-si-rmf-2-draft",
     "date": "2026-12-10",
     "category": "AI·IT",
@@ -162,6 +186,25 @@
         "label": "Nanbeige/Nanbeige4.3-3B",
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-mit-algopilot",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "MIT·하버드, LLM이 문제에 맞는 풀이 방식을 고르는 'AlgoPilot' 공개",
+    "summary": "MIT 뉴스에 따르면 AlgoPilot은 LLM이 텍스트 추론과 최적화 솔버 등 풀이 전략을 고르고 문제를 형식화해 솔버를 쓰게 한다. 한 검색 요약은 평균 정확도 약 38%→72%라고 했으나 MIT 본문에서 수치는 확인하지 못했다.",
+    "why": "로봇 계획·공급망 최적화 같은 복합 문제에 LLM+솔버 결합 접근을 보여 준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "MIT News 1차 출처로 시스템 존재 확인. 정확도 수치는 2차 요약뿐이라 미검증."
+    },
+    "links": [
+      {
+        "label": "MIT News",
+        "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+        "type": "source"
       }
     ]
   },
@@ -257,6 +300,30 @@
     ]
   },
   {
+    "id": "2026-12-10-korea-agent-market-pickle",
+    "date": "2026-12-10",
+    "category": "한국 IT",
+    "title": "업데이트: 피클 주간 이용자 117만명, 네이버·카카오도 이달 AI 에이전트 참전",
+    "summary": "연합뉴스는 와이즈앱·리테일 집계로 11월 30일~12월 6일 피클 국내 주간 이용자가 117만명(5주 전 2만3천명)이라고 전했다. 네이버·카카오는 연내 에이전트 서비스를 내놓을 예정이다.",
+    "why": "앞선 보도의 월 57만명보다 큰 수치가 나와 국내 개인용 에이전트 경쟁이 빠르게 커지고 있다. 집계 기준이 다른 수치다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·전자신문이 같은 구도를 보도. 이용자 수는 와이즈앱·리테일 단일 집계."
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261210137600017",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261210000308",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-hashicorp-hcp-terraform-unauthorized-access",
     "date": "2026-12-10",
     "category": "AI·IT",
@@ -281,6 +348,30 @@
       {
         "label": "Aikido 분석",
         "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-google-ultra-coding-agents",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "구글, AI Ultra 구독을 서드파티 코딩 에이전트에서 쓰는 파일럿 시작",
+    "summary": "구글 공식 Threads 글에 따르면 개인 Google AI Ultra 구독자는 OpenCode, OpenClaw, Hermes Agent, Amp 등 서드파티 코딩 에이전트에서 Gemini 앱·Antigravity·AI Studio 한도와 별개인 월 사용량을 받는다.",
+    "why": "자사 앱 밖의 코딩 에이전트 생태계에 구독형 모델 접근을 여는 움직임이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 Threads 게시물과 구글 블로그·AI Studio 문서 검색 결과로 확인(블로그 본문은 미열람)."
+    },
+    "links": [
+      {
+        "label": "구글 Threads",
+        "url": "https://www.threads.com/@google/post/Dgv6FcMknr0/video-you-asked-to-use-gemini-models-in-third-party-coding-agents-and-today-were",
+        "type": "source"
+      },
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
         "type": "source"
       }
     ]
@@ -359,6 +450,30 @@
         "label": "cloudflare/security-audit-skill",
         "url": "https://github.com/cloudflare/security-audit-skill",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-claude-managed-agents-permissions",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "앤트로픽, Managed Agents에 도구 호출 권한 정책·일시정지 추가",
+    "summary": "12월 9일 릴리스 노트로 커스텀 도구에 'auto'(서버가 호출별 점검)·'always_ask' 권한 정책이 붙고, 자체 호스팅 에이전트는 요청 한 번으로 일시정지할 수 있다. Admin API로 IP 허용 목록도 읽고 바꿀 수 있다(베타).",
+    "why": "에이전트 운영의 통제·감사 기능이 기업용 필수 요소가 되고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 문서(Permission policies) 확인 + Claude News 요약 대조. 릴리스 노트 원문은 미열람."
+    },
+    "links": [
+      {
+        "label": "Permission policies 문서",
+        "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+        "type": "source"
+      },
+      {
+        "label": "Claude News",
+        "url": "https://claudenews.online/en/edition/2026-12-10",
+        "type": "source"
       }
     ]
   },
