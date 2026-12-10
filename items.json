@@ -29,6 +29,25 @@
     ]
   },
   {
+    "id": "2026-12-10-skt-ax-k2-nota-pruning",
+    "date": "2026-12-10",
+    "category": "한국 IT",
+    "title": "SKT, 노타와 'A.X K2' 경량화…전문가 20% 줄여 첫 응답 시간 17.2% 단축",
+    "summary": "SKT가 노타와 A.X K2 NVFP4의 전문가 모듈을 20% 줄였다. B200 4장에서 동시 64건 기준 첫 응답이 약 17.2% 빨라졌고 처리량은 6.1% 늘었으며, 노타가 경량화 모델을 허깅페이스에 공개할 예정이다.",
+    "why": "'모두의 AI' 사업의 에이닷올 대규모 접속에 대비한 국산 모델 추론 최적화.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea 기사 확인(SKT 발표 인용). 수치는 SKT 자체 측정."
+    },
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210090653",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-samsung-google-ai-glasses-launch-day",
     "date": "2026-12-10",
     "category": "한국 IT",
@@ -48,6 +67,138 @@
       {
         "label": "지디넷코리아(라인업·가격)",
         "url": "https://zdnet.co.kr/view/?no=20261112162741",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-openai-dots-outbound-calls-test",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "오픈AI, 챗GPT 'dots'가 사업장에 대신 전화 거는 기능 소수 대상 시험",
+    "summary": "오픈AI는 일부 이용자의 dot이 영업시간 확인·예약 등을 위해 업체에 전화하는 기능을 시험 중이라고 도움말에 밝혔다. 전화를 받는 업체는 chatgpt.com/stopcalls에서 수신 거부할 수 있다.",
+    "why": "에이전트가 현실 세계 통화까지 나서는 첫 단계로, 수신 업체 대응책이 함께 나왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "OpenAI 도움말 원문 + 9to5Mac·Business Times 보도"
+    },
+    "links": [
+      {
+        "label": "OpenAI 도움말",
+        "url": "https://help.openai.com/en/articles/20001737-why-did-a-dot-call-my-business-and-how-can-i-opt-out",
+        "type": "source"
+      },
+      {
+        "label": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-nist-si-rmf-2-draft",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "NIST, 'Super Intelligence 위험관리 프레임워크 2.0' 초안 공개…2027년 2월 8일까지 의견 수렴",
+    "summary": "NIST가 2023년 AI RMF 1.0의 후속인 SI RMF 2.0 초안을 냈다. 기존 구조는 유지하면서 더 읽기 쉽게 고쳤고, 자발적 지침이다.",
+    "why": "미국 AI 위험관리 표준의 개정 방향을 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NIST 보도자료 원문 확인"
+    },
+    "links": [
+      {
+        "label": "NIST",
+        "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-nanbeige-4-3-3b",
+    "date": "2026-12-10",
+    "category": "로컬 AI",
+    "title": "Nanbeige4.3-3B 공개…루프드 트랜스포머 구조의 3B 에이전트 모델",
+    "summary": "Nanbeige4.2-3B 기반의 소형 에이전트 모델로, 임베딩 제외 파라미터 3B의 Looped Transformer 구조다. 코딩·도구 사용·사무·딥리서치 등을 겨냥한다고 모델 카드에 적혀 있다.",
+    "why": "작은 크기의 에이전트용 오픈 웨이트 후보. 라이선스·벤치마크는 모델 카드에서 직접 확인 필요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드 확인. 공개 날짜는 집계 사이트(AI Windvane) 기준."
+    },
+    "specs": {
+      "params": "3B"
+    },
+    "links": [
+      {
+        "label": "모델 카드",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "type": "source"
+      },
+      {
+        "label": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-midjourney-v9",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "[미확인] 미드저니 V9 출시 보도…입력 중 실시간 미리보기·4K 업스케일러",
+    "summary": "BlockBeats는 미드저니가 V9을 기본 모델로 바꾸고, 입력하는 동안 이미지가 갱신되는 미리보기와 --thinking 모드, 기존 2K를 대체하는 4K 업스케일러를 넣었다고 전했다.",
+    "why": "이미지 업스케일·편집에 관심 있는 이언 님께 관련. 단 편집·확장은 V9 자체 모델이 아니라는 내용도 있음.",
+    "verification": {
+      "status": "미확인",
+      "note": "미드저니 공식 공지는 확인 못 함. BlockBeats 단일 보도 + AIHOT 요약뿐."
+    },
+    "links": [
+      {
+        "label": "BlockBeats(2차)",
+        "url": "https://en.theblockbeats.news/flash/382070",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-meta-muse-korea",
+    "date": "2026-12-10",
+    "category": "한국 IT",
+    "title": "메타 개인 AI 에이전트 '뮤즈' 한국 정식 출시…지마켓·11번가·무신사 등 9개사 연동",
+    "summary": "메타가 10일 뮤즈를 한국에 출시했다. 11번가·마이리얼트립·무신사·29CM·쏘카·요기요·지니뮤직·CJ온스타일·올리브영·지마켓이 협력사이고, 오래 걸리는 일은 앱을 종료한 뒤에도 이어서 처리한다.",
+    "why": "네이버·카카오의 AI 비서 출시 직전에 글로벌 에이전트가 국내 커머스에 먼저 들어왔다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea 기사 확인 + 전자신문 보도 제목 교차 확인(본문 미열람)"
+    },
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210103449",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261210000079",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-lm-studio-0-4-31",
+    "date": "2026-12-10",
+    "category": "로컬 AI",
+    "title": "LM Studio 0.4.31…GGUF GPU 오프로드 개선(Qwen4 35B-A3B 포함), Mac MLX Qwen4 도구 호출 수정",
+    "summary": "LM Studio 0.4.31(12월 9일)은 느린 읽기 테이블이 있는 GGUF 모델의 기본 GPU 오프로드를 개선하고, 모델이 정한 추론 설정이 덮어써지던 문제와 Mac MLX의 Qwen4 도구 사용 오류를 고쳤다.",
+    "why": "Qwen4 35B-A3B를 로컬에서 돌리는 사람에게 직접 영향이 있는 업데이트.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LM Studio 공식 변경 로그 확인"
+    },
+    "links": [
+      {
+        "label": "LM Studio 변경 로그",
+        "url": "https://lmstudio.ai/changelog/lmstudio",
         "type": "source"
       }
     ]
@@ -107,6 +258,83 @@
         "label": "Aikido 분석",
         "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-gemini-agent-business-global",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "구글, 기업용 'Gemini agent' 글로벌 출시…클로드 지원, 오픈AI 모델은 다음 주 프리뷰",
+    "summary": "구글이 웹·모바일용 Gemini agent를 전 세계 기업에 출시하고, 반복 업무용 맞춤 에이전트 '미니(minis)'를 선보였다. ZDNet Korea는 Gemini 4와 클로드 오퍼스 5.5·소넷 5.5를 쓸 수 있고 오픈AI 모델은 다음 주부터 프리뷰라고 전했다.",
+    "why": "10월 발표 이후 정식 확대. 한 기업용 플랫폼에서 경쟁사 모델까지 고르는 멀티 모델 전략이 눈에 띈다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + Axios 단독 + ZDNet Korea 교차 확인"
+    },
+    "links": [
+      {
+        "label": "구글 블로그(피차이)",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "type": "source"
+      },
+      {
+        "label": "Axios",
+        "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210114343",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-flux-3-1-video",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "블랙포레스트랩스 'FLUX 3.1 Video' 공개…이미지·영상·오디오 다중 참조 영상 생성",
+    "summary": "BFL이 이미지·영상·오디오를 함께 참조해 소리 있는 영상을 만드는 FLUX 3.1 Video를 냈다. 회사는 참조 기반 영상 부문 1위·최고속이라고 주장하고, GIGAZINE은 최대 20초 출력이라고 전했다.",
+    "why": "캐릭터·제품 일관성이 필요한 광고·영상 제작용 영상 모델 경쟁이 이어진다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BFL 공식 블로그 + GIGAZINE 확인. '1위'는 회사 주장."
+    },
+    "links": [
+      {
+        "label": "BFL 블로그",
+        "url": "https://bfl.ai/blog/flux-3-1-video",
+        "type": "source"
+      },
+      {
+        "label": "GIGAZINE",
+        "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-cloudflare-security-audit-skill-v2",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "클라우드플레어, 새 'security-audit-skill' 오픈소스 공개…전체 감사 1회 약 15~100달러",
+    "summary": "클라우드플레어가 코드 하네스 방식으로 바꾼 보안 감사 스킬 새 버전을 공개했다. 전용 사이버 모델 없이 기존 프론티어 모델로 돌아가며, 일반 서비스 전체 감사에 모델 비용 약 15~100달러가 든다고 밝혔다.",
+    "why": "AI 공격자보다 먼저 취약점을 찾으려는 흐름에서 쓸 수 있는 오픈소스 도구.",
+    "verification": {
+      "status": "확인됨",
+      "note": "클라우드플레어 블로그 원문 + GitHub 저장소(MIT) 확인. 블라인드 테스트 7/10 등 세부 수치는 AIHOT 요약 기준이라 블로그 본문 재확인 필요."
+    },
+    "links": [
+      {
+        "label": "클라우드플레어 블로그",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+        "type": "source"
+      },
+      {
+        "label": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "type": "github"
       }
     ]
   },
