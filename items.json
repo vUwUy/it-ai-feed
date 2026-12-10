@@ -508,6 +508,40 @@
     ]
   },
   {
+    "id": "2026-12-10-australia-cyber-wave",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "호주 사이버 공격 파상…NAB 등 대형 은행 3곳 공격, ASD '.NET 치명적 취약점' 경고·긴급 브리핑",
+    "summary": "호주 NAB가 DDoS로 온라인뱅킹 장애를 겪었고(고객 데이터 침해 없다고 밝힘), 빅4 은행 중 2곳도 추가 공격을 받았다. 울워스는 온라인 플랫폼 복구 시점이 없으며, ASD는 마이크로소프트 .NET 프레임워크의 'critical vulnerability'가 호주 기관에 영향을 주고 있다고 경고했다. 은행·연기금·보험사가 ASD·APRA·ASIC 긴급 브리핑에 소집됐다. 싱가포르 창이공항은 승객 170만 명 정보(여권 정보 포함) 유출을 밝혔다.",
+    "why": "기업·금융 전반으로 번지는 대규모 공격이며, ABC는 브리핑 취지를 프런티어 AI 모델 발전에 따른 소비자 데이터 보호로 전했다. .NET 취약점은 국내 기업에도 점검 대상이 될 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ABC News 두 건·가디언 라이브 보도 교차 확인. ASD 원문 권고는 직접 확인하지 못함(ABC 인용). 영향 규모 등은 보도 그대로."
+    },
+    "links": [
+      {
+        "label": "ABC: 긴급 브리핑",
+        "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+        "type": "source"
+      },
+      {
+        "label": "ABC 라이브: .NET 취약점·창이공항",
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+        "type": "source"
+      },
+      {
+        "label": "NAB 서비스 중단 공지",
+        "url": "https://www.nab.com.au/news/nab-updates/service-disruption-update",
+        "type": "source"
+      },
+      {
+        "label": "가디언 라이브",
+        "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-woolworths-online-shutdown",
     "date": "2026-12-09",
     "category": "AI·IT",
