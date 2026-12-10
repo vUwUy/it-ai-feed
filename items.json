@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-10-us-unemployment-sites-ai-attack",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "美 최소 17개 주 실업급여 시스템 AI 악용 공격…9개 주 접속 불능",
+    "summary": "연합뉴스(AP·워싱턴포스트 인용)에 따르면 12월 4일부터 엿새에 걸쳐 최소 17개 주 실업급여 사이트가 AI를 악용한 공격을 받았고, 9일 저녁 기준 텍사스·메릴랜드·뉴저지 등 최소 9개 주 신청 사이트가 작동하지 않았다. CNBC는 메릴랜드가 '사이버 보안 사고' 대응으로 시스템을 내렸다고 전했다.",
+    "why": "AI 기반 공격 도구로 공공 인프라를 노린 대규모 사고가 잇따르는 흐름이다. 사망자 명의 신청 급증과 이메일·계좌 정보 변경 사례가 보고됐다. 다른 해킹과의 연관성은 확실하지 않다(WP).",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC(12/10)와 연합뉴스(AP·WP 인용) 독립 보도 2곳. 미 노동부·주 정부 공식 발표는 아직 확인하지 못함. 피해 주 수는 매체별로 상이(CNBC 8개 주, AP 9개 주)."
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261210076751009",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-strata-qwen4-35b-a3b-packs",
     "date": "2026-12-10",
     "category": "로컬 AI",
