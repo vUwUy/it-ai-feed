@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-11-trace-act-hr11301",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "美 하원 'TRACE Act'(H.R.11301) 발의…허깅페이스·깃허브 모델 업·다운로드 이용자 등록정보 수집 의무화",
+    "summary": "Gottheimer·Moolenaar 의원이 12월 9일 발의, 에너지상업위에 회부됐다. Semafor에 따르면 중국·이란·북한 등 우려국 연계 모델과 상무부가 정한 규모·성능 이상 모델이 대상이며 플랫폼 최대 5만 달러, 이용자 최대 1만 달러 벌금을 규정한다.",
+    "why": "오픈 웨이트 모델 다운로드에 신원 확인이 붙을 수 있어 로컬 AI 생태계에 영향이 큽니다. 아직 위원회 단계이며 법이 아닙니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "congress.gov 법안 페이지(발의·회부 확인) + Semafor 단독 보도. 세부 조항·벌금액은 Semafor 기준."
+    },
+    "links": [
+      {
+        "label": "congress.gov H.R.11301",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+        "type": "source"
+      },
+      {
+        "label": "Semafor",
+        "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-meta-universal-brain",
     "date": "2026-12-11",
     "category": "AI·IT",
