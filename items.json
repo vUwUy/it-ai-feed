@@ -24,6 +24,25 @@
     ]
   },
   {
+    "id": "2026-12-11-openai-gpt5-o3-shutdown",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "오픈AI API, gpt-5·o3 계열 오늘 종료…gpt-6.2-sol 등으로 이전 안내",
+    "summary": "OpenAI 폐기 안내 페이지에 gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro와 날짜 스냅샷의 종료일이 2026년 12월 11일로 올라 있다(통지일 6월 11일). 권장 대체는 gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna다.",
+    "why": "해당 모델 ID를 쓰는 앱은 오늘부터 요청이 거부될 수 있어 모델 교체가 필요하다. 문서 표의 상태 열은 아직 'Deprecated'로 남아 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "OpenAI 공식 deprecations 문서 확인."
+    },
+    "links": [
+      {
+        "label": "OpenAI Deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-meta-universal-brain",
     "date": "2026-12-11",
     "category": "AI·IT",
@@ -48,6 +67,39 @@
       {
         "label": "모델 카드",
         "url": "https://github.com/facebookresearch/universal-brain/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-kakao-kanana-2-o-1p3b",
+    "date": "2026-12-11",
+    "category": "한국 IT",
+    "title": "카카오, 온디바이스 옴니모달 'Kanana-2-o-1.3b' 오픈소스 공개",
+    "summary": "텍스트·이미지·음성을 이해하는 약 1.53B 파라미터(인코더 포함) 모델을 Hugging Face에 공개했다. 메모리를 약 3분의 1로 줄인 4비트 모델과 추론 가속용 보조 모델도 함께 나왔고 상업 이용 가능 라이선스다.",
+    "why": "한국어 이미지·오디오 평가에서 강점을 제시(카카오 자체 평가: 74.1점·65.6점)했고 스마트폰에서도 돌릴 수 있는 크기다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 보도자료 + HF 모델 카드 확인. 벤치마크는 카카오 자체 수치."
+    },
+    "specs": {
+      "params": "~1.53B (인코더 포함)",
+      "modality": "텍스트·이미지·음성 입력, 텍스트 출력"
+    },
+    "links": [
+      {
+        "label": "카카오 보도자료",
+        "url": "https://www.kakaocorp.com/page/detail/12224",
+        "type": "source"
+      },
+      {
+        "label": "kakaocorp/kanana-2-o-1.3b",
+        "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
+        "type": "huggingface"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261211041000017",
         "type": "source"
       }
     ]
@@ -97,6 +149,69 @@
         "label": "Tech in Asia",
         "url": "https://www.techinasia.com/news/deepseek-targets-250b-valuation-shanghai-ipo-sources",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-claude-duet-ga",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "[업데이트] 앤트로픽 'Claude Duet' 리서치 프리뷰 종료…유료 요금제에 정식 제공",
+    "summary": "앤트로픽이 능동형 에이전트 Claude Duet의 대기 명단을 없애고 Pro·Max·Ultra·Team 구독자에게 iOS·안드로이드·Mac·웹으로 제공한다(EEA·영국·스위스 제외, Team 플랜은 12월 17일 활성화). 전자신문은 150여 개국 제공, 기본 모델 Claude Opus 5.5로 보도했다.",
+    "why": "10월 리서치 프리뷰 이후 승인 요청 빈도를 줄이고 Claude Code 등과 연계를 강화했다고 밝혀, 상시 작동 개인 에이전트 경쟁(오픈AI 닷츠 등)이 본격화됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 changelog + 전자신문 보도 교차 확인."
+    },
+    "links": [
+      {
+        "label": "앤트로픽 changelog",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261211000135",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-grafana-o11y-gavel-open",
+    "date": "2026-12-10",
+    "category": "로컬 AI",
+    "title": "그라파나, 오픈 웨이트 'O11y-1 Flash'(27B)·'Gavel-1' 판정 모델(5B·2B) 공개 (Apache 2.0)",
+    "summary": "Qwen3.8-27B를 파인튜닝한 관측성 모델 O11y-1 Flash(BF16·FP8)와 에이전트 세션을 평가하는 Gavel-1 Flash(5B)·Nano(2B)가 Hugging Face에 올라왔다. 27B Gavel-1은 Grafana Cloud 비공개 프리뷰 전용이다.",
+    "why": "오픈 Grafana MCP 서버와 함께 자체 인프라에서 대시보드·쿼리·장애 조사를 돌릴 수 있는 특화 로컬 모델이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "그라파나 공식 블로그 + HF 저장소 확인."
+    },
+    "specs": {
+      "params": "27B / 5B / 2B",
+      "license": "Apache 2.0"
+    },
+    "image": "https://a-us.storyblok.com/f/1022730/1920x1080/8c8f87b1a1/1-grafana-o11y-1-flash-v2-16x9_tiny.png/m/1200x630/filters:format(jpeg):quality(80)",
+    "links": [
+      {
+        "label": "그라파나 블로그",
+        "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+        "type": "source"
+      },
+      {
+        "label": "grafanalabs/o11y-1-flash",
+        "url": "https://huggingface.co/grafanalabs/o11y-1-flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "grafanalabs/gavel-1-flash",
+        "url": "https://huggingface.co/grafanalabs/gavel-1-flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "grafanalabs/gavel-1-nano",
+        "url": "https://huggingface.co/grafanalabs/gavel-1-nano",
+        "type": "huggingface"
       }
     ]
   },
@@ -686,6 +801,30 @@
       {
         "label": "가디언 라이브",
         "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-openai-violence-interventions",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "오픈AI, 챗GPT 폭력 우려 대화 개입 강화…경고·대화 종료·최대 24시간 계정 일시 정지",
+    "summary": "오픈AI가 Moonshot과 함께 개발한 개입 조치를 공개했다. 채팅 내 경고, 우려 대화 종료, 경우에 따라 일시적 계정 접근 중지가 포함되며, 도움말 문서에는 24시간 정지와 이의 제기 절차가 설명돼 있다.",
+    "why": "모델 거절·계정 폐쇄·수사기관 연계 등 기존 안전장치에 더해 더 이른 단계에서 개입하는 정책 변화다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "OpenAI 공식 발표 + 도움말 문서 확인."
+    },
+    "links": [
+      {
+        "label": "OpenAI 발표",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "type": "source"
+      },
+      {
+        "label": "도움말",
+        "url": "https://help.openai.com/en/articles/20001424-why-chatgpt-ended-your-conversation-or-temporarily-suspended-your-account-over-concerns-about-violence",
         "type": "source"
       }
     ]
