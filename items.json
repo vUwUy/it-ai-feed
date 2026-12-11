@@ -278,6 +278,30 @@
     ]
   },
   {
+    "id": "2026-12-11-anthropic-risk-report-update",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "앤트로픽, 미공개 'Model 7' 근거로 치명적 위험 평가 상향…차기 프런티어 모델 사전학습 연기",
+    "summary": "앤트로픽은 8월 위험 보고서 대비 오정렬 위험을 '매우 낮음'→'낮음', 자동화 AI R&D 위험을 '낮음'→'불확실'로 올렸다. 차기 프런티어 모델 사전학습을 최소 6주 늦추고 100명 넘는 인력을 정렬·보안 업무로 옮긴다고 알렸다(알자지라 보도 기준).",
+    "why": "프런티어 연구소가 스스로 위험 등급을 올리고 학습 일정을 미룬 드문 사례로, 차세대 모델 출시 시점과 안전 규제 논의에 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 블로그(risk-report-updates) + 알자지라·Interesting Engineering 보도. 학습 연기 기간 표현은 매체별로 다름(알자지라 '최소 6주', 요약 검색결과 '1월까지')."
+    },
+    "links": [
+      {
+        "label": "앤트로픽 공식 발표",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "type": "source"
+      },
+      {
+        "label": "알자지라",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-anthropic-pretraining-misalignment",
     "date": "2026-12-11",
     "category": "AI·IT",
