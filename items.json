@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-12-openai-gpt-6-3-astra",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "오픈AI, GPT-6.3 Astra 출시…영상·음성 직접 이해, API 가격은 그대로",
+    "summary": "오픈AI가 GPT-6.3 Astra를 공개했어요. 처음으로 동작·소리를 직접 인지하고, ChatGPT Plus·Pro·Business 사용량은 GPT-6.2 Astra의 3배, API 서빙 속도는 25% 빨라졌다고 밝혔어요. Vals AI Code Migration 89.6%는 오픈AI 발표 수치예요.",
+    "why": "GPT-6.2 Astra 출시 약 3주 만의 후속 플래그십이라 코딩·에이전트 모델 경쟁 구도에 영향이 커요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 발표 페이지 직접 확인(벤치마크는 자사 발표 수치). 가격 $8/$40은 VentureBeat 인용 보도 기준, HN 상위 화제"
+    },
+    "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+    "links": [
+      {
+        "label": "오픈AI 공식 발표",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "type": "source"
+      },
+      {
+        "label": "API 모델 문서",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-newsom-ai-eo-rsi-shutoff",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "업데이트: 뉴섬 캘리포니아 주지사, AI 긴급 차단·자기개선(RSI) 상한 대비 행정명령",
+    "summary": "뉴섬 주지사가 11일 행정명령으로 주 기관에 AI 긴급 셧다운 지침, 재귀적 자기개선(RSI) 상한 집행 능력, 주 암호 표준 강화를 준비하라고 지시했어요. 11월 권고안을 실행에 옮기는 단계로, 입법은 의회에서 진행 중이에요.",
+    "why": "11월 권고안이 실제 행정 준비 단계로 넘어간 첫 조치라 미국 주 단위 AI 규제 흐름을 보여줘요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "캘리포니아 주지사실 공식 보도자료 직접 확인, POLITICO·Bloomberg Law도 보도"
+    },
+    "image": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
+    "links": [
+      {
+        "label": "주지사실 보도자료",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "type": "source"
+      },
+      {
+        "label": "POLITICO",
+        "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-trace-act-hr11301",
     "date": "2026-12-11",
     "category": "AI·IT",
