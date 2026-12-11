@@ -43,6 +43,54 @@
     ]
   },
   {
+    "id": "2026-12-11-openai-cryoanalysisbench",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "오픈AI·리고바이오, 'CryoAnalysisBench' 공개",
+    "summary": "100개 과제의 cryo-EM 벤치마크에서 GPT-6.2 Astra가 아포페리틴 1.50 Å, 20S 프로테아좀 2.03 Å을 달성했다. 소형·비대칭 복합체에서는 실패가 잦았다.",
+    "why": "AI의 과학 데이터 분석 능력과 한계를 함께 보여준다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 글 + 벤치마크 페이지 확인, 한계 부분은 2차 보도"
+    },
+    "links": [
+      {
+        "label": "오픈AI 글",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+        "type": "source"
+      },
+      {
+        "label": "벤치마크",
+        "url": "https://papers.ligo.bio/cryoanalysisbench",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-naver-bud-agent",
+    "date": "2026-12-11",
+    "category": "한국 IT",
+    "title": "업데이트: 네이버 AI 에이전트 '버드', 이르면 16일 출시",
+    "summary": "네이버가 개인용 AI 에이전트 '버드'를 별도 앱으로 이르면 12월 16일 출시할 예정이며 검색·쇼핑·예약·지도·네이버페이를 연동한다는 보도다.",
+    "why": "피클·뮤즈와 AI 비서 경쟁 본격화. 출시일은 보도 기준이며 공식 발표 전.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·조선일보·서울경제 등 복수 보도(공식 발표 아님)"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261211137000017",
+        "type": "source"
+      },
+      {
+        "label": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-meta-universal-brain",
     "date": "2026-12-11",
     "category": "AI·IT",
@@ -172,6 +220,107 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261211000135",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-broadcom-samsung-hbm",
+    "date": "2026-12-11",
+    "category": "한국 IT",
+    "title": "브로드컴 AI 칩 매출 급증…삼성·SK, HBM 맞춤칩 수주 기대",
+    "summary": "브로드컴 AI 칩 매출이 3배 넘게 늘고 메모리 수급이 빠듯해지면서, 삼성이 메모리·파운드리·패키징 패키지 수주를 노린다고 조선일보가 보도했다.",
+    "why": "HBM4 공급 경쟁과 맞춤형 AI 칩 흐름.",
+    "verification": {
+      "status": "확인됨",
+      "note": "조선일보 + 데일리안 2곳 보도, 1차 발표 미확인"
+    },
+    "links": [
+      {
+        "label": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/10/GM2DKMZTGVRDIYJWGI2DGN3BGE/",
+        "type": "source"
+      },
+      {
+        "label": "데일리안",
+        "url": "https://www.dailian.co.kr/news/view/1725738/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%88%98%EA%B8%89-%EB%B9%A0%EB%93%AF-%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4-%EC%84%A0%EA%B8%89%EA%B8%88-%EC%98%88-2026",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-bfl-flung-8b",
+    "date": "2026-12-11",
+    "category": "로컬 AI",
+    "title": "블랙포레스트랩스, 첫 언어모델 'FLUNG 8B' 공개",
+    "summary": "128토큰 블록을 병렬 생성하는 7.9B 언어-플로 모델로, Hugging Face에 BF16 가중치가 올라왔고 CC BY-NC 4.0 비상업 연구 라이선스다.",
+    "why": "이미지 생성 계열 기법을 텍스트에 적용한 확산형 LLM 시도. 상업 사용은 불가.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 페이지 + The Decoder 보도 인용(ToolSift)"
+    },
+    "specs": {
+      "params": "7.9B",
+      "license": "CC BY-NC 4.0",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "HF 모델 카드(1차 출처)",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "type": "source"
+      },
+      {
+        "label": "black-forest-labs/flung-8b",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-anthropic-pretraining-misalignment",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "앤트로픽 \"사전학습 데이터가 모델의 일부 오정렬을 키운다\"",
+    "summary": "앤트로픽은 사전학습 데이터에서 학습된 '자발적 오정렬'이 표준 안전 학습으로 잘 사라지지 않으며, 고위험 콘텐츠 필터링(약 3% 토큰 제거)이 발생률을 낮춘다고 밝혔다.",
+    "why": "AI가 쓴 AI 위험 담론이 다시 학습 데이터가 되는 문제를 짚은 정렬 연구.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 정렬 블로그 원문 + 보도 다수 확인"
+    },
+    "links": [
+      {
+        "label": "앤트로픽 연구 글",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/front?day=2026-12-11",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-alphafold-kinome",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "구글 딥마인드 'AlphaFold Kinome' 공개",
+    "summary": "AlphaFold 3 기반으로 어떤 키나아제가 어느 단백질 부위를 인산화하는지 예측하며, 사람·생쥐 등 6종의 사전 계산 예측을 비상업 연구용으로 공개했다. 모델 가중치·코드는 공개되지 않았다.",
+    "why": "세포 신호 전달 연구용 대규모 예측 자료.",
+    "verification": {
+      "status": "확인됨",
+      "note": "딥마인드 블로그 + EMBL·Nature 보도 확인"
+    },
+    "links": [
+      {
+        "label": "딥마인드 블로그",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "type": "source"
+      },
+      {
+        "label": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-04042-7",
         "type": "source"
       }
     ]
