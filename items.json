@@ -79,6 +79,55 @@
     ]
   },
   {
+    "id": "2026-12-12-huawei-ascend-1m",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "화웨이 \"올해 어센드 AI 칩 출하 100만 개 넘어\"…5년 내 10배 전망",
+    "summary": "쉬즈쥔 순환 회장이 12일 2026년 어센드 출하가 100만 개를 넘어 초기 전망을 웃돌았고 매출은 1조 위안을 넘을 것으로 예상한다고 밝혔다.",
+    "why": "수출통제 속 중국산 AI 칩 공급 규모를 가늠하는 지표(회사 발언).",
+    "verification": {
+      "status": "확인됨",
+      "note": "China Daily와 Moneycontrol 등 복수 보도. 수치는 화웨이 발언 그대로이며 독립 검증 아님."
+    },
+    "image": "https://img2.chinadaily.com.cn/images/202612/12/6b1ce831e4b03ebf74657212.jpeg",
+    "links": [
+      {
+        "label": "China Daily",
+        "url": "https://global.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html",
+        "type": "source"
+      },
+      {
+        "label": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-unitree-robotskills",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "유니트리, 에이전트가 로봇을 조작하는 'RobotSkills' 오픈소스 공개",
+    "summary": "G1-D·R1-D·R1-7a 로봇을 데이터 수집·학습 없이 스킬(SKILL.md+코드 도구)로 동작시키는 Apache-2.0 프레임워크로, 코딩 에이전트가 스킬 문서를 읽고 로봇을 제어한다.",
+    "why": "에이전트 스킬 방식이 물리 로봇 제어로 확장되는 사례.",
+    "verification": {
+      "status": "확인됨",
+      "note": "유니트리 공식 GitHub 저장소 README 확인. 라이선스는 검색 요약 기준이라 저장소에서 재확인 권장."
+    },
+    "links": [
+      {
+        "label": "GitHub README",
+        "url": "https://github.com/unitreerobotics/unitree_robotskills",
+        "type": "source"
+      },
+      {
+        "label": "unitreerobotics/unitree_robotskills",
+        "url": "https://github.com/unitreerobotics/unitree_robotskills",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-nvidia-lease-regional-cloud",
     "date": "2026-12-11",
     "category": "AI·IT",
@@ -224,6 +273,31 @@
       {
         "label": "OpenAI 도움말",
         "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-cloudflare-infire-open-source",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "클라우드플레어, 자체 Rust LLM 추론 엔진 'Infire' 오픈소스 공개",
+    "summary": "GPU당 처리량을 높이려 만든 Rust 추론 엔진을 Apache-2.0으로 공개했고, 연속 배칭·페이지드 KV 캐시·멀티 GPU 등을 지원한다. The New Stack은 새 모델은 따라가지 못해 \"한 세대 뒤처졌다\"고 전했다.",
+    "why": "vLLM·llama.cpp와 다른 접근의 Rust 추론 스택 참고 구현이 공개됐다. 다만 신규 모델 용도가 아닌 참고용 성격.",
+    "verification": {
+      "status": "확인됨",
+      "note": "클라우드플레어 블로그(1차) + The New Stack·TNW 보도."
+    },
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png",
+    "links": [
+      {
+        "label": "클라우드플레어 블로그",
+        "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+        "type": "source"
+      },
+      {
+        "label": "The New Stack",
+        "url": "https://thenewstack.io/cloudflare-infire-inference-engine/",
         "type": "source"
       }
     ]
@@ -574,6 +648,31 @@
       {
         "label": "Nature",
         "url": "https://www.nature.com/articles/d41586-026-04042-7",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-crowdstrike-vapor-panda-290",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "업데이트: 크라우드스트라이크 \"VAPOR PANDA, ARTEX로 약 290곳·60개국 가까이 표적\"",
+    "summary": "10월 보고 이후 캠페인이 계속돼 새 표적을 침해하고 기존 피해자를 재공격했으며, 약 290개 조직을 표적으로 관측했다고 밝혔다. 290은 표적 수이며 침해 확인 수가 아니다.",
+    "why": "에이전트형 공격 프레임워크가 공격 규모를 크게 키운 사례로, 10월 보고(200곳+)보다 규모가 커졌다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "크라우드스트라이크 공식 블로그(12/10) 1차 + NBC뉴스 등 독립 보도."
+    },
+    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
+    "links": [
+      {
+        "label": "크라우드스트라이크 블로그",
+        "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+        "type": "source"
+      },
+      {
+        "label": "NBC News",
+        "url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896",
         "type": "source"
       }
     ]
@@ -1204,6 +1303,42 @@
         "label": "가디언 라이브",
         "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-ideogram-4-6-dev",
+    "date": "2026-12-09",
+    "category": "로컬 AI",
+    "title": "아이디오그램, 편집 특화 오픈 웨이트 이미지 모델 'Ideogram 4.6 dev' 공개",
+    "summary": "9.3B 파라미터 이미지 편집·생성 모델로 bf16 38GB, fp8 21GB, nf4 14GB 버전이 HF에 올라왔고, fp8·nf4는 24GB GPU 한 장에 들어간다고 모델 카드에 적혀 있다.",
+    "why": "한 번에 한 가지만 바꾸는 단계별 정밀 편집에 초점을 맞춘 오픈 웨이트라 로컬 이미지 편집 테스트 후보. 가중치는 비상업 라이선스(연매출 100만 달러 미만 기업은 상업 이용 가능).",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드(1차)와 아이디오그램 공식 모델 페이지·GitHub 저장소 교차 확인. 모델 카드상 Rapidata 멀티스텝 편집 리더보드 1위(12/9 기준, 업체 주장)."
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+    "specs": {
+      "params": "9.3B",
+      "license": "Ideogram 4.6 Non-Commercial(코드 Apache-2.0)",
+      "memory": "fp8 21GB·nf4 14GB(24GB GPU 가능)",
+      "modality": "이미지 편집·생성"
+    },
+    "links": [
+      {
+        "label": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "type": "huggingface"
+      },
+      {
+        "label": "공식 모델 페이지",
+        "url": "https://ideogram.ai/models/4.6-dev/",
+        "type": "source"
+      },
+      {
+        "label": "ideogram-oss/ideogram4.6",
+        "url": "https://github.com/ideogram-oss/ideogram4.6",
+        "type": "github"
       }
     ]
   },
