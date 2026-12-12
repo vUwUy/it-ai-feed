@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026-12-12-principal-outage",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "미국 프린시펄 금융그룹 시스템 장기 차단…수백만 명 퇴직연금 계좌 접속 9일째 불가",
+    "summary": "프린시펄은 12월 2일 의심스러운 활동을 감지하고 이튿날 고객용 시스템을 차단했다. NPR에 따르면 계좌 자체는 침해되지 않았다는 입장이며, 사이버 공격 여부는 공식 확인하지 않았다. 일부 시스템은 복구 중이다.",
+    "why": "약 1,130만 명 규모 가입자(2025년 말 기준, NPR)의 퇴직연금 접근이 9일째 막힌 대형 보안·장애 사고로, 조사 요구가 나오고 있음.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NPR(12/11)과 The Record(Recorded Future News) 독립 보도 + 회사 CEO 서한 확인. 공격 여부·전면 복구 시점은 미확인."
+    },
+    "links": [
+      {
+        "label": "NPR",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+        "type": "source"
+      },
+      {
+        "label": "The Record",
+        "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+        "type": "source"
+      },
+      {
+        "label": "Principal CEO 서한",
+        "url": "https://www.principal.com/letter-from-our-ceo",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-openai-gpt-6-3-astra",
     "date": "2026-12-12",
     "category": "AI·IT",
