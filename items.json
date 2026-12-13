@@ -759,6 +759,30 @@
     ]
   },
   {
+    "id": "2026-12-11-czech-interior-ministry-cyberattack",
+    "date": "2026-12-11",
+    "category": "AI·IT",
+    "title": "체코 내무부 대형 사이버 공격…여권·신분증 서비스 중단",
+    "summary": "로이터에 따르면 체코 내무부가 '매우 심각하고 강력한' 사이버 공격을 감지해 시스템을 오프라인으로 돌려 여권·신분증·운전면허 발급이 중단됐고, 체코 중앙은행은 해외 접속을 차단했다. 장관은 시민 데이터 유출은 없다고 밝혔다.",
+    "why": "국가 행정·디지털 신분 서비스가 마비된 사례로, 11월 말 공격에 이은 재발이다. 공격 주체는 확인되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터와 라디오 프라하(Radio Prague)가 독립 보도, 장관 발언 기준(데이터 유출 없음은 당국 주장)"
+    },
+    "links": [
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/5f374b32b07b/technology/czech-interior-ministry-faces-cyberattack-takes-websites-offline-2026-12-10/",
+        "type": "source"
+      },
+      {
+        "label": "Radio Prague",
+        "url": "https://english.radio.cz/czech-interior-ministry-shuts-down-online-services-following-cyberattack-8904952",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-claude-duet-ga",
     "date": "2026-12-11",
     "category": "AI·IT",
