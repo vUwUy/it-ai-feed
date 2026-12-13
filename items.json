@@ -24,6 +24,44 @@
     ]
   },
   {
+    "id": "2026-12-13-skt-adot-all-010-number",
+    "date": "2026-12-13",
+    "category": "한국 IT",
+    "title": "SKT '에이닷올', AI 대신 걸기에 이용자 휴대폰 번호(010) 사용…과기정통부 변작 승인",
+    "summary": "SKT가 14일 공개하는 모두의 AI '에이닷올'의 '대신 걸기'에 SKT 고객의 010 번호를 발신번호로 쓴다. 전자신문에 따르면 과기정통부가 모두의 AI 서비스 안에서만 이뤄지는 점을 들어 공익 목적으로 보고 승인한 것으로 알려졌다.",
+    "why": "AI 에이전트 전화 서비스가 사업자 번호(02) 때문에 스팸으로 오인되던 문제를 풀지만, 번호 변작을 허용한 첫 사례라 확대 여부가 쟁점입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 단독 보도(승인 여부는 '알려졌다' 표현), 타 매체 교차확인은 못 함"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261213000051",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-samsung-rebellions-investment",
+    "date": "2026-12-13",
+    "category": "한국 IT",
+    "title": "[보도] 삼성전자, AI 반도체 팹리스 리벨리온 지분 투자 검토…3000억원 안팎 거론",
+    "summary": "전자신문은 업계를 인용해 삼성전자가 미국 법인을 통해 리벨리온 투자를 논의 중이며 규모는 3000억원 안팎, 기업가치는 5조원 안팎으로 추정된다고 전했다. 세부 조건은 정해지지 않았다.",
+    "why": "파운드리 협력 관계가 지분 제휴로 넓어질 수 있는 국내 AI 반도체 지형 변화 신호입니다. 공식 발표는 없습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 보도, 업계 관계자 인용. 삼성·리벨리온 공식 확인 없음"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261213000096",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-samsung-global-strategy-meeting",
     "date": "2026-12-13",
     "category": "한국 IT",
@@ -1911,6 +1949,30 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261209000124",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-google-gemini-agent-multi-model-minis",
+    "date": "2026-12-09",
+    "category": "AI·IT",
+    "title": "구글 Gemini 기업용 에이전트 전세계 출시…Claude 선택 지원, OpenAI 모델은 14일부터 시험, 'Minis' 공개",
+    "summary": "디코더에 따르면 구글이 기업용 Gemini 에이전트를 전세계 출시했고, 관리자가 켜면 앤트로픽 모델을 쓸 수 있으며 OpenAI 모델은 12월 14일부터 시험 제공한다. 전문 보조 'Minis'도 10일간 프리뷰로 풀린다.",
+    "why": "클라우드 사업자가 경쟁사 모델까지 한 에이전트에 묶는 멀티모델 전략을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Axios 단독 + The Decoder, 서로 독립된 2곳(OpenAI 모델 시점 표현은 'next week'/'12월 14일'로 약간 다름)"
+    },
+    "links": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+        "type": "source"
+      },
+      {
+        "label": "Axios",
+        "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
         "type": "source"
       }
     ]
