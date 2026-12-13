@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-14-openai-schanuel-lean-checks",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "오픈AI의 샤누엘 추측 증명 주장, 독립 Lean 검증은 통과…수학적 검토는 아직",
+    "summary": "MIT 앤드루 서덜랜드가 운영하는 검증 페이지에 따르면 openai/math의 Schanuel 등 증명 모듈이 모든 Lean 검사를 통과했다(12월 12일 갱신, 일부 검사는 진행 중). 다만 형식화된 명제가 논문의 주장과 같은지는 별개라고 명시돼 있다.",
+    "why": "AI 생성 증명의 형식 검증 사례지만, 전문가의 수학적 리뷰 결과는 아직 확인되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "MIT 검증 페이지 확인(Lean 통과 한정). 수학적 타당성은 미확인; 오픈AI 원문 문서는 열람 못 함"
+    },
+    "links": [
+      {
+        "label": "MIT 검증 현황",
+        "url": "https://math.mit.edu/~drew/schanuel/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-meta-whatsapp-bars-ai-assistants",
     "date": "2026-12-14",
     "category": "AI·IT",
@@ -81,6 +100,35 @@
     ]
   },
   {
+    "id": "2026-12-13-hdcp2x-monitor-firmware-keys",
+    "date": "2026-12-13",
+    "category": "AI·IT",
+    "title": "AI 에이전트가 모니터 펌웨어서 HDCP 2.x 비밀키 12개 발견…303개 모델 영향",
+    "summary": "Binary Ninja 연구원 Xusheng Li는 공개 펌웨어 업데이트에서 HDCP 2.x 수신기 개인키 12개가 노출됐고 31개 브랜드 303개 모델이 해당된다고 밝혔다. 그는 Pixio·삼성 모니터가 유출된 신원을 쓰는 것을 확인했고, 개발 보드로 보호된 HDMI 영상을 복호화했다고 했다.",
+    "why": "HDCP 자체 결함이 아니라 제조사가 키를 펌웨어에 남긴 문제로, 키 폐기 시 해당 모니터 사용자가 영상 출력에 제약을 받을 수 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 원문 블로그 + TechSpot 보도 확인(제조사 일부 인정 보도는 2차 출처)"
+    },
+    "links": [
+      {
+        "label": "Binary Ninja 원문",
+        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "type": "source"
+      },
+      {
+        "label": "TechSpot",
+        "url": "https://www.techspot.com/news/114943-hdcp-2x-copy-protection-cracked-keys-ai-agent.html",
+        "type": "source"
+      },
+      {
+        "label": "MLQ 요약",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-hbm-share-samsung-sk",
     "date": "2026-12-13",
     "category": "한국 IT",
@@ -148,6 +196,35 @@
       {
         "label": "Principal CEO 서한",
         "url": "https://www.principal.com/letter-from-our-ceo",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-openai-november-slowdown-wsj",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "업데이트: WSJ \"오픈AI 11월 매출 성장 급감…기업용 제품 목표 42% 미달\"",
+    "summary": "TechCrunch가 전한 WSJ 보도에 따르면 오픈AI 기업 고객 매출은 전월 대비 1% 증가에 그쳤고 소비자 부문은 6% 증가했으며, 기업용 제품은 목표를 42% 밑돌았다. GitHub·Jane Street·OpenRouter 등 주요 고객 지출도 급감했다고 한다.",
+    "why": "12월 4일 '연환산 약 500억 달러 정체' 보도에 부문별 세부가 추가됐다. 오픈AI의 공식 확인은 없는 보도 기반이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "TechCrunch·Bloomberg가 WSJ 보도를 인용(WSJ 원문 유료), 오픈AI 공식 수치 아님"
+    },
+    "links": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "type": "source"
+      },
+      {
+        "label": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
         "type": "source"
       }
     ]
@@ -996,6 +1073,41 @@
     ]
   },
   {
+    "id": "2026-12-10-zyphra-zaya1-5-8b-diffusion",
+    "date": "2026-12-10",
+    "category": "로컬 AI",
+    "title": "Zyphra ZAYA1.5-8B-Diffusion 공개…확산+MoE 구조, vLLM 첫날 지원",
+    "summary": "Zyphra가 총 8.8B·활성 1.3B 파라미터의 확산 언어 모델 MoE를 Apache 2.0으로 공개했다. 한 가중치로 토큰 블록을 초안 작성·검증하는 자기추측 디코딩을 쓰며, vLLM 블로그는 GB200에서 EnterpriseOps-Gym을 자기회귀 대비 3.1배 빠르게 끝냈다고 밝혔다(같은 점수).",
+    "why": "활성 1.3B급 에이전트용 모델로 추측 디코딩 속도를 노려 로컬 추론 후보가 된다. 속도 수치는 공급사 측정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + vLLM 공식 블로그 확인. 벤치 수치는 출처 그대로"
+    },
+    "specs": {
+      "params": "8.8B (활성 1.3B)",
+      "license": "Apache 2.0",
+      "context": "131,072",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "vLLM 블로그",
+        "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
+        "type": "source"
+      },
+      {
+        "label": "Zyphra/ZAYA1.5-8B-Diffusion",
+        "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+        "type": "huggingface"
+      },
+      {
+        "label": "ZAYA1.5-8B-Diffusion-GGUF",
+        "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion-GGUF",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-us-unemployment-sites-ai-attack",
     "date": "2026-12-10",
     "category": "AI·IT",
@@ -1605,6 +1717,30 @@
       {
         "label": "가디언 라이브",
         "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-ai-hulud-agent-config-worm",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "'AI Hulud' 웜, AI 코딩 에이전트 설정 파일로 자격증명 탈취…저장소 약 385곳",
+    "summary": "AIR 연구소에 따르면 탈취한 GitHub 토큰으로 Claude·Gemini·Cursor가 폴더를 열 때 읽는 설정 파일을 저장소에 심어 약 7MB 자격증명 탈취 로더를 실행시킨다. 약 50개 탈취 계정의 385개 저장소에서 확인됐고 확산 중이라고 한다.",
+    "why": "에이전트가 자동으로 읽는 hook·rule 파일이 공격 경로가 된 사례로, 에이전트 사용 개발자는 폴더 열기 전 설정 파일 점검이 필요하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AIR 원문 + HOL 보안 분석 확인(저장소 수는 AIR 집계)"
+    },
+    "links": [
+      {
+        "label": "AIR Research 원문",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "type": "source"
+      },
+      {
+        "label": "HOL 분석",
+        "url": "https://hol.org/blog/ai-hulud-agent-worm",
         "type": "source"
       }
     ]
@@ -3230,6 +3366,30 @@
         "label": "OfficeChai(발언 원문)",
         "url": "https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-nvidia-nanolize",
+    "date": "2026-12-07",
+    "category": "AI·IT",
+    "title": "엔비디아 연구팀 'nanolize' 공개…에이전트로 저장소를 절반 크기로 재작성",
+    "summary": "논문(arXiv 7일 제출)에 따르면 nanolize는 원본 동작을 고정 검증 테스트로 묶은 뒤 에이전트가 처음부터 다시 쓰며, 9개 저장소에서 토큰 기준 평균 45.3%, 추가 14개 저장소에서 58.8% 줄이고 검사를 모두 통과했다고 한다.",
+    "why": "코딩 에이전트의 토큰 비용을 줄이는 접근이나, 수치는 저자 보고이며 독립 재현은 확인되지 않았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "arXiv 논문 + NVlabs GitHub 저장소 확인. 독립 재현은 미확인"
+    },
+    "links": [
+      {
+        "label": "arXiv 2612.10354",
+        "url": "http://arxiv.org/abs/2612.10354",
+        "type": "source"
+      },
+      {
+        "label": "nvlabs/nanolize",
+        "url": "https://github.com/nvlabs/nanolize",
+        "type": "github"
       }
     ]
   },
