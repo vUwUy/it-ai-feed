@@ -24,6 +24,68 @@
     ]
   },
   {
+    "id": "2026-12-13-samsung-global-strategy-meeting",
+    "date": "2026-12-13",
+    "category": "한국 IT",
+    "title": "[보도] 삼성전자, 16일부터 글로벌 전략회의…내년 AI 전략 논의",
+    "summary": "재계 보도에 따르면 DX부문은 16일 MX를 시작으로 18일 전사 회의까지 진행하며, 내년 1월 4일 CES 사전 행사에서 AI 신제품과 휴머노이드 로봇 공개가 예상된다.",
+    "why": "삼성의 내년 에이전틱 AI·로봇 방향을 가늠할 일정이다. 회사 공식 발표는 아니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "뉴스핌 단일 보도(재계 인용). 삼성 공식 확인 없음"
+    },
+    "links": [
+      {
+        "label": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261213000020",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-hbm-share-samsung-sk",
+    "date": "2026-12-13",
+    "category": "한국 IT",
+    "title": "3분기 HBM 점유율: SK하이닉스 44%, 삼성 35%, 마이크론 21%",
+    "summary": "카운터포인트리서치 인용 보도에 따르면 삼성의 점유율은 2분기 연속 상승했고 SK하이닉스와의 격차는 1년 새 33%p에서 9%p로 줄었다.",
+    "why": "HBM4 전환기에 삼성이 추격 중이라는 신호다. 카운터포인트 원문은 확인하지 못했다.",
+    "verification": {
+      "status": "미확인",
+      "note": "조선비즈 단일 보도(카운터포인트리서치 인용). 원 보고서 미확인"
+    },
+    "links": [
+      {
+        "label": "조선비즈",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/13/GMYGMMTBGY4TEYJWGQYGGZTEGE/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-vllm-metal-v0-35-0",
+    "date": "2026-12-12",
+    "category": "로컬 AI",
+    "title": "vLLM Metal v0.35.0: vLLM 0.35 코어·MLX 0.32.5·GGUF MoE 오프로딩",
+    "summary": "릴리스 노트에 따르면 Qwen3-4B-4bit 출력이 M2 Pro 동시 4에서 59.0→80.2 tok/s로 올랐고 Inkling 2 Mini와 Gemma 4 GGUF 서빙이 추가됐다.",
+    "why": "애플 실리콘에서 vLLM 계열로 로컬 서빙하는 경로가 넓어진다. 수치는 프로젝트 자체 측정이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트(1차)"
+    },
+    "links": [
+      {
+        "label": "릴리스 노트",
+        "url": "https://github.com/vllm-project/vllm-metal/releases/tag/v0.35.0",
+        "type": "source"
+      },
+      {
+        "label": "vllm-metal v0.35.0",
+        "url": "https://github.com/vllm-project/vllm-metal/releases/tag/v0.35.0",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-principal-outage",
     "date": "2026-12-12",
     "category": "AI·IT",
@@ -123,6 +185,60 @@
       {
         "label": "Moneycontrol",
         "url": "https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-github-copilot-decision-models",
+    "date": "2026-12-12",
+    "category": "AI·IT",
+    "title": "깃허브 코파일럿, 결정 모델 퍼블릭 프리뷰",
+    "summary": "Copilot SDK의 decisions.ask로 한 번에 최대 32개 구조화 질문(예/아니오·객관식·점수)을 던지고, copilot -p --decision으로 CLI에서도 쓸 수 있다.",
+    "why": "에이전트·자동화의 분류·라우팅 호출을 전체 채팅 턴 없이 처리한다. 모든 Copilot 요금제에서 프로그래밍 방식으로만 제공된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 공식 changelog(1차)"
+    },
+    "links": [
+      {
+        "label": "GitHub Changelog",
+        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-aleph-alpha-bienenelfe-mini",
+    "date": "2026-12-12",
+    "category": "로컬 AI",
+    "title": "알레프 알파, 연구용 소형 MoE 'Bienenelfe-Mini' 공개",
+    "summary": "영어·독일어 MoE로 총 11.9B·활성 0.65B 파라미터이며 Base·SFT·RL(GGUF) 체크포인트가 Hugging Face에 올라왔다.",
+    "why": "학술 연구 예산에서도 희소 모델을 학습·미세조정해 볼 수 있는 크기다. 모델 카드상 프로덕션 배포용은 아니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드(1차) + 서드파티 분석 글. 벤치마크는 자체 측정이며 독립 재현 없음"
+    },
+    "specs": {
+      "params": "11.9B (활성 0.65B)",
+      "license": "Apache 2.0(서드파티 글 기준)",
+      "memory": "FP8 약 12GB(서드파티 글 기준)",
+      "modality": "텍스트(영어·독일어)"
+    },
+    "links": [
+      {
+        "label": "Aleph-Alpha/Bienenelfe-Mini",
+        "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+        "type": "huggingface"
+      },
+      {
+        "label": "Bienenelfe-Mini-GGUF",
+        "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "서드파티 분석",
+        "url": "https://toolnavs.com/ko/article/4234-bienenelfe-mini-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EB%B6%84%EC%84%9D-%EC%B9%B4%EB%93%9C",
         "type": "source"
       }
     ]
@@ -3808,6 +3924,30 @@
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50781297",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-ollama-v0-40-22",
+    "date": "2026-12-06",
+    "category": "로컬 AI",
+    "title": "Ollama v0.40.22: MLX 대화 페이징·DeepSeek V4.1 Flash 지원",
+    "summary": "비활성 대화를 디스크로 내렸다 복원하는 페이징이 들어갔고, DeepSeek V4.1 Flash를 애플 하드웨어에서 지원한다(300GB 이상 VRAM 필요).",
+    "why": "긴 대화 재개 시 프롬프트 재처리를 줄인다. 새 모델은 512GB Mac Studio급을 권장해 일반 로컬 사용자에겐 대부분 해당하지 않는다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트(1차, 12월 5일 게시)"
+    },
+    "links": [
+      {
+        "label": "릴리스 노트",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+        "type": "source"
+      },
+      {
+        "label": "ollama v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+        "type": "github"
       }
     ]
   },
