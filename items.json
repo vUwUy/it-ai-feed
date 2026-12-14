@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-14-tta-high-impact-ai-cert",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "TTA, '고영향 AI' 첫 시범인증 6곳 수여",
+    "summary": "AI 신뢰성 얼라이언스가 카카오뱅크(대출심사) 등 6개 기업·기관에 AI기본법 5대 책무를 적용한 첫 시범인증을 줬다. 법적 의무 면제는 아니다.",
+    "why": "AI기본법 시행 전 고영향 AI 인증 기준의 첫 실증 사례다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문 단독 확인(1차 발표 자료 미확인)"
+    },
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261214000332",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-slm4all-v1",
+    "date": "2026-12-14",
+    "category": "로컬 AI",
+    "title": "SLM4ALL-v1: 135M 초소형 오픈 웨이트 모델(Apache 2.0)",
+    "summary": "약 134.5M 파라미터, 8,192 컨텍스트, safetensors 약 257MB로 엣지·로컬용이며 Apple Silicon MLX에서 실행 가능하다고 소개됐다.",
+    "why": "라우팅·경량 지시 수행용 초소형 모델. 성능은 자체 소개 기준.",
+    "verification": {
+      "status": "확인됨",
+      "note": "개발팀 Hugging Face 블로그 원문(성능 수치는 저자 주장, 독립 검증 없음)"
+    },
+    "specs": {
+      "params": "135M",
+      "license": "Apache 2.0",
+      "memory": "~257MB",
+      "context": "8K"
+    },
+    "links": [
+      {
+        "label": "HF 블로그",
+        "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-pipc-ai-agent-guideline",
     "date": "2026-12-14",
     "category": "한국 IT",
@@ -67,6 +111,30 @@
     ]
   },
   {
+    "id": "2026-12-14-moduui-ai-unpack",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "[업데이트] '모두의 AI' 언팩…15일 오전 10시 SKT·KT·카카오 3종 동시 제공",
+    "summary": "과기정통부가 14일 언팩 행사를 열고 SKT 에이닷올·카카오 톡톡박사·KT 이음큐브를 15일 오전 10시부터 앱 없이 전화·문자·카카오톡·IPTV로 쓸 수 있다고 공개했다. 30일까지 국민체험단도 운영한다.",
+    "why": "정부 주도 무료 국민 AI 에이전트가 실제 서비스로 들어가며 피클·닷츠·뮤즈 등과의 경쟁이 시작된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "과기정통부 보도자료(정책브리핑) + 전자신문 + 디지털데일리 보도 교차 확인"
+    },
+    "links": [
+      {
+        "label": "정책브리핑 보도자료",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793650&pWise=sub&pWiseSub=C3",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261214000290",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-lg-ul3115-robot-vla",
     "date": "2026-12-14",
     "category": "한국 IT",
@@ -86,6 +154,25 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261214035000003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-korea-agent-policy",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "[보도] 정부, 연말까지 공공 AI 에이전트 임시 가이드라인·내년 1분기 종합대책",
+    "summary": "ZDNet Korea에 따르면 청와대가 10일 관계부처 회의를 열어 이달 말까지 공공부문 전화 상담 중심 임시 가이드라인을 만들고, 내년 1분기까지 에이전트의 법적 지위·권한·책임을 검토하기로 했다. 개인정보위는 에이전틱 AI 개인정보 안내서를 연내 공개할 예정이라고 전했다.",
+    "why": "국내 AI 에이전트 규율의 방향이 새 규제보다 현행법 우선·분야별 대응으로 잡히고 있다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea 보도(정부·업계 취재 기반). 정부 원문 발표는 미확인이라 보도로 표기"
+    },
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261214110321",
         "type": "source"
       }
     ]
@@ -1243,6 +1330,30 @@
       {
         "label": "Nature",
         "url": "https://www.nature.com/articles/d41586-026-04042-7",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-adobe-muse-connectors",
+    "date": "2026-12-10",
+    "category": "AI·IT",
+    "title": "어도비, 메타 Muse에 Express·Photoshop·Lightroom·Acrobat 연동",
+    "summary": "Muse에서 Adobe 커넥터로 사진 보정, 디자인 제작, PDF 변환을 할 수 있다. 미국 먼저 제공되고 한국 등은 추후 확대 예정이다.",
+    "why": "이미지 편집 도구가 AI 에이전트 안으로 들어오는 흐름이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "어도비 공식 블로그 + Meta 고객센터 + 디지털데일리"
+    },
+    "links": [
+      {
+        "label": "Adobe 블로그",
+        "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
+        "type": "source"
+      },
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026121415512484719",
         "type": "source"
       }
     ]
