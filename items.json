@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-14-pipc-ai-agent-guideline",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "개인정보위, 이달 중 'AI 에이전트 개인정보 보호 가이드라인' 공개 예고",
+    "summary": "송경희 위원장이 네이버·카카오·쿠팡 등 플랫폼 5사 CEO 간담회에서 에이전트가 수행에 필요한 최소 개인정보 범위를 중심으로 이달 중 가이드라인을 공개하고, 내년 예방 예산 43억 원을 신규 투입한다고 밝혔다.",
+    "why": "피클·뮤즈·버드 등 개인 AI 비서가 몰려오는 시점의 국내 첫 기준이에요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "뉴시스(파이낸셜뉴스 전재) + 매일경제·아시아경제 보도, 가이드라인 본문은 아직 미공개"
+    },
+    "links": [
+      {
+        "label": "파이낸셜뉴스(뉴시스)",
+        "url": "https://www.fnnews.com/news/202612141034463768",
+        "type": "source"
+      },
+      {
+        "label": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12228165",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-openai-schanuel-lean-checks",
     "date": "2026-12-14",
     "category": "AI·IT",
@@ -15,6 +39,130 @@
         "label": "MIT 검증 현황",
         "url": "https://math.mit.edu/~drew/schanuel/",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-naver-neurips-8-papers",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "팀네이버, NeurIPS 2026 논문 8편 채택",
+    "summary": "LLM 토큰 사용량 절감·추론 가속·경량화, 가중치 최적화, AI 안전성(위험 질문 응답 비율 약 77% 감소, 네이버 주장) 등을 다룬다.",
+    "why": "국내 기업의 모델 효율화·안전성 연구 성과예요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "네이버 보도자료 + 전자신문. 수치는 네이버 발표 그대로"
+    },
+    "links": [
+      {
+        "label": "네이버 보도자료",
+        "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034998",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261214000081",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-lg-ul3115-robot-vla",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "LG전자, 산업용 로봇 VLA AI로 UL 3115 안전 인증 세계 최초 획득",
+    "summary": "UL 솔루션즈가 LG의 VLA 모델과 개발·운영 프로세스(데이터 관리·학습·거버넌스)를 평가했고, 테네시 공장 실증 데이터가 근거로 쓰였다고 LG는 밝혔다.",
+    "why": "피지컬 AI 안전 인증의 첫 선례라 로봇 AI 상용화 기준이 될 수 있어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LG 글로벌 뉴스룸 + 연합뉴스·ZDNet Korea 보도"
+    },
+    "links": [
+      {
+        "label": "LG 뉴스룸",
+        "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-earns-world-s-first-ul-3115-certification-for-rob/",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214035000003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-kakao-kakaotalk-google-eyewear",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "카카오, 구글 '인텔리전트 아이웨어'에 카카오톡 탑재",
+    "summary": "안드로이드 XR 기반 아이웨어에서 받은 카카오톡 메시지를 듣고 음성으로 답장할 수 있고, 보이스톡·페이스톡 수신도 지원하며 페이스톡 중 착용자 시야를 공유할 수 있다.",
+    "why": "삼성·구글 AI 안경(12월 10일 국내 출시)의 국내 핵심 앱이 붙은 첫 사례예요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 보도자료 + 연합뉴스·뉴스1·매일경제 등 보도"
+    },
+    "links": [
+      {
+        "label": "카카오 보도자료",
+        "url": "https://www.kakaocorp.com/page/detail/12227",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214023600017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-estsoft-albiseo-beta-update",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "[업데이트] 이스트소프트 설치형 AI 에이전트 '알비서' 윈도 베타 출시",
+    "summary": "예고대로 14일 베타가 나왔다. 기존 AI 계정 로그인 또는 API 키로 쓰고, 민감정보를 감지하면 가리거나 전송을 멈추며 베타에서는 금융·은행 사이트 접근을 막았다.",
+    "why": "국내 업체의 PC 설치형 에이전트가 실제 배포 단계에 들어갔어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "디지털데일리 + 이스트소프트 공식 안내 페이지"
+    },
+    "links": [
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026121410162064721",
+        "type": "source"
+      },
+      {
+        "label": "알비서 공식",
+        "url": "https://altools.co.kr/alagent",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-cloudflare-clef-2",
+    "date": "2026-12-14",
+    "category": "로컬 AI",
+    "title": "Cloudflare, 결정 모델 'Clef-2' 오픈 웨이트 공개(Apache 2.0)",
+    "summary": "Qwen4 MoE 백본 기반 멀티모달 모델로 텍스트·JSON·이미지(최대 32장)를 보고 타입 지정 질문에 확률로 답하며, Workers AI에서는 입력 100만 토큰당 $0.24(출력 무료)라고 Cloudflare는 밝혔다.",
+    "why": "Qwen4 계열을 활용한 새로운 형태의 오픈 웨이트 모델이에요.",
+    "specs": {
+      "license": "Apache 2.0",
+      "modality": "텍스트·JSON·이미지·영상"
+    },
+    "verification": {
+      "status": "확인됨",
+      "note": "Cloudflare 변경 로그 + Hugging Face 모델 카드"
+    },
+    "links": [
+      {
+        "label": "Cloudflare 발표",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/index.md",
+        "type": "source"
+      },
+      {
+        "label": "Cloudflare/clef-2",
+        "url": "https://huggingface.co/Cloudflare/clef-2",
+        "type": "huggingface"
       }
     ]
   },
@@ -43,6 +191,25 @@
       {
         "label": "MLQ.ai",
         "url": "https://mlq.ai/news/microsoft-azure-hit-by-global-storage-outage-after-host-agent-memory-corruption/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-aws-bedrock-gpt-6-3-astra",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "[업데이트] GPT-6.3 Astra, 아마존 베드록 정식 제공(12월 11일)",
+    "summary": "AWS는 GPT-6.2 Astra 후속인 GPT-6.3 Astra를 Bedrock에서 정식 제공한다고 밝혔고, 접근·사용량·호출 감사 등 AWS 거버넌스 기능을 쓸 수 있다.",
+    "why": "OpenAI 플래그십을 AWS 기업 환경에서 바로 쓸 수 있게 됐어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AWS What's New 공식 공지(OpenAI 출시는 기존 항목)"
+    },
+    "links": [
+      {
+        "label": "AWS 공지",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
         "type": "source"
       }
     ]
