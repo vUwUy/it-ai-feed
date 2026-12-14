@@ -19,6 +19,35 @@
     ]
   },
   {
+    "id": "2026-12-14-azure-storage-global-outage",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "마이크로소프트 애저 스토리지 글로벌 장애…서울·부산 리전도 경고",
+    "summary": "MS 애저 상태 페이지에 따르면 13일 17:30 UTC(한국시간 14일 02:30)경부터 여러 리전의 스토리지 인프라 일부가 장애를 일으켰고, 의존 서비스도 영향을 받았다. 호스트 에이전트(RDAgent) 오류와 메모리 손상 징후가 확인됐으며 사이버 공격 증거는 없다고 밝혔다.",
+    "why": "주요 퍼블릭 클라우드의 다지역 동시 장애로 국내 한국 중부·남부 리전 서비스에도 경고가 표시됐다. 최근 배포·설정 변경과의 연관성을 조사 중이며 근본 원인은 미확정.",
+    "verification": {
+      "status": "확인됨",
+      "note": "MS 애저 공식 상태 페이지 + 뉴시스·MLQ.ai 보도 교차 확인. 국내 고객 실제 피해 규모는 미공개."
+    },
+    "links": [
+      {
+        "label": "Azure 상태 페이지",
+        "url": "https://azure.status.microsoft/en-US/status",
+        "type": "source"
+      },
+      {
+        "label": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261214_0003907189",
+        "type": "source"
+      },
+      {
+        "label": "MLQ.ai",
+        "url": "https://mlq.ai/news/microsoft-azure-hit-by-global-storage-outage-after-host-agent-memory-corruption/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-meta-whatsapp-bars-ai-assistants",
     "date": "2026-12-14",
     "category": "AI·IT",
