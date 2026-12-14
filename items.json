@@ -115,6 +115,49 @@
     ]
   },
   {
+    "id": "2026-12-14-japan-gmo-pfn-breach",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "일본 GMO 호스팅 서버 전면 중단·PFN 불법 접속 2차 보고",
+    "summary": "GMO 인터넷은 오나마에닷컴 렌탈서버와 ConoHa WING 서버를 외부 불법 접속 가능성으로 전부 중단했다(CyberSIXT 보도). 프리퍼드 네트웍스(PFN)는 12월 14일 2차 공지에서 소스코드와 일부 고객정보 파일 유출 가능성을 인정했고 PFCP·PreferredAI Localization을 일시 중단 중이라고 밝혔다.",
+    "why": "일본 대형 호스팅과 AI 기업 서비스가 동시에 중단된 보안 사고로, 해당 서비스 이용자 영향이 큼.",
+    "verification": {
+      "status": "확인됨",
+      "note": "PFN은 공식 공지(1차 출처), GMO는 CyberSIXT 보도(INTERNET Watch 인용) 기준. GMO 공식 공지는 직접 확인 못함."
+    },
+    "links": [
+      {
+        "label": "PFN 공식 공지(2차)",
+        "url": "https://www.preferred.jp/en/news/pr20261214",
+        "type": "source"
+      },
+      {
+        "label": "CyberSIXT(GMO)",
+        "url": "https://cybersixt.com/originals/onamae-conoha-hosting-breach",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-japan-ana-cyber-halt",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "ANA·ANA 카고, 부정 접속 시도에 회원·화물 서비스 중단",
+    "summary": "ANA 홀딩스는 ANA와 ANA 카고가 시스템 일부에 대한 부정 접속 시도를 감지해 예방 차원에서 회원 서비스와 화물 접수를 중단했다고 밝혔다. 마일리지 클럽 회원은 2025회계연도 말 기준 약 4,700만 명이며, 개인정보 유출은 확인되지 않았고 운항에는 영향이 없다고 보도됐다.",
+    "why": "대형 항공사 회원 인증·결제(ANA Pay)와 일본 전역 화물 접수가 멈춘 대규모 보안 사고라 항공 이용 일정에 영향을 줄 수 있음.",
+    "verification": {
+      "status": "확인됨",
+      "note": "재팬타임스(지지통신) 보도 기준. ANA 공식 공지는 직접 열람하지 못했고 단일 보도 기반이라 세부 내용은 변동 가능."
+    },
+    "links": [
+      {
+        "label": "재팬타임스",
+        "url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-estsoft-albiseo-beta-update",
     "date": "2026-12-14",
     "category": "한국 IT",
