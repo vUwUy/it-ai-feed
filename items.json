@@ -1,5 +1,130 @@
 [
   {
+    "id": "2026-12-15-openai-skydive",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "오픈AI, 말·타이핑으로 맥을 조작하는 'Skydive' 공개…ChatGPT 기존 컴퓨터 사용보다 10배+ 빠르다",
+    "summary": "오픈AI가 14일(현지시간) ChatGPT 맥 데스크톱 앱에 화면을 보고 클릭·타이핑·이동을 대신하는 음성·텍스트 인터페이스 'Skydive'를 추가했다. 기존 ChatGPT 컴퓨터 사용보다 10배 이상 빠르다고 밝혔고(응답 시간 Default 17배·Fastest 26배), EEA·영국·스위스를 뺀 Pro 이용자와 전 세계 Business Premium 이용자에게 순차 제공한다.",
+    "why": "에이전트가 '대화'에서 '실시간 PC 조작'으로 넘어가는 흐름이다. 화면 영상·마이크 오디오는 저장하지 않는다고 했고, 연합뉴스에 따르면 ChatGPT 탭과 'ChatGPT 워크' 탭 통합, ChatGPT·코덱스 사용량 한도 통합도 함께 발표됐다. 윈도 지원은 '곧'이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 발표문 + 도움말 센터(이용 대상·설정) 확인, 연합뉴스(매경 게재) 독립 보도."
+    },
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+    "links": [
+      {
+        "label": "OpenAI: Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "type": "source"
+      },
+      {
+        "label": "OpenAI 도움말: Using Skydive on your Mac",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(매경)",
+        "url": "https://stock.mk.co.kr/news/view/1217084",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/item?id=50895017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-google-gemini-agent-korea",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "구글, 무료 '제미나이 에이전트' 출시…한국이 미국·캐나다·호주와 함께 첫 출시국",
+    "summary": "구글이 14일(현지시간) 제미나이 앱에 하나의 대화로 이어지는 'Agent' 탭을 도입했다. 지메일·캘린더·드라이브 등과 연결해 아침 브리핑, 일정 충돌·미납 청구서 알림, 웹 작업 대행을 하며, 미국·캐나다·한국·호주에서 무료로 순차 제공하고 내년 초 확대할 계획이다.",
+    "why": "오픈AI·앤트로픽이 유료로 내놓은 개인 에이전트를 무료로 맞불을 놓은 것이고, 비영어권 첫 출시국이 한국이다. 단 구글페이 결제는 미국만, 전화 걸기는 미국·캐나다·호주·뉴질랜드만 지원(한국 제외)한다. Gemini Live 에이전트 기능은 70개+ 언어로 전 세계 배포.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그(지원 국가·기능 각주) + 연합뉴스 독립 보도 확인."
+    },
+    "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214110700091_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "Google 블로그",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214110700091",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/item?id=50893169",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-anthropic-claude-resellers-korea",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "앤트로픽, 한·일 첫 'Claude 리셀러' 프로그램…삼성SDS·LG CNS·SK AX·메가존, 원화 결제 가능",
+    "summary": "앤트로픽이 15일 한국·일본에서 '클로드 파트너 네트워크' 리셀러 프로그램을 처음 도입했다. 국내는 삼성SDS·LG CNS·SK AX·메가존클라우드 4곳, 일본은 5곳이 참여하며, 국내 기업은 한국어 계약·원화 결제가 가능하고 아마존 베드록을 통한 재판매로 기존 클라우드 약정 금액도 쓸 수 있다.",
+    "why": "국내 대기업·공공의 Claude 도입 장벽(외화 결제·영문 계약)이 낮아진다. 클로드 파트너 네트워크에는 4만6천여 기업이 참여 중이며, 앤트로픽은 향후 수개월간 참여 국가·파트너를 늘릴 전망이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 리셀러 프로그램 페이지(한국어) + 연합뉴스·ZDNet Korea 독립 보도 확인."
+    },
+    "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214152700017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "Claude 리셀러 프로그램",
+        "url": "https://claude.com/ko/resources/articles/introducing-reseller-program",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214152700017",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261214174309",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-vite-cve-ai-coding-credential-backdoor",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "Vite 개발 서버 취약점(CVE-2026-140097) 악용 백도어, Claude Code·코덱스 등 AI 코딩 도구 로그인 탈취",
+    "summary": "네트워크에 노출된 Vite 개발 서버(--host/server.host)를 노린 공격에서 '/_sw_rpc' 숨은 엔드포인트를 심어 Claude Code·OpenAI 코덱스·Antigravity·Gemini CLI 자격증명과 .env·AWS·쿠버네티스 키를 빼가는 임플란트가 발견됐다. Lupovis는 12월 12일 7시간 동안 3개 버전을 확인했고, 20개국 39개 네트워크의 48개 주소를 지목했다. CVSS 9.1, CISA KEV 등재(연방기관 조치 기한 12월 14일).",
+    "why": "AI 코딩 도구 로그인이 재판매 가능한 '자산'이 되면서 개발자 PC가 직접 표적이 되고 있다. 패치 버전: vite 6.4.6·7.3.8·8.1.7·8.2.5·8.3.7, vite-plus 1.5.1. 노출됐다면 AI 도구 세션 폐기와 비밀키 전면 교체가 권고된다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Lupovis 원 보고서 + The Hacker News 보도 + CVE 레코드 확인."
+    },
+    "image": "https://cdn.prod.website-files.com/6a61ed4e13603cf2baa63e9f/6b1e8c5c1f29302286cfd8d6_7d31f7a54ca3661ed480.png",
+    "links": [
+      {
+        "label": "Lupovis 보고서",
+        "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+        "type": "source"
+      },
+      {
+        "label": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "type": "source"
+      },
+      {
+        "label": "CVE-2026-140097",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-140097",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-tta-high-impact-ai-cert",
     "date": "2026-12-14",
     "category": "한국 IT",
@@ -39,6 +164,31 @@
       {
         "label": "HF 블로그",
         "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-samsung-hbm4e-march-report",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "[보도] 삼성전자, HBM4E 양산 내년 3월로 약 3개월 앞당겨…엔비디아 '베라 루빈 울트라' 겨냥",
+    "summary": "서울경제에 따르면 삼성전자가 HBM4E 양산 시점을 당초 내년 상반기에서 3월께로 약 3개월 당겨 주요 협력사에 일정을 공유했다. HBM4E 12단은 48GB로 HBM4보다 용량 33% 많고 핀당 최대 16Gbps이며, 비트당 평균판매가는 HBM4보다 약 15% 높다고 보도됐다.",
+    "why": "HBM4에 이어 HBM4E도 '업계 최초 양산'으로 SK하이닉스와의 점유율 경쟁(3분기 SK 44%·삼성 35% 보도)에서 반격하려는 일정이다. 회사 공식 발표는 아니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "서울경제 단독 보도(영문판) + 더렌즈 인용 보도. 삼성 공식 확인은 없음 → [보도] 표기."
+    },
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/14/news-p.v1.20261213.3d9a5f5ee6bc434494107a21ddc3671d_P2.png",
+    "links": [
+      {
+        "label": "서울경제(영문)",
+        "url": "https://en.sedaily.com/business/2026/12/14/samsung-to-begin-worlds-first-hbm4e-mass-production-in-march",
+        "type": "source"
+      },
+      {
+        "label": "더렌즈",
+        "url": "https://thelens.co.kr/article/20261215-4475/",
         "type": "source"
       }
     ]
@@ -130,6 +280,26 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261214000290",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-meta-project-vellum",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "[보도] 메타 'Project Vellum'…AI 학습용으로 최대 2,000만 권 책 구매·스캔 계획 소송 문서서 드러나",
+    "summary": "폴리티코가 메타 상대 저작권 소송에서 나온 내부 문서를 인용해, 메타가 수개월 안에 최대 2,000만 권을 사서 스캔하는 'Project Vellum'을 계획했다고 보도했다. 한 직원은 2주 동안 100만 권에 최대 8,000만 달러를 쓰는 안을 제시하며 '전 세계 스캐너 공급에 영향을 주기 시작했다'고 언급했다.",
+    "why": "내부 슬라이드가 'Bartz v. Anthropic' 판결(구매·스캔은 공정 이용, 해적판은 아님)을 직접 인용해, 판결이 업계의 데이터 확보 방식을 바꾸고 있음을 보여준다. 메타는 '법원이 공정 이용으로 판단했다'는 입장이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "더 버지 보도(폴리티코 원 보도 인용 + 메타 대변인 성명) 확인. 폴리티코 원문은 직접 열람 못 함(403)."
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
         "type": "source"
       }
     ]
@@ -245,6 +415,31 @@
     ]
   },
   {
+    "id": "2026-12-14-hanmi-pharm-breach",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "한미약품그룹 해킹…고객·주주·임직원 주민번호·계좌·건강정보 등 유출 가능",
+    "summary": "한미약품·한미사이언스·온라인팜이 12월 10일 오전 3시께 외부 비인가자의 무단 접근으로 개인정보 문서가 유출된 사실을 11일 확인하고 14일 사과문을 냈다. 유출 가능 항목에 주민등록번호·계좌번호·건강·의료정보, 입사지원자 자기소개서 등이 포함되며 피해 규모는 공개하지 않았다.",
+    "why": "대웅에 이어 제약업계 해킹이 잇따르고 있다. 회사는 사칭 피싱·스미싱 2차 피해 주의를 당부했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·이데일리 독립 보도(회사 사과문 인용) 확인."
+    },
+    "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214169700017_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214169700017",
+        "type": "source"
+      },
+      {
+        "label": "이데일리",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=04214806645678520",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-estsoft-albiseo-beta-update",
     "date": "2026-12-14",
     "category": "한국 IT",
@@ -264,6 +459,42 @@
       {
         "label": "알비서 공식",
         "url": "https://altools.co.kr/alagent",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-deepseek-v4-1-flash-1214",
+    "date": "2026-12-14",
+    "category": "로컬 AI",
+    "title": "딥시크 'V4.1-Flash-1214' 오픈 웨이트(MIT)…병렬 툴 호출, Terminal-Bench 4.1 39.2→61.1",
+    "summary": "딥시크가 V4.1 Flash의 12월 14일 체크포인트를 웹·앱·API(호출명 변경 없음)에 적용하고 가중치를 Hugging Face·ModelScope에 MIT 라이선스로 공개했다. 자체 표에서 Terminal-Bench 4.1 61.1(이전 39.2), OSWorld V2.1 83.3(오프라인 부분집합, 이전 74.9)이며, 병렬 툴 호출로 작업 완료 시간을 크게 줄였다고 밝혔다.",
+    "why": "오픈 웨이트가 독점 모델과의 격차를 좁히는 흐름(회사도 '최상위 독점 모델과는 격차가 남아 있다'고 명시). 다만 763B 파라미터라 로컬 구동은 대형 서버급이 필요하다. Ascend 950DT 커널 작성 등 '자기 학습 인프라' 벤치를 따로 공개한 점도 눈에 띈다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "딥시크 공식 API 문서 공지 + Hugging Face 모델 카드(MIT, 763B) 확인."
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+    "specs": {
+      "params": "763B (Safetensors 기준)",
+      "license": "MIT",
+      "context": "1M 토큰 (max_tokens ≥256K 권장)",
+      "modality": "텍스트·이미지 입력"
+    },
+    "links": [
+      {
+        "label": "DeepSeek 공지",
+        "url": "https://api-docs.deepseek.com/news/news261214",
+        "type": "source"
+      },
+      {
+        "label": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "type": "huggingface"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/item?id=50889013",
         "type": "source"
       }
     ]
@@ -469,6 +700,31 @@
       {
         "label": "조선비즈",
         "url": "https://www.chosun.com/economy/tech_it/2026/12/13/GMYGMMTBGY4TEYJWGQYGGZTEGE/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-anthropic-institute-half-million-survey",
+    "date": "2026-12-13",
+    "category": "AI·IT",
+    "title": "앤트로픽 인스티튜트, Claude 이용자 49만 명 인터뷰 결과 공개…최대 요구는 '더 안전한 AI'(32%)",
+    "summary": "앤트로픽이 9월 29일~10월 7일 Claude·Claude Code 이용자 490,074명을 AI 인터뷰어로 인터뷰한 결과를 공개했다(180개국, 18만7,098건 공개). 전체적으로 '더 안전하게 개발'이 32%, '접근성 개선(가격·한도 등)'이 27%였고, 고소득국은 안전, 저소득국은 접근성을 더 많이 꼽았다.",
+    "why": "회사 스스로 '역대 최대 질적 연구'라 했지만, 자사 이용자 중 자발 참여자 표본이라 일반 여론과 다를 수 있다고 한계를 명시했다. AI가 손대지 않았으면 하는 영역으로는 일자리·우정·예술이 가장 많았다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 인스티튜트 분석 페이지·PDF + TechCrunch 독립 보도 확인."
+    },
+    "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+    "links": [
+      {
+        "label": "Anthropic Institute 분석",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
         "type": "source"
       }
     ]
@@ -1330,6 +1586,42 @@
       {
         "label": "Nature",
         "url": "https://www.nature.com/articles/d41586-026-04042-7",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-ace-music-v1-flash",
+    "date": "2026-12-11",
+    "category": "로컬 AI",
+    "title": "ACE Music V1 Flash 공개…8GB GPU 노트북에서 최대 10분 노래를 재생보다 빠르게 생성",
+    "summary": "ACE-Music이 로컬 추론용 음악 생성 모델 'ACE Music V1 Flash'를 Hugging Face에 공개했다. Qwen3.5 2B를 루프드 트랜스포머로 바꾼 LM과 2B DiT로 30개 언어 보컬·최대 10분 48kHz 스테레오를 만들며, RTX 5090 첫 오디오 4.4초·M5 Max 10.7초, 3분40초 곡을 55초에 완성한다고 밝혔다. 14일 데스크톱 앱 v0.2.0이 나왔다.",
+    "why": "애플 실리콘·엔비디아·AMD·Vulkan·CPU를 지원하고 INT4·MLX 4비트 등 양자화 가중치를 함께 제공해, 로컬 음악 생성의 진입 장벽을 낮춘다. 오픈 웨이트 중 WildSongBench 종합 지수 최고(83.28, 자체 측정).",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드 + GitHub 저장소·릴리스(v0.2.0, 2026-12-14) 확인. 성능 수치는 자체 측정."
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png",
+    "specs": {
+      "params": "LM 2B(루프드) + DiT 2B + 드래프터",
+      "license": "ACE Music v1 Flash Community License (코드 Apache 2.0)",
+      "memory": "GPU 8GB부터, 디스크 약 13GB",
+      "modality": "텍스트·가사 → 음악(보컬 30개 언어)"
+    },
+    "links": [
+      {
+        "label": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "type": "github"
+      },
+      {
+        "label": "GitHub 릴리스 v0.2.0",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.2.0",
         "type": "source"
       }
     ]
