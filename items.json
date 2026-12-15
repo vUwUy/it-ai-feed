@@ -1,5 +1,150 @@
 [
   {
+    "id": "2026-12-16-naver-bird-launch",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "[업데이트] 네이버 AI 에이전트 '버드' 오늘 오전 앱 출시…실명인증 19세 이상 대상",
+    "summary": "네이버가 16일 오전 앱스토어·구글플레이에 개인형 AI 에이전트 '버드'를 출시한다고 언론이 일제히 보도했습니다. 쇼핑·지도·캘린더·네이버페이를 연결해 검색부터 예약·결제까지 지원하며, 이용 대상은 실명인증을 마친 19세 이상 회원입니다.",
+    "why": "피클, 오픈AI 닷츠, 메타 뮤즈, 정부 '모두의 AI'에 이어 네이버가 자체 생태계를 무기로 국내 AI 에이전트 경쟁에 본격 합류합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문·연합뉴스·이데일리 보도(네이버 공식 보도자료는 아직 없음)"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.bf8d39b3b53744ae975e9283c590481f_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261215000447",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215161700017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-llama-cpp-b13345-vulkan-native-fp8",
+    "date": "2026-12-16",
+    "category": "로컬 AI",
+    "title": "llama.cpp b13345 Vulkan 네이티브 FP8 행렬곱(RDNA4·에이다 이상)·b13344 블랙웰 MoE 타일 확대",
+    "summary": "b13345는 AMD RDNA4·엔비디아 Ada 이상에서 Vulkan FP8×FP8 행렬곱을 지원하고 FP8 역양자화를 단순화했습니다. PR 벤치마크에서 Radeon AI PRO R9700의 한 FP8 연산이 292.66µs에서 26.30µs로 줄었습니다. b13344는 블랙웰(RTX PRO 6000 등)에서 Q4_K/Q5_K MoE 전문가용 MMQ 타일을 넓혔습니다.",
+    "why": "FP8 체크포인트를 AMD·엔비디아 소비자 GPU의 Vulkan 백엔드에서 더 빠르게 돌릴 수 있게 됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 b13345·b13344 + PR #33830·#34769 벤치마크"
+    },
+    "image": "https://opengraph.githubassets.com/6591283b6895c7cd762d745b23a678c23a88b1e82425ba7d2a27ceefc7e54d7f/ggml-org/llama.cpp/releases/tag/b13345",
+    "links": [
+      {
+        "label": "릴리스 b13345",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13345",
+        "type": "github"
+      },
+      {
+        "label": "PR #33830",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/33830",
+        "type": "source"
+      },
+      {
+        "label": "릴리스 b13344",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-ios-hotd0g-sandbox-escape-zero-day",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "iOS 샌드박스 탈출 제로데이 'hotd0g' 공개…연구자 \"애플이 5개월간 무응답\"",
+    "summary": "연구자 Simon Munch(lostfnm)가 iOS 15.0~27.3 RC에 영향을 주는 샌드박스 우회 익스플로잇을 공개했습니다. 단축어 서비스 siriactionsd와 사진 파일 공급자가 요청 앱의 권한을 제대로 확인하지 않아 악성 앱이 다른 앱의 파일을 읽고 고칠 수 있다고 하며, 7월 24일 애플에 제보했지만 수정이 없었다고 주장합니다. 패치는 아직 없습니다.",
+    "why": "패치 전 공개된 iOS 취약점이라 출처가 불분명한 앱 설치를 당분간 조심할 필요가 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 GitHub 저장소 + Cybernews·CyberInsider 보도(애플 입장 미공개)"
+    },
+    "image": "https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg",
+    "links": [
+      {
+        "label": "Cybernews",
+        "url": "https://cybernews.com/security/apple-zero-day-vulnerability-ios-apps/",
+        "type": "source"
+      },
+      {
+        "label": "CyberInsider",
+        "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+        "type": "source"
+      },
+      {
+        "label": "lostfnm/hotd0g",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "type": "github"
+      },
+      {
+        "label": "HN 토론(커뮤니티, 1,400점대)",
+        "url": "https://news.ycombinator.com/item?id=50906571",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-google-lyria-4",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "구글 딥마인드 'Lyria 4' 공개…곡 구조를 먼저 설계하고 구간·악기별로 고치는 음악 모델",
+    "summary": "Lyria 4는 생성 전에 인트로~아웃트로 구간, BPM, 악기, 가사를 담은 타임스탬프 구조를 짜고, 45초~5분 곡을 만들며 특정 구간·악기·가사만 다시 쓸 수 있습니다. Google Flow Music, Gemini API, AI Studio, Gemini 앱(자격 있는 AI Ultra 구독자)에 순차 제공되고 기업용은 API 비공개 프리뷰입니다.",
+    "why": "'프롬프트 한 번에 클립' 방식에서 내 녹음을 바탕으로 부분 편집하는 공동 작곡 도구로 바뀌는 흐름입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그(12월 15일, 미국 시간)"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "links": [
+      {
+        "label": "Google 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/item?id=50908817",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-comma-openpilot-1-0",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "comma.ai 'openpilot 1.0'…조향·가감속을 엔드투엔드 모델 하나로, 월드 모델 안에서 강화학습",
+    "summary": "오픈소스 운전 보조 openpilot이 10년 만에 1.0을 냈습니다. 신호등 정지·커브 감속을 하는 autospeed가 베타를 벗어나 기본 활성화됐고, 사전학습 후 학습된 월드 모델(3.91B) 시뮬레이션에서 강화학습한 대형 모델 Springbok(375M)과 기기 내 증류 모델 Scarab(27.9M)이 들어갑니다. 졸음 감지 경고도 추가됐습니다.",
+    "why": "월드 모델 기반 강화학습을 실제 차량용 온디바이스 모델에 적용해 배포한 드문 공개 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "comma.ai 공식 블로그 릴리스 노트·모델 카드"
+    },
+    "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
+    "links": [
+      {
+        "label": "comma.ai 발표",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "type": "source"
+      },
+      {
+        "label": "릴리스 노트",
+        "url": "https://blog.comma.ai/1.0release/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론(커뮤니티)",
+        "url": "https://news.ycombinator.com/item?id=50909348",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-windows-vsr-seven-models",
     "date": "2026-12-15",
     "category": "로컬 AI",
@@ -107,6 +252,31 @@
       {
         "label": "전자신문(KT 이음큐브)",
         "url": "https://www.etnews.com/20261215000129",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-sk-hynix-iedm-integrated-ai-memory-platform",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "SK하이닉스, IEDM 기조연설서 '통합 AI 메모리 플랫폼' 제시…\"메모리 성능이 곧 AI 성능\"",
+    "summary": "손윤익 부사장이 IEDM 2026 기조연설에서 공통 셀에 용도별 주변회로 웨이퍼를 본딩해 고객·워크로드별 메모리를 만드는 플랫폼을 제안했습니다. 웨이퍼 본딩 주변회로로 최대 I/O 속도 최대 15% 향상, DTCO 작업 시간 약 35% 단축을 소개했고 논문 12편을 발표했습니다.",
+    "why": "메모리 경쟁 축이 '용량·가격'에서 고객 맞춤형 '플랫폼·솔루션'으로 옮겨간다는 SK하이닉스의 중장기 방향입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "SK하이닉스 뉴스룸 + ZDNet Korea·연합뉴스 보도"
+    },
+    "image": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111243/EN_keynote-speech-in-iedm-2026-thmb.jpg",
+    "links": [
+      {
+        "label": "SK하이닉스 뉴스룸",
+        "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215171700003",
         "type": "source"
       }
     ]
@@ -235,6 +405,51 @@
       {
         "label": "오픈AI 블로그",
         "url": "https://openai.com/index/preserving-human-understanding",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-openai-jalapeno-agentx-inferencex",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "오픈AI 자체 칩 'Jalapeño', 에이전트 벤치마크 AgentX서 엔비디아 Vera Rubin 대비 와트당 최대 17배",
+    "summary": "SemiAnalysis InferenceX의 AgentX(FP4)에서 메타 Muse Spark 1.3/Open 816B를 돌린 결과, Jalapeño는 P90 지연 4.36초에서 MW당 초당 2,210만 토큰, Vera Rubin NVL72는 4.39초에서 129만 토큰을 기록했습니다. 오픈AI가 제출한 첫 AgentX 결과입니다.",
+    "why": "단일 턴이 아닌 에이전트 워크로드에서 자체 추론 칩의 전력 효율을 공개 벤치마크로 보여준 첫 데이터입니다(오픈AI 제출 결과).",
+    "verification": {
+      "status": "확인됨",
+      "note": "InferenceX(SemiAnalysis) 공식 결과 페이지, 12월 14일(미국 시간)"
+    },
+    "image": "https://inferencex.semianalysis.com/og-image.png",
+    "links": [
+      {
+        "label": "InferenceX 결과",
+        "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-openai-federal-ai-agency-proposal",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "오픈AI, 美 의회·행정부에 '새 연방 AI 기관 + 국제기구' 신설 제안",
+    "summary": "샘 올트먼 CEO와 그렉 브록먼 사장이 워싱턴에서 의회·트럼프 행정부에 최강 AI 시스템을 맡을 새 연방 기관을 제안했습니다. 이 기관은 능력 한도와 안전 체크포인트를 정하고, 직접 또는 독립 전문가를 통해 AI 개발을 검사하며, 기준 미달 개발사에 위험 해소 전 진행을 막는 권한을 갖도록 하고, 동반 국제기구와 공통 안전 기준을 맡는 구상입니다.",
+    "why": "프런티어 연구소가 스스로 '연방 기관의 능력 상한·검사권'을 공식 제안한 것으로, 전날 상원의 '프런티어 모델 가시성법' 발의와 함께 미국 AI 규제 논의가 구체화되고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "OpenAI Global Affairs 공식 글 + Axios 단독·AP·Nextgov 보도"
+    },
+    "image": "https://substackcdn.com/image/fetch/$s_!_Y-2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53b6bfc-dfe4-4284-9a36-c27a1541b91c_2172x724.png",
+    "links": [
+      {
+        "label": "OpenAI Global Affairs",
+        "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+        "type": "source"
+      },
+      {
+        "label": "Nextgov/FCW",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
         "type": "source"
       }
     ]
@@ -680,6 +895,56 @@
     ]
   },
   {
+    "id": "2026-12-15-anthropic-openai-meta-russia-recruitment-op",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "앤트로픽·오픈AI·메타, AI로 외국인을 속여 러시아군에 모집한 조직 공동 적발",
+    "summary": "앤트로픽은 모스크바 등록 소프트웨어 회사(최소 52명)가 Claude 계정 최소 12개로 모집자 추적 CRM, 유인 스크립트, 우회 이동 경로, 위치·통화기록 감시 앱 등을 만들어 짐바브웨·콩고민주공화국·에콰도르 등의 구직자를 비전투직(일시금 약 1만 5천 달러·월 약 2,500달러)으로 속여 모집했다고 밝혔습니다. 세 회사 모두 관련 계정을 차단했고, 로이터는 해당 업체를 Skala Technologies로 보도했습니다(업체는 부인).",
+    "why": "AI가 선전물이 아니라 인신매매성 모집 조직의 '백오피스' 전체에 쓰인 사례를 세 회사가 공동 공개한 첫 보고입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Anthropic 공식 보고서 + 로이터·Anadolu 보도(업체 반론 포함)"
+    },
+    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+    "links": [
+      {
+        "label": "Anthropic 보고서",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "type": "source"
+      },
+      {
+        "label": "로이터",
+        "url": "https://www.reuters.com/3fec1b0a85a0/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-anthropic-metr-report-second-refusal",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "[업데이트] 앤트로픽, 영국 의회의 METR 보고서 비공개본 '비밀 열람' 요구도 거부",
+    "summary": "앤트로픽은 12월 11일 리엄 번 위원장에게 보낸 서한에서 가려진 내용이 다른 AI 개발사의 속도를 높일 수 있어 안전·사업상 위험이 있다며 비밀 열람도 거부하고, 대신 비공개 브리핑을 제안했습니다. 12월 4일 첫 거부에 이은 두 번째 거부입니다.",
+    "why": "외부 평가기관 보고서의 핵심 수치를 입법부에도 공개하지 않겠다는 것으로, 프런티어 AI 감독 권한을 둘러싼 갈등이 커지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "The Decoder(영국 의회 공개 서한 인용) + City AM 보도"
+    },
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+    "links": [
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "type": "source"
+      },
+      {
+        "label": "City AM",
+        "url": "https://www.cityam.com/anthropic-refuses-to-share-landmark-safety-report-with-mps/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-anthropic-claude-resellers-korea",
     "date": "2026-12-15",
     "category": "한국 IT",
@@ -705,6 +970,31 @@
       {
         "label": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261214174309",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-2027-public-sw-demand-forecast-ai-1t",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "내년 공공 SW·ICT 사업 7조 2,931억 원 예정…AI 구축 사업 첫 1조 원 돌파",
+    "summary": "'2027년 SW 수요예보 예정조사'에 따르면 공공부문 SW 사업·ICT 장비 구매 예정액은 7조 2,931억 원이며, SW 구축 5조 2,077억 원 가운데 AI 관련 구축 사업이 1조 원을 넘었습니다.",
+    "why": "정부·공공기관의 AI 전환 발주가 본격적으로 커진다는 수치로, 국내 AI·SI 기업의 내년 시장 규모를 가늠할 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문·디지털데일리·조선비즈 보도(SW산업정보종합시스템 수요예보 인용)"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.399648720f0b4c638f5e18bb2ffe3a72_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261215000443",
+        "type": "source"
+      },
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026121414314222628",
         "type": "source"
       }
     ]
@@ -1497,6 +1787,40 @@
         "label": "API 모델 문서",
         "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-nvidia-solospec-qwen38-27b",
+    "date": "2026-12-12",
+    "category": "로컬 AI",
+    "title": "엔비디아 'SoloSpec' 공개…모델이 스스로 초안 토큰을 만드는 추측 디코딩, Qwen3.8-27B 어댑터 배포",
+    "summary": "SoloSpec은 LoRA 어댑터로 모델 자신을 확산식 드래프터로 바꿔 여러 토큰을 병렬로 제안하고, 어댑터를 끈 원래 모델이 검증해 출력 분포를 유지합니다. Qwen3.8-27B용 2패스 어댑터(92M)·LiteTree 헤드가 공개됐고, GB300 기록 실행에서 일반 생성 70.7 tok/s 대비 292.1 tok/s를 보였습니다. 1패스 체크포인트도 추가됐습니다.",
+    "why": "별도 드래프트 모델 없이 배치 1 로컬 추론을 빠르게 하는 방식이지만, 현재 공개 서빙 경로는 NVFP4 대상·Blackwell급 GPU 중심입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + NVIDIA Research 프로젝트 페이지 + GitHub SGLang 가이드"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Qwen3.8-27B-SoloSpec.png",
+    "specs": {
+      "params": "어댑터 92M + 헤드 8.3M (대상 Qwen3.8-27B)",
+      "license": "NVIDIA Open Model Agreement"
+    },
+    "links": [
+      {
+        "label": "NVIDIA Research",
+        "url": "https://nvlabs.github.io/SoloSpec/",
+        "type": "source"
+      },
+      {
+        "label": "nvidia/Qwen3.8-27B-SoloSpec",
+        "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+        "type": "huggingface"
+      },
+      {
+        "label": "NVlabs/SoloSpec",
+        "url": "https://github.com/NVlabs/SoloSpec",
+        "type": "github"
       }
     ]
   },
