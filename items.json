@@ -240,6 +240,59 @@
     ]
   },
   {
+    "id": "2026-12-15-openai-beal-conjecture-claimed-proof",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "OpenAI, 내부 모델이 쓴 '빌 추측(Beal's conjecture)' 증명 원고 공개…상금 100만 달러 난제, 동료 검증 전",
+    "summary": "OpenAI가 공개 GitHub 저장소 openai/math에 12월 14일자 원고 'Beal's conjecture and primes of order three'와 Lean 형식화를 올렸습니다(12월 15일 07:46 UTC 병합). 원고는 이름 없는 OpenAI 내부 모델이 작성했으며 'We prove Beal's conjecture'라고 주장하지만, Lean 증명은 원고와 다른 논증이고 동료 검증은 거치지 않았습니다.",
+    "why": "1993년 제기돼 100만 달러 상금(AMS 신탁)이 걸린 정수론 난제를 AI가 풀었다는 주장으로, 맞다면 AI 수학 연구의 큰 이정표입니다. 다만 OpenAI도 이 자료를 '원시 연구 데이터'라고 부르며 일부 결과에 문제가 있을 수 있다고 밝혔습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "원고·PR 공개 자체는 1차 출처(GitHub openai/math PR #9)로 확인. 증명의 정확성은 독립 검증·동료 심사 전"
+    },
+    "links": [
+      {
+        "label": "GitHub PR #9 (openai/math)",
+        "url": "https://github.com/openai/math/pull/9",
+        "type": "source"
+      },
+      {
+        "label": "원고 PDF",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "type": "source"
+      },
+      {
+        "label": "MLQ.ai 보도",
+        "url": "https://mlq.ai/news/openai-posts-a-claimed-proof-of-beals-conjecture-a-1m-prize-problem/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-nvidia-halts-china-compliant-chips",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "[보도] 엔비디아, 美 수출규제 충족한 중국용 AI 칩 4종도 출하 중단 통보(로이터 단독)",
+    "summary": "로이터는 소식통 2명을 인용해 엔비디아가 L20, RTX Pro 5000, RTX Pro 6000D 등 수출 허용 칩 4종의 중국 출하 중단을 고객사에 통보했다고 보도했습니다. 12월 예정이던 신형 RTX Pro 5500 소량 출하도 취소했다고 전했으며, 중단 사유와 기간은 알려지지 않았습니다.",
+    "why": "중국 판매 극대화 전략을 뒤집는 조치로, 미 의회의 엔비디아 대중 수출 압박과 맞물려 중국 AI 업계의 칩 수급에 큰 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "로이터 단독(익명 소식통 2명). CNBC·연합뉴스 등은 로이터 인용 보도. 엔비디아는 즉시 답변하지 않음"
+    },
+    "links": [
+      {
+        "label": "CNBC(로이터)",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215130400009",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-nemesiis-us-gov-agencies-ai-hacking",
     "date": "2026-12-15",
     "category": "AI·IT",
