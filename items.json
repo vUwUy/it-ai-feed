@@ -544,6 +544,30 @@
     ]
   },
   {
+    "id": "2026-12-14-moj-k-eta-data-breach",
+    "date": "2026-12-14",
+    "category": "한국 IT",
+    "title": "법무부 전자여행허가(K-ETA) 홈페이지 공격…외국인 약 1만2천 명 신청 정보 유출 추정, 비자포털·하이코리아도 같은 유형 공격",
+    "summary": "법무부는 13일 오후 3시 50분께 K-ETA 홈페이지의 보안 취약점을 악용한 공격으로 개인정보가 유출된 사실을 확인했으며, 현재까지 외국인 약 1만2천 명의 신청 정보가 유출된 것으로 추정한다고 밝혔다. 14일 비자포털·하이코리아에서도 같은 유형의 공격이 확인돼 유출 여부를 확인 중이다. 긴급 보안 조치, 대상자 개별 통지, 개인정보위 신고와 경찰 수사 의뢰를 할 예정이다.",
+    "why": "정부 출입국 시스템 3곳이 같은 유형의 공격을 받았다. LG·한미약품 등 국내 침해 사고가 이어지는 가운데 공공 부문까지 뚫렸고, 비자포털·하이코리아에서 추가 유출이 있었는지는 아직 확인 중이다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "법무부 공식 알림(12/14) + 연합뉴스·뉴스1·한겨레 보도"
+    },
+    "links": [
+      {
+        "label": "법무부 알림",
+        "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214170600004",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-moduui-ai-unpack",
     "date": "2026-12-14",
     "category": "한국 IT",
@@ -583,6 +607,31 @@
       {
         "label": "The Verge",
         "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-meta-global-outage-instagram-whatsapp",
+    "date": "2026-12-14",
+    "category": "AI·IT",
+    "title": "메타 글로벌 장애…인스타그램·페이스북·왓츠앱·Muse 수 시간 먹통, 메타 \"사이버 공격 아니다\"",
+    "summary": "12월 14일(현지) 새벽 미국·인도 등 여러 나라에서 인스타그램·페이스북·왓츠앱과 메타 AI·AI 에이전트 Muse 접속 장애가 발생했다. CNBC에 따르면 Downdetector에 인스타그램 문제 신고가 18만 건 넘게 접수됐고, BBC는 장애가 대체로 04:00~08:00 GMT(한국 시간 13~17시)에 걸쳐 있었다고 전했다. 메타 대변인 앤디 스톤은 \"내부 시스템의 기술적 문제\"로 일부 서비스가 중단됐으며 사이버 공격은 아니고 복구했다고 밝혔다.",
+    "why": "애저 스토리지 장애에 이어 하루 사이 대형 플랫폼 장애가 겹쳤다. 메신저·SNS뿐 아니라 메타의 AI 에이전트까지 한 회사 내부 시스템에 묶여 있다는 점이 드러났다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BBC·CNBC 보도 + 메타 대변인 공식 입장(로이터·RTÉ 보도와도 일치)"
+    },
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+    "links": [
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.com/news/articles/ckedq7xpxql7o",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
         "type": "source"
       }
     ]
