@@ -35,6 +35,35 @@
     ]
   },
   {
+    "id": "2026-12-15-nemesiis-us-gov-agencies-ai-hacking",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "MS .NET 'NemesIIS' 취약점 악용…AI 에이전트 프레임워크로 美 정부기관 최소 80곳 웹사이트 침해(보안업체 분석)",
+    "summary": "보안업체들에 따르면 중국어 사용 공격자가 에이전트형 AI 프레임워크 ARTEX로 IIS/ASP.NET의 .NET Framework 원격 코드 실행 취약점 NemesIIS(CVE-2026-142748)를 악용해, 13시간도 안 돼 인터넷에 노출된 미국 정부 웹사이트 최소 80곳(연방기관 7곳, 연방법원 3곳, 주 기관 10곳, 지방정부 45곳)을 침해했습니다(Infrawatch). SOCRadar는 78개 조직 서버 92대에서 웹셸 150개, 38개 호스트에서 SYSTEM 권한 실행을 기록했다고 밝혔습니다. CISA는 KEV에 등재하고 즉시 패치를 촉구했습니다.",
+    "why": "패치 공개 하루 만에, PoC가 나온 지 몇 시간 만에 AI 에이전트로 대량 자동 침해가 일어난 사례입니다. 인터넷에 노출된 IIS/ASP.NET 서버는 12월 8일 .NET Framework·12월 10일 Windows 보안 업데이트를 적용한 뒤 ASP.NET 머신 키를 교체하라는 것이 CISA 권고입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "취약점·악용·조치는 CISA 경보(1차, 12/14 개정)로 확인. 피해 규모는 보안업체(Infrawatch·SOCRadar·Hudson Rock) 분석을 The Register·Politico·AP가 보도한 내용이며, 피해 기관 명단은 공식 확인되지 않음"
+    },
+    "links": [
+      {
+        "label": "CISA 경보",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+        "type": "source"
+      },
+      {
+        "label": "The Register",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+        "type": "source"
+      },
+      {
+        "label": "Politico",
+        "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-google-gemini-agent-korea",
     "date": "2026-12-15",
     "category": "AI·IT",
