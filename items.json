@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026-12-15-windows-vsr-seven-models",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "MS, Windows 온디바이스 영상 초해상도(VSR) 모델 7종으로 확대…Windows App SDK API 공개",
+    "summary": "마이크로소프트가 실시간 스트리밍용 비생성형 초해상도 모델을 2종에서 4개 시나리오(얼굴·텍스트·게임·카메라 흔들림 보정) 7종으로 늘리고 Windows App SDK 2.6.6 실험 버전의 VideoScaler API로 공개했습니다. NPU·GPU·CPU에서 로컬로 돌며, Teams 평가에서 540p 전송 후 복원 시 1080p 직접 전송 대비 약 53% BD-rate 절감을 보고했습니다.",
+    "why": "앱 개발자가 PC에서 로컬 AI 영상 업스케일링을 바로 쓸 수 있게 된 것으로, 영상 화질 개선 테스트에 직접 활용할 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Microsoft 공식 블로그(12월 14일) + Microsoft Learn 문서"
+    },
+    "image": "https://commandline.microsoft.com/wp-content/uploads/2026/12/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs-card-2.png",
+    "specs": {
+      "modality": "영상(초해상도·안정화)",
+      "compute": "NPU·GPU·CPU(시나리오별 상이)"
+    },
+    "links": [
+      {
+        "label": "Microsoft 블로그",
+        "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs",
+        "type": "source"
+      },
+      {
+        "label": "Microsoft Learn: VSR API",
+        "url": "https://learn.microsoft.com/en-us/windows/ai/apis/video-super-resolution",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-us-senators-nvidia-export-crackdown-hawley-bill",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -102,6 +131,26 @@
       {
         "label": "뉴스핌",
         "url": "https://www.newspim.com/news/view/20261215000072",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-perplexity-35b-valuation",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "퍼플렉시티 기업가치 350억 달러…CEO \"매출 4.5배, 현금 소진 47% 감소\"",
+    "summary": "아라빈드 스리니바스 CEO가 X 연말 업데이트에서 엔비디아의 상당한 지원 속에 350억 달러 기업가치로 투자 라운드를 마쳤고, 매출은 4.5배 늘고 현금 소진은 47% 줄었다고 밝혔습니다. 조달액과 매출 금액은 공개하지 않았습니다.",
+    "why": "AI 검색 업체 중 수익성 지표를 공개하며 몸값을 크게 올린 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CEO 본인 X 글을 인용한 TNW·Dealroom 보도(금액 미공개)"
+    },
+    "image": "https://media.thenextweb.com/2026/12/perplexity-logo-smartphone-blue-background.jpg",
+    "links": [
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
         "type": "source"
       }
     ]
@@ -244,6 +293,31 @@
     ]
   },
   {
+    "id": "2026-12-15-moduui-ai-kt-skt-launch",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "[업데이트] '모두의 AI' KT 이음큐브·SKT 에이닷올도 정식 출시…TV·전화로 이용",
+    "summary": "KT 컨소시엄의 '이음큐브'가 지니TV·100번 고객센터 전화·다음 포털·전용 앱/웹에서 정식 서비스를 시작했고, 직방·무신사·콴다 등과 연계합니다. SKT '에이닷올'도 앱·웹과 특별번호 1532-1000 전화·문자로 출시됐습니다.",
+    "why": "카카오 톡톡박사에 이어 3개 컨소시엄 서비스가 모두 열려, 앱 밖의 TV·전화 채널까지 국민 AI 접점이 확대됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문·머니투데이(KT) + SK텔레콤 뉴스룸"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.8a0c72db7473466eb7ee9f9ddb0e04a8_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문(KT 이음큐브)",
+        "url": "https://www.etnews.com/20261215000129",
+        "type": "source"
+      },
+      {
+        "label": "SK텔레콤 뉴스룸(에이닷올)",
+        "url": "https://news.sktelecom.com/233980",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-meta-code-proof-privacy-vuln-discovery",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -264,6 +338,56 @@
       {
         "label": "Engineering at Meta",
         "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-kling-4-5-preview",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "콰이쇼우 Kling 4.5 Preview…한 번에 최대 45초 영상, 480p 드래프트 모드",
+    "summary": "Kling 4.5 Preview가 구독자에게 먼저 열렸습니다. 한 번에 최대 45초 영상을 생성하고, 저비용 480p 드래프트로 시험한 뒤 1080p로 완성하는 Draft Mode를 도입했으며 최대 16,000토큰 프롬프트를 따른다고 밝혔습니다.",
+    "why": "단일 생성 길이가 45초까지 늘어나 영상 생성·편집 워크플로가 크게 달라질 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Kling 공식 블로그(12월 14일) + TechNode"
+    },
+    "image": "https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png",
+    "links": [
+      {
+        "label": "Kling 공식 블로그",
+        "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "type": "source"
+      },
+      {
+        "label": "TechNode",
+        "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-kexim-deepx-20b-won",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "수출입은행, 온디바이스 AI 반도체 딥엑스에 200억 원 직접투자",
+    "summary": "한국수출입은행이 피지컬 AI용 저전력 반도체 팹리스 딥엑스에 200억 원을 직접투자한다고 밝혔습니다. 딥엑스는 DX-M1을 삼성 파운드리 5나노로 양산 중이며 전체 수주의 59%가 해외입니다.",
+    "why": "정책금융의 AI 투자가 데이터센터 칩에서 로봇·피지컬 AI용 온디바이스 칩으로 넓어졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(수은 보도자료) + 딥엑스 뉴스룸"
+    },
+    "image": "https://img3.yna.co.kr/etc/inner/PR/2026/12/14/RPR20261214003000353_01_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/RPR20261214003000353",
+        "type": "source"
+      },
+      {
+        "label": "딥엑스 뉴스룸",
+        "url": "https://newsroom.deepx.ai/ko/news/deepx-kexim-investment-series-d",
         "type": "source"
       }
     ]
@@ -299,6 +423,66 @@
     ]
   },
   {
+    "id": "2026-12-15-frontier-model-visibility-act",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "美 상원 초당적 '프런티어 모델 가시성법' 발의…상무부에 출시 중단 명령권",
+    "summary": "짐 뱅크스·앤디 김 상원의원이 상무부가 프런티어 모델 개발사를 조사하고 국가안보 위협 시 한시적 중단 명령을 내릴 수 있게 하는 법안을 발의했습니다. Semafor에 따르면 매출 5억 달러 초과 또는 컴퓨팅 지출 10억 달러 초과 폐쇄형 모델 개발사에만 적용됩니다.",
+    "why": "미국 연방 차원에서 AI 모델 출시를 막을 수 있는 권한을 정부에 주자는 초당적 시도입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "뱅크스 의원실 공식 보도자료 + Semafor 단독 보도"
+    },
+    "links": [
+      {
+        "label": "뱅크스 의원실 보도자료",
+        "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models",
+        "type": "source"
+      },
+      {
+        "label": "Semafor",
+        "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-fish-audio-realtime1-mini",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "Fish Audio, 실시간 음성 에이전트 'Realtime1-Mini' 오픈 웨이트…35B-A3B 음성 추론 모델",
+    "summary": "Fish Audio가 원시 음성을 ASR 없이 직접 듣고 추론해 답변이나 도구 호출을 내는 35B(활성 3B) MoE 모델 Realtime1-Mini-Thinker와 320ms 턴 감지 모델(ATD)을 공개했습니다. 스트리밍 TTS와 묶으면 OpenAI Realtime 호환 전이중 음성 에이전트를 구성할 수 있습니다.",
+    "why": "로컬에서 전이중 음성 에이전트를 구성할 수 있는 오픈 웨이트 핵심 모델이 나왔습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Fish Audio 공식 블로그(12월 14일) + HF 모델 카드"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/fishaudio/realtime1-mini-thinker.png",
+    "specs": {
+      "params": "35B (활성 3B)",
+      "license": "Fish Audio 자체 라이선스",
+      "context": "262K",
+      "modality": "음성 입력·텍스트 출력"
+    },
+    "links": [
+      {
+        "label": "Fish Audio 블로그",
+        "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+        "type": "source"
+      },
+      {
+        "label": "fishaudio/realtime1-mini-thinker",
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+        "type": "huggingface"
+      },
+      {
+        "label": "fishaudio/fish-realtime",
+        "url": "https://github.com/fishaudio/fish-realtime",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-elevenlabs-dubbing-v2-5",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -314,6 +498,51 @@
       {
         "label": "일레븐랩스 블로그",
         "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-cma-meta-whatsapp-interim-measures",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "[업데이트] 영국 CMA, 메타에 'WhatsApp에서 경쟁 AI 에이전트 허용' 임시 조치 명령",
+    "summary": "영국 경쟁시장청(CMA)이 조사 기간 동안 메타가 다른 AI 에이전트를 조사 개시 직전과 같은 조건으로 WhatsApp에서 운영하도록 허용하라는 임시 조치를 내렸습니다. 메타 자체 에이전트 Muse를 우대한다는 우려 때문입니다.",
+    "why": "12월 9일 조사 착수에 이어 실제 강제 조치가 나온 것으로, 메신저 플랫폼의 AI 에이전트 개방 문제에서 첫 규제 개입 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GOV.UK CMA 공식 발표(12월 14일) + 로이터 보도"
+    },
+    "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+    "links": [
+      {
+        "label": "GOV.UK CMA 발표",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-cloudflare-8-6b-ai-compute-deal",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "Cloudflare, 미국 AI 기업과 7년 86억 달러+ 컴퓨팅 계약",
+    "summary": "Cloudflare가 미국의 한 선도 AI 기업(이름 비공개)과 7년간 86억 달러 이상 규모의 계약을 맺었다고 발표했습니다. CPU 컴퓨팅 인프라 79억 달러 계약과 7억 5천만 달러 이상 클라우드 서비스 약정으로 구성됩니다.",
+    "why": "에이전트 시대에 GPU뿐 아니라 CPU 컴퓨팅 수요도 대형 장기 계약으로 묶이기 시작했다는 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Cloudflare 공식 보도자료(12월 14일, 미국 시간) + 로이터 보도"
+    },
+    "image": "https://www.cloudflare.com/_emdash/api/media/file/01M9V4F893FW2EP45DBA4446KR.01M9V4F8PJ5FFY0R15N64534KZ.png",
+    "links": [
+      {
+        "label": "Cloudflare 보도자료",
+        "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts",
         "type": "source"
       }
     ]
@@ -343,6 +572,56 @@
       {
         "label": "The Verge(위젯)",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055954/claude-ai-now-lets-you-make-ios-and-android-widgets",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-apple-watch-siri-recap-delay",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "애플, 워치 AI 청취 기능 'Siri Recap·Live Rewind' 정식 출시 연기",
+    "summary": "애플이 대화를 요약하는 Siri Recap과 직전 대화를 보여주는 Live Rewind의 공개 출시를 미룬다고 CNBC에 밝혔습니다. 주변인 대화 녹음 등 사생활 우려가 제기된 뒤의 결정이며, 베타에서는 계속 제공됩니다.",
+    "why": "상시 청취형 웨어러블 AI가 사생활 반발로 제동이 걸린 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC(애플 대변인 성명) + MacRumors"
+    },
+    "image": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080",
+    "links": [
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+        "type": "source"
+      },
+      {
+        "label": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-apple-intelligence-china-launch",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "애플 인텔리전스, iOS 27.3으로 중국 정식 출시…알리바바 Qwen 탑재",
+    "summary": "애플이 iOS 27.3·iPadOS 27.3·macOS Golden Gate 27.3 업데이트로 중국에서 실시간 번역, 글쓰기 도구, 시각 지능, 클린업 등 애플 인텔리전스 첫 기능을 출시했습니다. Siri·글쓰기 도구·시각 지능에서는 알리바바 Qwen을 쓸 수 있습니다.",
+    "why": "오랫동안 지연됐던 중국 출시가 현지 AI 파트너와 규제 승인을 거쳐 성사됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "애플 중국 뉴스룸(12월 15일) + MacRumors"
+    },
+    "image": "https://www.apple.com.cn/newsroom/images/2026/12/apple-intelligence-features-are-available-to-users-in-china/tile/Apple-Intelligence-hero-lp.jpg.og.jpg?202612150311",
+    "links": [
+      {
+        "label": "Apple 중국 뉴스룸",
+        "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+        "type": "source"
+      },
+      {
+        "label": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
         "type": "source"
       }
     ]
