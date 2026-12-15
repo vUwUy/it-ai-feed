@@ -1,5 +1,141 @@
 [
   {
+    "id": "2026-12-15-us-senators-nvidia-export-crackdown-hawley-bill",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "美 상원, 엔비디아 대중·동남아 수출 라이선스 취소 요구…홀리 'No AI Chips to China Act' 발의",
+    "summary": "워런 의원이 이끄는 초당파 상원의원들이 14일(현지시간) 러트닉 상무장관에게 엔비디아의 중국·동남아 AI 칩 판매 라이선스 취소 등 즉각 단속을 요구하는 서한을 보냈다. 같은 날 홀리 의원은 칩을 포함한 AI 기술·IP의 대중 수출과 데이터센터 지원, 중국 AI 투자를 금지하는 'No AI Chips to China Act'를 발의했다.",
+    "why": "싱가포르 Megaspeed 경유 우회 의혹 이후 규제 압박이 법안 단계로 번지고 있어, 엔비디아 실적과 HBM을 공급하는 국내 메모리 업계에도 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "워싱턴포스트 보도 + 홀리 의원실 공식 보도자료"
+    },
+    "links": [
+      {
+        "label": "워싱턴포스트",
+        "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+        "type": "source"
+      },
+      {
+        "label": "홀리 의원실 보도자료",
+        "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-update-unsloth-deepseek-v4-1-flash-1214-gguf",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "[업데이트] Unsloth, DeepSeek-V4.1-Flash-1214 GGUF 공개…1비트 64GB, 3비트 128GB부터 구동",
+    "summary": "Unsloth가 딥시크 V4.1-Flash-1214의 Dynamic GGUF를 올렸다. 모델 카드에 따르면 가장 작은 1비트는 RAM 64GB 이상, 3비트는 128GB, 원본 정밀도는 192GB에서 돌아가며, Q8_0은 메인라인 llama.cpp에서 로드되지만 MXFP8을 쓰는 UD-Q8_K_XL은 Unsloth에서만 로드된다.",
+    "why": "하루 전 공개된 763B급 오픈 웨이트를 고용량 메모리 맥·워크스테이션에서 직접 돌려볼 수 있는 경로가 생겼습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드 + Unsloth 문서 직접 확인"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/DeepSeek-V4.1-Flash-1214-GGUF.png",
+    "specs": {
+      "memory": "1비트 64GB+ · 3비트 128GB · 원본 192GB",
+      "license": "MIT"
+    },
+    "links": [
+      {
+        "label": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "Unsloth 실행 가이드",
+        "url": "https://unsloth.ai/docs/models/deepseek-v4.1-flash",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-update-modu-ai-launch-kakao-lg",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "[업데이트] '모두의 AI' 오늘 출시…카카오 '톡톡박사', LG 계열 4개사와 2027년 월별 로드맵 공개",
+    "summary": "15일 오전 10시 '모두의 AI'가 출시됐다. 카카오 컨소시엄의 '톡톡박사'는 카나나·엑사원 기반으로 카카오톡(친구·채팅·더보기 탭)과 PC 웹에서 쓰고, 선톡·예약·공유 기능과 KTX 예매 등 공공·민간 에이전트를 연결한다. 정신아 대표는 LG AI연구원·LG유플러스·LG전자·LG CNS와의 2027년 월별 협력 계획을 공개했다.",
+    "why": "국산 모델 기반 대국민 AI 서비스가 실제로 출시되면서, 구글 제미나이 에이전트 등 같은 날 들어온 글로벌 서비스와 정면 경쟁이 시작됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 공식 보도자료 + 디일렉 + 과기정통부 발표"
+    },
+    "image": "https://t1.kakaocdn.net/kakaocorp/kakaocorp/admin/news/72efb61901a200001.png?type=thumb&opt=C800x400",
+    "links": [
+      {
+        "label": "카카오 보도자료",
+        "url": "https://www.kakaocorp.com/page/detail/12228",
+        "type": "source"
+      },
+      {
+        "label": "디일렉",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16436",
+        "type": "source"
+      },
+      {
+        "label": "전자신문(KT 이음큐브)",
+        "url": "https://www.etnews.com/20261215000129",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-samsung-ai-tv-sports-mode-8",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "삼성전자, 2027년형 AI TV 'AI 스포츠 모드' 8개 종목으로 확대…해설·함성 따로 조절",
+    "summary": "삼성전자가 올해의 'AI 축구 모드'를 야구·농구·골프·미식축구·크리켓·테니스·아이스하키를 더한 'AI 스포츠 모드'로 넓혀, 중계 화면을 실시간 분석해 종목별로 화질·음질을 조정한다. 해설과 경기장 배경음 크기를 따로 조절하는 '사운드 컨트롤러'도 넣고, CES 2027 전 '더 퍼스트룩'에서 선보인다.",
+    "why": "화질·음질 AI 처리(업스케일·향상)가 콘텐츠 종류를 인식해 자동으로 바뀌는 방향으로 가고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 + 뉴스핌(삼성전자 발표 인용)"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215034100003",
+        "type": "source"
+      },
+      {
+        "label": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261215000072",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-openeurollm-prelude-9b-sft-v3",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "OpenEuroLLM 'Prelude 9B SFT v3' 공개…35개 언어 9B, Apache 2.0, 사고/비사고 모드",
+    "summary": "OpenEuroLLM이 Prelude 9B 256k 베이스에 230.8억 토큰 SFT를 거친 체크포인트(S2-Merge-Trio-Safe)를 Hugging Face에 올렸다. Llama 유래 데이터를 쓰지 않았고, 이 체크포인트를 다음 단계 RLVR의 출발점으로 쓴다고 밝혔다.",
+    "why": "유럽 다국어에 강한 완전 공개 계열의 소형 모델로, 단일 GPU에서 돌릴 수 있는 크기입니다. 아직 RL 전 단계라는 점은 감안해야 합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드 직접 확인 + diffsnack 보도"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openeurollm/prelude-9b-sft-v3.png",
+    "specs": {
+      "params": "9B",
+      "license": "Apache 2.0"
+    },
+    "links": [
+      {
+        "label": "openeurollm/Prelude-9B-SFT-v3",
+        "url": "https://huggingface.co/openeurollm/Prelude-9B-SFT-v3",
+        "type": "huggingface"
+      },
+      {
+        "label": "diffsnack",
+        "url": "https://diffsnack.dev/news/openeurollm-releases-prelude-9b-sft-v3-checkpoint-as-base-for-its-rlvr-phase",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-openai-skydive",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -35,6 +171,26 @@
     ]
   },
   {
+    "id": "2026-12-15-openai-preserving-human-understanding",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "오픈AI, '초지능 시대 인간의 이해 보존'을 명시적 목표로…완전한 재귀적 자기개선은 추진 안 한다",
+    "summary": "오픈AI 정렬 책임자 Kai Chen 명의 글에서, AI에 대한 위임이 의존으로 바뀌어 인간의 판단력이 약해지는 것을 경계하며 해석 가능한 AI·감독 도구·사람이 평가할 수 있는 학습 방법에 투자하겠다고 밝혔다.",
+    "why": "앤트로픽의 위험 평가 상향, 캘리포니아 RSI 상한 행정명령에 이어 프런티어 연구소의 자기개선·통제 원칙이 공개적으로 정리되고 있습니다. 다만 구체적 지표나 중단 기준은 제시하지 않았습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 블로그(2026-12-14) 직접 확인"
+    },
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+    "links": [
+      {
+        "label": "오픈AI 블로그",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-nemesiis-us-gov-agencies-ai-hacking",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -59,6 +215,55 @@
       {
         "label": "Politico",
         "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-naver-theori-ai-security-mou",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "팀네이버, AI 보안기업 티오리와 MOU…AI 모의해킹 플랫폼 '진트' 도입",
+    "summary": "네이버·네이버페이가 데프콘 최다 우승 경력의 박세준 대표가 이끄는 티오리와 14일 정보보호 역량 강화 협약을 맺었다. 올해 티오리의 AI 자율형 모의해킹 플랫폼 '진트(Xint)' 도입 계약에 이어 차세대 AI 보안 기술 연구와 인재 양성에 협력한다.",
+    "why": "AI 에이전트를 활용한 공격이 늘면서 국내 플랫폼 기업도 AI 기반 공격자 관점 보안 점검을 도입하고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "네이버 공식 보도자료 + 연합뉴스"
+    },
+    "links": [
+      {
+        "label": "네이버 보도자료",
+        "url": "https://navercorp.com/media/pressReleasesDetail?seq=10035001",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215050200017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-meta-code-proof-privacy-vuln-discovery",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "메타, AI로 코드 안전성을 형식 증명하는 'Code Proof For Everybody'·AI 프라이버시 취약점 탐지 파이프라인 공개",
+    "summary": "메타는 14일 AI 에이전트가 취약점 공격 입력을 찾는 능력만큼 형식 증명 능력도 좋아지고 있다며 코드의 안전 속성을 모든 입력에 대해 증명하는 경험을 공유했다. 같은 날 엔지니어링 블로그에서는 프라이버시 요구사항을 테스트 가능하게 바꿔 코드베이스를 검사하는 AI 파이프라인과 예시 프롬프트를 공개했다.",
+    "why": "AI 기반 공격(ARTEX 등)이 잇따르는 가운데, 방어 쪽에서 형식 검증과 자동 점검을 AI로 확장하려는 흐름입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "메타 리서치 블로그 + Engineering at Meta(2026-12-14) 직접 확인"
+    },
+    "image": "https://research.meta.ai/articles/code-proof-for-everybody/social/code-proof-social-v1.webp",
+    "links": [
+      {
+        "label": "Meta Research: Code Proof",
+        "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+        "type": "source"
+      },
+      {
+        "label": "Engineering at Meta",
+        "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
         "type": "source"
       }
     ]
@@ -89,6 +294,55 @@
       {
         "label": "HN 토론(커뮤니티)",
         "url": "https://news.ycombinator.com/item?id=50893169",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-elevenlabs-dubbing-v2-5",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "일레븐랩스 'Eleven Dubbing v2.5'…노래까지 더빙하는 첫 모델이라 주장, 단어 오류 60%↓",
+    "summary": "일레븐랩스가 90개 이상 언어에서 원래 화자의 감정과 연기를 유지하는 더빙 모델 v2.5를 출시했다. 자사 평가에서 v2 대비 단어 오류율 60%, 더빙 누락 구간 64%가 줄었고, 반주를 분리하지 않은 음원에서도 노래를 더빙한다고 밝혔다.",
+    "why": "영상 현지화·향상 작업에서 음성 더빙 품질이 실사용 수준으로 올라오고 있습니다(수치는 자사 평가).",
+    "verification": {
+      "status": "확인됨",
+      "note": "일레븐랩스 공식 블로그(2026-12-15) 직접 확인"
+    },
+    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
+    "links": [
+      {
+        "label": "일레븐랩스 블로그",
+        "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-claude-plugins-api-ga-auto-router-widgets",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "앤트로픽, Claude 엔터프라이즈 Plugins API 정식·모델 자동 라우터 'Auto' 베타·모바일 홈 화면 위젯",
+    "summary": "14일 Claude 변경 로그에 따르면 엔터프라이즈 관리자는 Plugins API로 조직 플러그인을 자체 배포 파이프라인에서 관리할 수 있게 됐고, 모델과 effort를 자동으로 고르는 라우터 'Auto'가 베타로 나왔다. Pro·Max·Ultra 이용자는 iPhone·iPad·Android 앱에서 Claude에게 홈 화면 위젯을 만들어 달라고 할 수 있다(베타).",
+    "why": "모델 선택 자동화와 기업용 플러그인 관리가 정식화되면서 Claude의 기업 도입 운영 부담이 줄어듭니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Claude 공식 변경 로그(2026-12-14) 직접 확인 + The Verge 위젯 보도"
+    },
+    "links": [
+      {
+        "label": "Claude 변경 로그",
+        "url": "https://claude.com/changelog",
+        "type": "source"
+      },
+      {
+        "label": "Plugins API GA",
+        "url": "https://claude.com/changelog/plugins-api-is-generally-available",
+        "type": "source"
+      },
+      {
+        "label": "The Verge(위젯)",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055954/claude-ai-now-lets-you-make-ios-and-android-widgets",
         "type": "source"
       }
     ]
