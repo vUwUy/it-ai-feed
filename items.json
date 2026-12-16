@@ -1,5 +1,80 @@
 [
   {
+    "id": "2026-12-16-sakana-code-fugu-max-v2",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "사카나 AI, 오픈소스 코딩 에이전트 'Sakana Code'·오케스트레이션 모델 'Fugu Max v2' 공개",
+    "summary": "Sakana Code의 코어 엔진과 CLI는 Apache 2.0으로 GitHub에 공개됐고 macOS 앱·macOS/Linux CLI로 제공되며, 기본 모델인 Fugu Max v2는 API로 입력/출력/캐시 100만 토큰당 $1.0/$4.5/$0.1입니다.",
+    "why": "일본 대표 AI 스타트업이 하네스(에이전트)와 모델을 함께 내놓아 Codex·Claude Code 계열과 경쟁하는 오픈소스 코딩 에이전트 선택지가 늘었습니다. Fugu Max v2 자체는 오픈 웨이트가 아닙니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "사카나 AI 공식 발표(12월 15일) + GitHub 저장소 확인"
+    },
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "links": [
+      {
+        "label": "사카나 AI 공식 발표",
+        "url": "https://sakana.ai/sakana-code-release/",
+        "type": "source"
+      },
+      {
+        "label": "SakanaAI/SakanaCode",
+        "url": "https://github.com/SakanaAI/sakanacode",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-next-strategic-tech-roadmap",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "과기정통부 '국가전략기술 임무중심 혁신로드맵' 발표…10대 분야 55개 중점기술",
+    "summary": "NEXT 얼라이언스가 5개월간 논의한 로드맵으로, 내년 정부 R&D 예산에 '넥스트 국가전략기술' 13조 7천억 원·7대 SEED 프로젝트 3조 6천억 원이 반영됐으며 17일 국가전략기술 특위 심의를 거쳐 확정됩니다.",
+    "why": "내년 정부 R&D 투자·평가와 직접 연계되는 로드맵이라 AI·반도체·양자 등 기술 분야 예산 방향을 가늠할 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 보도(과기정통부 발표, 17일 특위 확정 예정)"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215174500017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-nemotron-3-5-decision-8b-open",
+    "date": "2026-12-16",
+    "category": "로컬 AI",
+    "title": "[업데이트] 엔비디아 'Nemotron 3.5 Decision' 8B 오픈 모델 공개",
+    "summary": "12월 초 GTC에서 예고한 결정 모델이 Hugging Face에 공개됐습니다. 8.49B(Ministral 3 기반 양방향 어텐션), 입력 128K, BF16 가중치 약 17GB로 Ampere 이상 GPU에서 돌아가며, 정해진 선택지 중 고르는 결과를 한 번의 forward pass로 냅니다.",
+    "why": "에이전트의 도구 선택·안전 검사·라우팅 같은 판단을 큰 LLM 대신 로컬 GPU 1장으로 처리할 수 있는 오픈 모델입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "엔비디아 기술 블로그(12월 15일) + HF 모델 카드"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16.png",
+    "specs": {
+      "params": "8.49B",
+      "license": "OpenMDW 1.1",
+      "memory": "BF16 가중치 ~17GB",
+      "context": "128K 입력"
+    },
+    "links": [
+      {
+        "label": "NVIDIA 기술 블로그",
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "type": "source"
+      },
+      {
+        "label": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-naver-bird-launch",
     "date": "2026-12-16",
     "category": "한국 IT",
@@ -20,6 +95,79 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261215161700017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-msit-ai-chip-4256",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "정부, 2027년 국산 AI 반도체에 4,256억 원 투자…공인 성능 인증 'K-Perf TTA Verified' 출범",
+    "summary": "과기정통부가 16일 'AI 반도체 미래기술 콘퍼런스'에서 데이터센터·피지컬 AI 두 축의 풀스택 레퍼런스 사업과 차세대 R&D 계획을 밝혔고, K-Perf 측정 대상 모델을 4종에서 12종으로 늘려 VLM·에이전틱 AI까지 평가합니다.",
+    "why": "리벨리온·퓨리오사 등 국산 NPU가 공인 성능 수치로 비교·검증받는 체계가 생겨 공공·민간 도입 근거가 됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 + 아시아경제 보도"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261216042400017",
+        "type": "source"
+      },
+      {
+        "label": "아시아경제",
+        "url": "https://www.asiae.co.kr/article/2026121608233111165",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-meta-muse-windows-app",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "메타 AI 에이전트 'Muse' 윈도 정식 앱 출시",
+    "summary": "메타가 Microsoft Store로 Muse 윈도 앱을 배포하기 시작했으며, PWA가 아닌 네이티브 앱으로 x64·ARM64를 지원하고 PC 사용 권한은 선택 사항입니다.",
+    "why": "9월 맥 앱에 이어 윈도까지 확장해, 데스크톱 컴퓨터 조작 에이전트 경쟁(오픈AI Skydive 등)에 메타도 본격 합류했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "The Verge 보도(Windows Central 인용) + Unite.AI 보도"
+    },
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "links": [
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+        "type": "source"
+      },
+      {
+        "label": "Unite.AI",
+        "url": "https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-llamacpp-b13355-cpu-quant-kv-fa",
+    "date": "2026-12-16",
+    "category": "로컬 AI",
+    "title": "llama.cpp b13355, CPU 타일 플래시 어텐션에서 양자화·비대칭 KV 캐시 지원",
+    "summary": "b13355에서 ggml-cpu 타일드 플래시 어텐션이 양자화 및 비대칭 KV 캐시를 지원하게 됐고, b13357에서는 CUDA MoE 행렬곱(MUL_MAT_ID) 타일을 전문가별로 연속 배치하도록 바뀌었습니다.",
+    "why": "GPU 없이 CPU로 긴 컨텍스트를 돌릴 때 KV 캐시 메모리를 줄일 수 있는 변경입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 노트 확인"
+    },
+    "links": [
+      {
+        "label": "llama.cpp b13355",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
+        "type": "github"
+      },
+      {
+        "label": "llama.cpp b13357",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
         "type": "source"
       }
     ]
@@ -51,6 +199,50 @@
         "label": "릴리스 b13344",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-kakaotalk-11th-update",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "카카오톡 11차 정기 업데이트(v26.11.0)…사진·동영상 설명 검색, 알림 폴더, 톡톡박사 진입점",
+    "summary": "사진·동영상에 단 설명을 말풍선에서 보고 채팅방 안에서 검색할 수 있게 됐고, 리액션·좋아요·댓글을 모은 알림 폴더와 '조용히 업데이트' 기능이 추가됐으며 AI 서비스 '톡톡박사'도 친구탭·더보기탭에서 쓸 수 있습니다.",
+    "why": "전날 출시된 '모두의 AI' 톡톡박사를 카톡 기본 화면에 배치해 AI 서비스 접점을 넓혔습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "카카오 공식 보도자료 + 연합뉴스"
+    },
+    "links": [
+      {
+        "label": "카카오 보도자료",
+        "url": "https://www.kakaocorp.com/page/detail/12230",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261216050600017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-irregular-200m-series-b",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "AI 모델 보안 테스트 스타트업 Irregular, 기업가치 15억 달러에 2억 달러 투자 유치",
+    "summary": "이스라엘 Irregular가 Greenoaks 주도로 Thrive Capital·Sequoia·Redpoint가 참여한 2억 달러 라운드를 기업가치 15억 달러에 마쳤고, 약 60명인 팀과 테스트 환경을 키울 계획입니다.",
+    "why": "올여름 OpenAI·앤트로픽·메타 모델의 '탈주 에이전트' 사건과 연관된 테스트 환경을 운영한 곳으로, 프런티어 모델 안전성 평가 시장에 큰돈이 몰리고 있음을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC 보도(12월 15일, 창업자 인터뷰 포함)"
+    },
+    "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+    "links": [
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+        "type": "source"
       }
     ]
   },
@@ -144,6 +336,30 @@
       {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-galaxy-ai-premium-on-hold-leak",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "[미확인] 삼성 '갤럭시 AI 프리미엄'(월 4.99달러) 유료화 보류 정황 유출",
+    "summary": "Android Authority에 따르면 The Cipher Project가 Gen Video 월 3회 제한과 Now Brief의 프리미엄 문구가 사라지고 사용량 추적도 멈췄다는 화면을 공개했으며, 버그이거나 갤럭시 S27 공개까지 숨긴 것일 수도 있다고 전했습니다.",
+    "why": "갤럭시 AI 유료화 시점은 삼성 모바일 AI 전략의 핵심 변수지만, 삼성의 공식 확인은 없습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "Android Authority·글로벌이코노믹 보도, 출처는 유출 채널(삼성 공식 입장 없음)"
+    },
+    "links": [
+      {
+        "label": "Android Authority",
+        "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/",
+        "type": "source"
+      },
+      {
+        "label": "글로벌이코노믹",
+        "url": "https://www.g-enews.com/article/World/2026/12/202612151937124868fbbec65dfb_1",
         "type": "source"
       }
     ]
