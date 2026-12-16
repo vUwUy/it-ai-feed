@@ -1,5 +1,276 @@
 [
   {
+    "id": "2026-12-17-samsung-texas-133b",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "삼성전자, 美 텍사스 반도체 투자 370억→최대 1,330억 달러 확대…테일러에 2나노 이하 팹 3곳 추가",
+    "summary": "삼성전자가 텍사스 투자를 370억 달러 이상에서 최대 1,330억 달러로 늘리고, 이 중 약 750억 달러로 테일러에 2나노 이하 로직 팹 3곳을 더 짓는다고 발표했어요. 새 팹은 고급 HBM의 베이스 다이 등을 만들고 첨단 패키징도 지원해요.",
+    "why": "로직·HBM 베이스 다이·패키징을 미국에서 한 번에 공급하는 '턴키' 거점으로 TSMC와 경쟁하려는 전략이에요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "삼성반도체 공식 발표 + CNBC·연합뉴스 보도"
+    },
+    "image": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/newsroom/20261216-sas/techblog-ogimg.png",
+    "links": [
+      {
+        "label": "삼성반도체 발표",
+        "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스(영문)",
+        "url": "https://en.yna.co.kr/view/AEN20261217000300315",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-redis-security-incident",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "Redis, 개발 시스템 침해 확인…탈취한 GitHub 토큰으로 악성 워크플로, 고객 DB 26개 백업 8.4MB 유출",
+    "summary": "공격자가 12월 14일 탈취한 GitHub 토큰으로 Redis 공개·내부 저장소에 악성 워크플로를 넣었고, 일부 자격증명과 엔트리급 DB 26개의 백업 8.4MB를 가져갔어요. 패키지 변조는 아직 확인되지 않았지만 APT·RPM 서명 키를 교체했으니, packages.redis.io에서 설치하는 경우 새 키로 바꿔야 해요.",
+    "why": "널리 쓰이는 인프라 소프트웨어의 공급망 사고라 패키지 저장소 사용자의 조치가 필요해요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Redis 공식 사고 공지"
+    },
+    "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
+    "links": [
+      {
+        "label": "Redis 공지",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50923985",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-openai-foundation-200m-grants",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "오픈AI 재단, 결핵·신생아 사망 대응에 2억 달러 첫 연구 보조금",
+    "summary": "오픈AI를 지배하는 비영리 재단이 '고부담 질환' 프로그램으로 미국·영국·남아공 연구진에 2억 달러를 지원해요. 로이터에 따르면 가장 큰 지원은 AI 설계 후보를 포함한 결핵 백신 연구에 남아공 케이프타운대 7,720만 달러, AI 신생아 고위험 조기경보 시스템에 노스웨스턴대 3,740만 달러예요.",
+    "why": "오픈AI 재단이 대규모 보조금 집행을 시작한 첫 사례예요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 재단 공지 + 로이터 보도"
+    },
+    "links": [
+      {
+        "label": "오픈AI 재단",
+        "url": "https://openaifoundation.org/news/high-burden-diseases",
+        "type": "source"
+      },
+      {
+        "label": "로이터(Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths-5090249",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-loyalai-loyal-6gb-ternary-27b",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "LoyalAI 'Loyal 6GB'…27B를 3진(ternary) 가중치로 6.16GB 단일 GGUF에, 262K 컨텍스트",
+    "summary": "가중치를 거의 전부 -1·0·+1로 저장해 26.9B 모델을 6.16GB GGUF 하나로 만든 개인 비서용 모델로, 16비트(53.8GB)보다 8.7배 작아요. 모델 카드는 Qwen 3.8 27B 기반이며 IFEval 91.8, BFCL v4 75.0 등 자체 벤치마크를 공개했고, 아직 학습 중인 첫 체크포인트라고 밝혔어요.",
+    "why": "27B급 모델을 노트북 메모리에서 돌릴 수 있는 극저비트 양자화 사례예요(벤치마크는 자체 발표).",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드(1차 출처). 벤치마크는 독립 검증 전"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/loyal-6gb.png",
+    "specs": {
+      "params": "26.9B(3진 가중치)",
+      "memory": "6.16GB GGUF",
+      "context": "262K"
+    },
+    "links": [
+      {
+        "label": "모델 카드",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "type": "source"
+      },
+      {
+        "label": "LoyalAI/loyal-6gb",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-jeffries-ai-bill-of-rights",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "美 하원 민주당 'AI 권리장전' 공개…다음 의회 초반 결의안 표결 예고",
+    "summary": "하킴 제프리스 차기 하원의장과 하원 민주당 AI 위원회가 120대 의회 AI 정책 방향을 담은 'AI 권리장전'을 공개했고, 다음 의회 초반에 결의안을 표결하겠다고 밝혔어요. CNBC·워싱턴포스트·폴리티코도 보도했어요.",
+    "why": "다수당이 되는 민주당의 AI 규제 의제가 처음 구체화돼, 내년 미국 AI 입법 방향을 가늠할 수 있어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "제프리스 의원실 보도자료 + CNBC 보도"
+    },
+    "links": [
+      {
+        "label": "의원실 보도자료",
+        "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-google-gemini-titanium",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "구글 딥마인드, 사이버 방어 특화 프런티어 모델 'Gemini Titanium' 공개…검증된 파트너에만 제한 제공",
+    "summary": "구글이 사이버 방어용 프런티어 모델 Gemini Titanium을 공개하고, Fairwind 프로그램 안에 추가 심사를 거친 파트너만 쓰는 'Fairwind Beacon' 등급을 신설했어요. 구글은 내부 테스트에서 Titanium이 다른 주요 모델보다 더 나은 패치를 만든 비율이 97% 이상이었다고 밝혔어요.",
+    "why": "AI 기반 자동화 공격이 급증하는 가운데, 공격에 악용될 수 있는 고성능 보안 모델을 접근 통제 방식으로 배포하는 흐름이 굳어지고 있어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + CyberScoop 보도"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "type": "source"
+      },
+      {
+        "label": "CyberScoop",
+        "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50921547",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-google-gemini-live-duplex-1",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "구글 'Gemini Live 1'·'Gemini Live Duplex 1' 공개…보고 듣고 말하기를 동시에 하는 전이중 대화 모델",
+    "summary": "Gemini Live Duplex 1은 구글의 첫 전이중(full-duplex) 모델로 카메라로 보면서 듣고 말하기를 동시에 하고, Gemini Live 1은 70개 이상 언어·2,000개 이상 음성을 지원하는 실시간 대화 엔진 업그레이드예요. 두 모델 모두 Google AI Studio에서 써 볼 수 있고, Live 1은 Gemini 앱 모바일에도 적용됐어요.",
+    "why": "말 끊기·끼어들기가 자연스러운 실시간 음성 비서 경쟁이 본격화됐어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50925298",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-google-ftc-1b-gemini-children",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "구글, 美 FTC와 10억 달러 합의…아동 대상 Gemini 기본 활성화 혐의, 학교에 'AI 끈 검색' 선택권",
+    "summary": "구글이 아동 개인정보보호법(COPPA) 위반 혐의로 FTC에 10억 달러를 내기로 합의했고, 앞으로 몇 달 안에 전 세계 K-12 학교 관리자가 AI 개요·AI 모드·렌즈가 없는 검색을 고를 수 있게 하겠다고 밝혔어요. 부모도 Family Link로 자녀 계정에 같은 설정을 할 수 있어요.",
+    "why": "AP는 검색과 AI를 분리할 수 없다던 구글의 입장이 크게 뒤집힌 것이라고 평가했어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + AP·로이터 보도"
+    },
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+        "type": "source"
+      },
+      {
+        "label": "로이터",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50921426",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-doj-emergency-alert-nemesiis",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "[업데이트] NemesIIS 악용 AI 공격, 美 법무부 비상 알림 시스템까지 침해 보도",
+    "summary": "포브스가 인용한 이스라엘 보안업체 Gambit Security 조사에 따르면, 공격자들이 MS IIS 취약점 NemesIIS로 법무부 직원용 비상 알림 시스템에 접근해 직원 전화번호·문자 내용이 노출됐을 수 있어요. 폴리티코는 법무부가 레거시 시스템 공격을 조사 중이라고 보도했어요.",
+    "why": "앞서 전한 NemesIIS 악용 AI 공격 캠페인 피해가 연방 법집행기관으로 확대됐어요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Decrypt·폴리티코 등 복수 보도(법무부는 조사 중이라고만 밝힘)"
+    },
+    "links": [
+      {
+        "label": "Decrypt",
+        "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+        "type": "source"
+      },
+      {
+        "label": "폴리티코",
+        "url": "https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-apple-micron-8-5b-memory",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "애플·마이크론, 85억 달러 규모 美 생산 메모리 협력…미국 첫 LPDDR5X 생산",
+    "summary": "애플 자체 5G 모뎀용 메모리를 마이크론 버지니아 매너서스 공장에서 1α 공정으로 만들기로 했고, 직접 재정 약정은 약 85억 달러예요. 미국 내 첫 LPDDR5X 생산으로 2028년 시작 예정이며, 마이크론은 매너서스 증설에 10억 달러 이상을 투자해요.",
+    "why": "메모리 공급이 수요를 못 따라가는 상황에서 애플이 미국 내 반도체 공급망을 넓히는 행보예요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "애플 뉴스룸 보도자료 + 디지털데일리 보도"
+    },
+    "image": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg",
+    "links": [
+      {
+        "label": "애플 뉴스룸",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50920167",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-smilegate-data-breach-6953",
     "date": "2026-12-16",
     "category": "한국 IT",
@@ -19,6 +290,31 @@
       {
         "label": "디지털데일리",
         "url": "https://www.ddaily.co.kr/page/view/2026121616482812910",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-samsung-kv-cache-2-5x",
+    "date": "2026-12-16",
+    "category": "한국 IT",
+    "title": "삼성전자 \"KV캐시 수요 매년 2.5배…2030년엔 D램·낸드 생산량 웃돌 수도\"",
+    "summary": "최장석 삼성전자 상무가 AISFC 2026에서 AI 추론 확산으로 KV캐시 용량 수요가 매년 2.5배 늘 것이라고 전망했어요. 대응책으로 GPU 위에 D램을 수직으로 쌓는 zHBM과 zNAND 등을 개발 중이고, 메모리 안에서 연산하는 PIM은 내년에 진전이 있을 것 같다고 했어요.",
+    "why": "추론 중심 수요가 메모리 업황과 제품 로드맵을 바꾸고 있다는 제조사의 직접 전망이에요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "아이뉴스24·연합뉴스(종합) 등 복수 보도"
+    },
+    "image": "https://image.inews24.com/v1/ad45e5e82818cd.jpg",
+    "links": [
+      {
+        "label": "아이뉴스24",
+        "url": "https://www.inews24.com/view/2038093",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스 종합(KB의 생각)",
+        "url": "https://kbthink.com/news-list/view.html?newsId=20261216152537171",
         "type": "source"
       }
     ]
@@ -316,6 +612,30 @@
         "label": "llama.cpp b13357",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-llama-cpp-v1-2-0",
+    "date": "2026-12-16",
+    "category": "로컬 AI",
+    "title": "llama.cpp v1.2.0…llama-server 서비스 모드, Cohere Transcribe 2.0·Nemotron 3.5 Decision 지원, Llama Chat 개편",
+    "summary": "clef-2, Cohere Transcribe 2.0, Nemotron 3.5 Decision 8B를 지원하고, MoE 캐시 개선, .sock 제어 엔드포인트를 쓰는 llama-server 서비스 모드, Reverb·Phonon·Fish Audio TTS 모델을 추가했어요. Llama Chat은 MCP 내장 확장, 도구 권한 모드, 자동 압축, Hugging Face 로그인으로 개편됐고 ggml은 v1.3.0이 됐어요.",
+    "why": "로컬 추론 서버를 상시 서비스로 운영하기 쉬워진 메이저 릴리스예요.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 공식 릴리스 노트"
+    },
+    "links": [
+      {
+        "label": "릴리스 노트",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+        "type": "source"
+      },
+      {
+        "label": "ggml-org/llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "type": "github"
       }
     ]
   },
