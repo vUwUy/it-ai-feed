@@ -115,6 +115,40 @@
     ]
   },
   {
+    "id": "2026-12-16-gemini-decision-2",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "구글 '제미나이 디시전 2' 공개…Artificial Analysis 결정 지수 79점 공동 1위",
+    "summary": "구글 딥마인드가 결정 모델 'Gemini Decision 2'를 공개했습니다. 텍스트·이미지·오디오·비디오·PDF를 네이티브로 받아 질문별 확률 점수를 한 번에 돌려주며, Artificial Analysis Decision Index에서 79점으로 공동 1위(전작 대비 13점 상승), API 지연 120~170ms, 가격은 입력 100만 토큰당 0.10달러·출력 0달러로 그대로입니다. Google AI Studio에서 바로, Gemini for business에서는 퍼블릭 프리뷰로 제공됩니다.",
+    "why": "생성 없이 분류·라우팅·정책 검사·채점을 하는 '결정 모델' 경쟁(오픈AI Decisions API, MS·엔비디아·텐센트 등)에서 구글이 최상위 성능을 같은 가격에 내놓은 것으로, 에이전트·모더레이션 파이프라인 비용 구조에 영향을 줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그 + Google AI Studio 모델 문서 확인"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+    "specs": {
+      "modality": "텍스트·이미지·오디오·비디오·PDF",
+      "price": "입력 $0.10/1M, 출력 $0"
+    },
+    "links": [
+      {
+        "label": "구글 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "type": "source"
+      },
+      {
+        "label": "Google AI Studio 모델 문서",
+        "url": "https://aistudio.google.com/docs/models/gemini-decision-2",
+        "type": "source"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-comma-openpilot-1-0",
     "date": "2026-12-16",
     "category": "AI·IT",
