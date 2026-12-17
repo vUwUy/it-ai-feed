@@ -1,5 +1,275 @@
 [
   {
+    "id": "2026-12-18-sk-hynix-hbm-stco-iedm",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "SK하이닉스, IEDM서 차세대 HBM 'STCO' 플랫폼 공개…AI 서비스별 최적 메모리 제시",
+    "summary": "소자 변수부터 LLM 서버 성능·전력효율까지 한 번에 분석하는 플랫폼으로, 조지아공대·UCSD와 함께 실리콘·AOS 3D D램, AOS 3D FeRAM을 16단 HBM에 적용해 비교했습니다.",
+    "why": "HBM 설계를 실제 AI 서비스 성능 기준으로 최적화하려는 방향을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "SK하이닉스 뉴스룸 + ZDNet Korea"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/17/4387db3aaaa1de66ed1e180e48776eb4.jpg",
+    "links": [
+      {
+        "label": "SK hynix 뉴스룸",
+        "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261217144651",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-opencode-2-6-rust-native",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "OpenCode 2.6, Electron 버리고 Rust 네이티브 앱으로…최대 100배 빨라져",
+    "summary": "OpenCode는 v2.6.0에서 데스크톱 앱을 Rust 기반 Rune으로 바꿔 최대 100배 빠르고 메모리가 최저 40MB(CPU)라고 밝혔고, JS 플러그인·자동화 워크벤치도 추가했습니다.",
+    "why": "인기 오픈소스 코딩 에이전트의 무게를 크게 줄여 저사양·로컬 환경 사용성이 좋아집니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "공식 체인지로그 + GitHub 릴리스"
+    },
+    "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+    "links": [
+      {
+        "label": "OpenCode 체인지로그",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "type": "source"
+      },
+      {
+        "label": "anomalyco/opencode v2.6.0",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-naver-cloud-ai-factory-reorg",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "네이버클라우드, AI 팩토리 중심 조직 개편…'AI 팩토리 플래닝' 신설, 내년 수익화",
+    "summary": "내년 AI 팩토리 가동을 앞두고 기획·제품·영업 조직을 재편하고 국방·공공·금융 AI 사업을 확대한다고 보도됐습니다.",
+    "why": "인프라 확보 단계를 넘어 AI 팩토리를 실제 매출로 돌리려는 움직임입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ZDNet Korea + 조선일보 독립 보도"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/17/1b4db3f9d823bed0e5447d1738077a29.png",
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261217135151",
+        "type": "source"
+      },
+      {
+        "label": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/17/MM2TGZJWGA2GCOJVHA4GEZRZHE/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-mistral-5-nemochonk-nano-flash",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "미스트랄 'Mistral 5' Nano·Flash 프리뷰 오픈 웨이트 공개(엔비디아 공동 사전학습)",
+    "summary": "Nano는 95.2B(활성 6.7B) MoE로 H100·H200 한 장에서 구동, Flash는 422.1B(활성 24.1B)이며 둘 다 1M 컨텍스트·텍스트+이미지 입력입니다. Flash는 AA 지능 지수 40.4라고 밝혔습니다.",
+    "why": "미국·유럽산 오픈 웨이트 최상위급을 노린 모델로, 대규모 매출 기업 외엔 무료인 수정 MIT 계열 라이선스입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "미스트랄 공식 블로그 + HF 모델 카드 확인"
+    },
+    "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+    "specs": {
+      "params": "Nano 95.2B-A6.7B / Flash 422.1B-A24.1B",
+      "license": "Mistral Ecosystem Open-Weight 5",
+      "context": "1M",
+      "modality": "텍스트·이미지→텍스트",
+      "price": "API Flash $0.21/$0.60, Nano $0.105/$0.30 (1M 토큰당)"
+    },
+    "links": [
+      {
+        "label": "Mistral 공식 블로그",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "type": "source"
+      },
+      {
+        "label": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "type": "huggingface"
+      },
+      {
+        "label": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "type": "huggingface"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50940325",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-keycloak-cve-2026-127227",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "Keycloak 계정 탈취 취약점 CVE-2026-127227(CVSS 9.6)…외부 IdP 계정으로 관리자 사칭",
+    "summary": "외부 ID 공급자 계정만 있으면 비밀번호·MFA 없이 관리자 등 로컬 사용자를 사칭할 수 있으며, 업스트림 26.8.3, Red Hat 빌드 26.4.19 등으로 패치됐습니다.",
+    "why": "SSO로 널리 쓰이는 Keycloak을 운영한다면 즉시 업데이트가 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Red Hat 보안 공지 + Keycloak GitHub 이슈"
+    },
+    "links": [
+      {
+        "label": "Red Hat CVE",
+        "url": "https://access.redhat.com/security/cve/cve-2026-127227",
+        "type": "source"
+      },
+      {
+        "label": "keycloak/keycloak#56244",
+        "url": "https://github.com/keycloak/keycloak/issues/56244",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50942394",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-embeddinggemma-biomedicine",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "구글 'EmbeddingGemma for Biomedicine' 공개…의료 영상·임상 텍스트·단일세포 데이터 로컬 임베딩",
+    "summary": "Gemma 4 아키텍처 기반으로 텍스트 전용 270M, 텍스트+이미지 440M 인코더를 768차원 공간에 매핑하며 8,192 토큰 컨텍스트, 텍스트 전용 약 550MB 메모리라고 밝혔습니다.",
+    "why": "환자 데이터를 밖으로 보내지 않는 병원 내 온프레미스·온디바이스 RAG용 경량 오픈 모델입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+    "specs": {
+      "params": "270M/440M (통합 740M)",
+      "context": "8K",
+      "memory": "~550MB(텍스트)/~880MB(텍스트+이미지)"
+    },
+    "links": [
+      {
+        "label": "Google 블로그",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-ddr5-rdimm-spot-price-drop",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "32GB DDR5 RDIMM 현물가 가을 고점 대비 약 38% 하락…계약가는 여전히 높아",
+    "summary": "Tom's Hardware가 TrendForce 그래프를 인용해 서버용 32GB DDR5 RDIMM 현물가가 약 2,200달러에서 12월 7일 1,300달러대로 내려갔다고 보도했습니다.",
+    "why": "메모리 가격 급등이 꺾이는 신호일 수 있어 로컬 AI용 PC·서버 구매 시점 판단에 참고가 됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Tom's Hardware 보도(TrendForce 데이터 인용), 계약가는 여전히 높다고 명시"
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/f86Sa3Pvav4Mwqi8kRfG5n-1024-80.jpg",
+    "links": [
+      {
+        "label": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50940265",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-anthropic-claude-conjectures",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "앤트로픽 'Claude Conjectures' 공개…Claude 에이전트가 찾은 생물학 후보 발견 수백 건 + 최대 1억 달러 연구비",
+    "summary": "Claude 에이전트가 공개 유전체 데이터를 분석해 만든 수만 건 후보 중 수백 건을 공개 카탈로그로 내놓고, 이를 검증할 과학자에게 최대 1억 달러를 지원합니다.",
+    "why": "AI가 실험 전 단계의 '추측'을 대량 생산하고 인간 과학자가 검증하는 연구 방식을 공개적으로 시도한 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 페이지"
+    },
+    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+    "links": [
+      {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/conjectures",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50938868",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-amazon-microsoft-join-white-house-ai-accord",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "아마존·MS, 백악관 자발적 AI 안전 협약 합류",
+    "summary": "9월 구글·앤트로픽·메타·오픈AI·엔비디아·xAI가 서명한 협약으로, 훈련·배포 중 안전 모니터링, 독립 외부 감사, 이사회 감독을 요구하지만 법적 구속력은 없습니다.",
+    "why": "미국 주요 AI·클라우드 기업 대부분이 같은 자율 안전 틀에 들어오게 됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC + The Hill 독립 보도 2곳"
+    },
+    "links": [
+      {
+        "label": "The Hill",
+        "url": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-1password-autofill-leak",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "1Password 자동완성 메뉴로 이름·이메일·카드 앞뒤 4자리 유출 가능(이메일은 기본 설정서 여전히 노출)",
+    "summary": "보안업체 Terra는 금고가 열린 상태에서 아무 웹페이지나 메뉴 높이 측정으로 정보를 알아낼 수 있었다고 밝혔고, 카드는 8.12.48.25, 이름은 8.12.50.20에서 고쳐졌습니다.",
+    "why": "확장 프로그램 업데이트와 '자동완성에 이메일·사용자 이름 표시' 끄기가 권장됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "발견자 Terra 공식 블로그 + MLQ.ai 등 보도"
+    },
+    "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png",
+    "links": [
+      {
+        "label": "Terra Security",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50939439",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-woori-sc-bank-hack-big4-all-breached",
     "date": "2026-12-17",
     "category": "한국 IT",
@@ -1512,6 +1782,30 @@
       {
         "label": "Dataconomy",
         "url": "https://dataconomy.com/2026/12/17/anthropic-adds-claude-science-beta-to-paid-claude-plans/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-lg-innotek-substrate-3trillion",
+    "date": "2026-12-15",
+    "category": "한국 IT",
+    "title": "LG이노텍, 2030년까지 반도체 기판에 3조 원 투자…FC-BGA 국내 신공장·베트남 설비",
+    "summary": "국내 FC-BGA 신공장 1조492억 원, 베트남 설비 1조2,194억 원 등 2조2,686억 원을 공시했고 설비 고도화를 더해 총 3조 원을 투입합니다.",
+    "why": "AI 가속기용 대면적 기판 공급 부족 속에 삼성전기(6조7,800억 원)와 함께 국내 투자가 10조 원 가까이로 커졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 + 디지털데일리 독립 보도"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261215164151003",
+        "type": "source"
+      },
+      {
+        "label": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026121714462955345",
         "type": "source"
       }
     ]
