@@ -30,6 +30,36 @@
     ]
   },
   {
+    "id": "2026-12-17-replit-acquires-cline",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "리플릿, 오픈소스 코딩 에이전트 'Cline' 인수…Cline 크레딧·ClinePass는 1월 15일 종료",
+    "summary": "리플릿이 Cline 개발사를 인수해 팀 전원이 합류합니다(리플릿 사상 최대 인수, 금액 비공개). Cline은 12월 16일부로 신규 가입을 닫고 Cline 크레딧·ClinePass를 2027년 1월 15일까지만 제공하며, 오픈소스(Apache 2.0)는 GitHub에 그대로 남습니다.",
+    "why": "Cline은 로컬·오픈 웨이트 모델용 코딩 에이전트로 널리 쓰여 왔고(다운로드 1,500만+), 호스팅 서비스 이용자는 한 달 안에 대안을 정해야 합니다. 오픈소스 버전의 향후 유지 여부도 관심사입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "리플릿 공식 발표 + Cline 공식 공지(1차) 확인"
+    },
+    "image": "https://cline.bot/assets/images/announcement/cline-replit-social.jpg",
+    "links": [
+      {
+        "label": "리플릿 발표",
+        "url": "https://replit.com/news/replit-acquires-cline",
+        "type": "source"
+      },
+      {
+        "label": "Cline 공지",
+        "url": "https://cline.bot/announcement",
+        "type": "source"
+      },
+      {
+        "label": "cline/cline",
+        "url": "https://github.com/cline/cline",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-redis-security-incident",
     "date": "2026-12-17",
     "category": "AI·IT",
@@ -109,6 +139,35 @@
       {
         "label": "GPUJournal",
         "url": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-oracle24shell-cve-2026-127507",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "오라클 DB 24년 묵은 인증 전 원격 코드 실행 'Oracle24Shell'(CVE-2026-127507, 9.8) 공개",
+    "summary": "Oracle XML DB의 HTTP Authorization 헤더 파싱 결함으로, 2002년 9.2.0.1부터 Database Free 23.26.3.0까지 기본 설정에서 자격 증명 없이 'oracle' 계정 권한으로 OS 명령 실행이 가능합니다. 오라클이 12월 15일 패치했고 Xint가 16일 기술 분석을 공개했습니다.",
+    "why": "기업에 널리 깔린 오라클 DB 기본 설정(TCP 8080·1521)에서 인증 없이 악용 가능한 9.8 등급 결함이라, 분석 공개 후 공격이 빨라질 수 있어 즉시 패치가 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "발견사 Xint 기술 블로그(1차) + BleepingComputer·Tenable 확인"
+    },
+    "links": [
+      {
+        "label": "Xint 분석",
+        "url": "https://xint.io/blog/oracle24shell-remote-code-execution",
+        "type": "source"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+        "type": "source"
+      },
+      {
+        "label": "Tenable FAQ",
+        "url": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution",
         "type": "source"
       }
     ]
@@ -316,6 +375,35 @@
       {
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50921426",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-four-states-sue-ai-labs-high-risk-ai",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "美 4개 주 법무장관, 미·중 AI 기업 10곳 상대 연방 소송…'고위험 AI' 훈련·출시 중단과 독립 감독 요구",
+    "summary": "로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 법무장관이 로드아일랜드 연방지법에 Alphabet·Anthropic·Google·OpenAI·Meta·SpaceX와 중국 Alibaba·DeepSeek·Moonshot AI·Z.ai 관련 법인을 제소했습니다. 안전성이 독립 검증될 때까지 새 고위험 AI의 훈련·출시 중단, 회사 비용의 법원 승인 감독관 지정, 안전 사고·아차 사고 공개 등을 요구하며, 금전 배상은 청구하지 않았습니다.",
+    "why": "주 정부가 법원을 통해 프런티어 모델 개발 자체를 멈추게 하려는 첫 대형 소송으로, 받아들여지면 미·중 주요 연구소의 모델 출시 일정에 직접 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로드아일랜드 법무장관실 보도자료(1차) + AP 보도 + 뉴멕시코 법무부 보도자료 확인"
+    },
+    "links": [
+      {
+        "label": "로드아일랜드 법무장관실",
+        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+        "type": "source"
+      },
+      {
+        "label": "뉴멕시코 법무부",
+        "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
         "type": "source"
       }
     ]
