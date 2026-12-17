@@ -79,6 +79,41 @@
     ]
   },
   {
+    "id": "2026-12-17-perplexity-hydra-1-flash",
+    "date": "2026-12-17",
+    "category": "로컬 AI",
+    "title": "퍼플렉시티 첫 오픈 웨이트 'Hydra 1 Flash'…321B MoE 멀티에이전트 리서치 모델, MIT",
+    "summary": "GLM-5.3-Flash(321B, 288개 전문가 중 토큰당 8개 활성)를 순수 강화학습으로 후학습해 여러 복제 에이전트가 웹 리서치를 나눠 하도록 만든 모델로, 병합된 FP8-GPTQ 가중치를 MIT 라이선스로 공개했습니다. 학습은 NVIDIA GB300 1,000장에서 약 5일, 약 212B 토큰 규모라고 모델 카드에 적혀 있습니다.",
+    "why": "검색 기업이 자사 리서치 에이전트용 모델을 오픈 웨이트로 푼 첫 사례이고, 멀티에이전트 협업을 RL로 학습시킨 하네스까지 함께 공개됐습니다. 다만 FP8 가중치만 수백 GB라 개인 PC보다는 다중 GPU 서버용입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드 직접 확인 + GPUJournal 보도"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/perplexity-ai/hydra-1-flash.png",
+    "specs": {
+      "params": "321B MoE(8/288 전문가 활성)",
+      "license": "MIT",
+      "modality": "텍스트(웹 리서치·에이전트)"
+    },
+    "links": [
+      {
+        "label": "perplexity-ai/hydra-1-flash",
+        "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+        "type": "huggingface"
+      },
+      {
+        "label": "perplexityai/hydra (하네스·CLI)",
+        "url": "https://github.com/perplexityai/hydra",
+        "type": "github"
+      },
+      {
+        "label": "GPUJournal",
+        "url": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-openai-foundation-200m-grants",
     "date": "2026-12-17",
     "category": "AI·IT",
@@ -129,6 +164,46 @@
         "label": "LoyalAI/loyal-6gb",
         "url": "https://huggingface.co/LoyalAI/loyal-6gb",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-linux-dirty-wrap-cve-2026-145930",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "리눅스 커널 'Dirty Wrap'(CVE-2026-145930)…v4.20 이후 전 커널 권한 상승, 컨테이너 탈출도",
+    "summary": "kTLS 모듈 결함으로 일반 사용자가 읽기만 가능한 파일의 페이지 캐시를 덮어써 root를 얻을 수 있으며, 6개 주요 배포판 기본 설정에서 익스플로잇이 확인됐습니다. 수정은 v7.4-rc6과 안정 버전 6.1.195·6.6.165·6.12.122·6.18.68·7.3.9에 반영됐습니다.",
+    "why": "2018년부터 들어 있던 결함이라 영향 범위가 넓고, AWS의 Ubuntu 22.04·24.04·SLES 16.1에서는 컨테이너 안에서도 도달 가능하다고 해 서버 운영자는 커널 업데이트가 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "oss-security 메일링 리스트 원문(kernel.org CNA 지정 CVE) 확인"
+    },
+    "image": "https://seclists.org/images/oss-sec-img.png",
+    "links": [
+      {
+        "label": "oss-security 공지",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-kakao-hearts-agent",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "[보도] 카카오 AI 에이전트 '카나나 스페이스'→'하츠'로 이름 바꿔 29일 시범 서비스",
+    "summary": "전자신문 단독 보도에 따르면 카카오가 개인용 AI 에이전트를 '하츠'라는 이름으로 29일 일부 사전 신청자에게 시범 제공하고 정식 출시는 내년 1분기로 잡았습니다. 카카오 측은 '하츠'를 브랜드명으로 검토 중이며 CBT 일정은 미정이라고 밝혔습니다.",
+    "why": "네이버 '버드', 오픈AI '닷츠', 메타 '뮤즈'에 이어 카카오톡 기반 에이전트가 경쟁에 합류합니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "전자신문 단독 보도, 카카오는 이름·일정 '검토 중' 입장으로 공식 확정 아님"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.a63d34db729046d0bb8f3888759a9d93_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261217000160",
+        "type": "source"
       }
     ]
   },
@@ -314,6 +389,89 @@
       {
         "label": "Digital Music News",
         "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-canada-c22-lawful-access-royal-assent",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "캐나다 감청 접근법 C-22 발효…메타데이터 최대 6개월 보관 의무, VPN 업체 이탈 선언",
+    "summary": "캐나다 공공안전부는 경찰·CSIS의 가입자 정보 접근과 지정 사업자의 기술적 접근 의무를 담은 Lawful Access Act(C-22)가 12월 16일 왕실 재가를 받았다고 발표했습니다. 상원이 넣은 프라이버시 안전장치는 정부가 거부했다는 비판이 나옵니다.",
+    "why": "통신·인터넷 사업자에 메타데이터 보관과 접근 협조를 요구하는 법이라, Windscribe 등 일부 VPN 업체가 캐나다 철수를 밝히는 등 업계 반발이 큽니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "캐나다 정부 보도자료 + 의회 LegisInfo + 마이클 가이스트 분석"
+    },
+    "links": [
+      {
+        "label": "Public Safety Canada",
+        "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html",
+        "type": "source"
+      },
+      {
+        "label": "LegisInfo C-22",
+        "url": "https://www.parl.ca/LegisInfo/en/bill/45-1/c-22",
+        "type": "source"
+      },
+      {
+        "label": "Windscribe 블로그",
+        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-anthropic-sign-in-with-claude-mhs-arm",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "앤트로픽 'Sign in with Claude' 베타…Arm과 AI 에이전트 기기 제어 표준 MHS 확대",
+    "summary": "Free·Pro·Max·Ultra·Team 요금제에서 지원 플러그인에 Claude 계정으로 가입·로그인할 수 있게 됐고, 개발자는 Claude Console에서 자기 앱에 붙일 수 있습니다. 같은 날 Arm이 에이전트가 물리 장비를 안전하게 조작하도록 하는 Model Hardware Standard(MHS, 연구 프리뷰)의 공동 개발사로 참여해 네트워크 단위 기기 군 제어로 넓힌다고 발표했습니다.",
+    "why": "AI 계정이 '소셜 로그인' 역할로 확장되고, 에이전트가 로봇·센서 같은 실물 장비를 다루는 표준 경쟁이 본격화하는 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Claude 공식 체인지로그 + 앤트로픽 공식 뉴스 + 9to5Mac 보도"
+    },
+    "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+    "links": [
+      {
+        "label": "Claude 체인지로그",
+        "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+        "type": "source"
+      },
+      {
+        "label": "앤트로픽: MHS with Arm",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "type": "source"
+      },
+      {
+        "label": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-anthropic-17b-chip-financing",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "[보도] 앤트로픽, 엔비디아 칩 구매용 170억 달러 자금 조달 협상",
+    "summary": "블룸버그·로이터에 따르면 앤트로픽이 골드만삭스·아폴로·블랙스톤과 엔비디아 칩 구매를 위한 약 170억 달러 규모 자금 조달을 초기 협상 중이며, 규모와 구조는 바뀔 수 있고 내년 초 마무리가 예상됩니다.",
+    "why": "프런티어 AI 기업들이 지분 대신 부채로 GPU를 확보하는 흐름이 커지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "로이터(Investing.com 게재)·Business Times·The Next Web 등 복수 보도, 회사 공식 확인은 없음"
+    },
+    "links": [
+      {
+        "label": "Reuters (Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
+        "type": "source"
+      },
+      {
+        "label": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips",
         "type": "source"
       }
     ]
@@ -1004,6 +1162,80 @@
       {
         "label": "앤트로픽 발표",
         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-ios-camera-permission-bypass-cve-2026-86990",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "iOS '허용 안 함' 눌러도 카메라 접근되던 버그(CVE-2026-86990) 공개",
+    "summary": "보안 연구자가 권한이 거부된 샌드박스 앱이 애플 '측정' 앱용 카메라 소스 토큰을 보내 실시간 카메라 프레임을 받을 수 있었다고 공개했습니다. 카메라 데몬이 토큰을 보낸 앱이 실제 소유자인지 확인하지 않은 것이 원인이라고 설명합니다.",
+    "why": "iOS 권한 모델의 핵심인 카메라 차단이 우회된 사례로, 최신 iOS 업데이트 적용 여부를 확인할 만합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 원문(dbg.re, CVE 번호 명시) 확인, 애플 보안 공지와의 대조는 미완"
+    },
+    "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
+    "links": [
+      {
+        "label": "dbg.re 원문",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-internlm-sage-decision-1-5",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "InternLM 'Sage-Decision-1.5' 0.8B~27B 오픈 웨이트…텍스트 대신 확률로 답하는 결정 모델, Apache 2.0",
+    "summary": "상태·질문·이미지를 받아 여러 질문의 확률을 한 번의 순전파로 내놓는 멀티모달 결정 모델 계열로, 0.8B·2B·4B·9B·27B 다섯 크기를 Apache 2.0으로 공개했습니다. 커뮤니티 GGUF 변환본도 이미 올라왔습니다.",
+    "why": "엔비디아 Nemotron 3.5 Decision과 같은 '에이전트용 판단 전용 모델' 흐름으로, 작은 크기는 로컬에서 도구 선택·분류·라우팅용으로 쓰기 좋습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 컬렉션·모델 목록(2026-12-15 생성, Apache 2.0 태그) 확인 + globalfeed.ai 해설"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/collections/internlm/sage-decision-15-6b20fe642f7c16f306ef2a8f.png",
+    "specs": {
+      "params": "0.8B / 2B / 4B / 9B / 27B",
+      "license": "Apache 2.0",
+      "modality": "텍스트·이미지 → 확률"
+    },
+    "links": [
+      {
+        "label": "internlm/Sage-Decision-1.5 컬렉션",
+        "url": "https://huggingface.co/collections/internlm/sage-decision-15",
+        "type": "huggingface"
+      },
+      {
+        "label": "mradermacher/Sage-Decision-1.5-27B-GGUF",
+        "url": "https://huggingface.co/mradermacher/Sage-Decision-1.5-27B-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "globalfeed.ai 해설",
+        "url": "https://globalfeed.ai/en/answering-with-a-probability-in-one-pass-how-was-internlms-sage-decision-1-5-trained/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-allstate-ai-attacks-update",
+    "date": "2026-12-15",
+    "category": "AI·IT",
+    "title": "[업데이트] 올스테이트 \"수주간 AI 도구로 거의 끊임없이 공격받아\"…장기 장애 원인 공개",
+    "summary": "올스테이트가 고객 공지에서 지난 몇 주간 시스템 침입·마비를 노린 AI 도구의 공격을 거의 계속 받았고, 방어 과정에서 일부 고객 서비스 시스템을 순차적으로 중단해야 했다고 밝혔습니다. 연체료 환불과 만료 보험 복원, 추가 피해 보상도 약속했습니다.",
+    "why": "앞서 원인을 밝히지 않던 장기 전산 장애가 AI 기반 사이버 공격 때문이었다고 회사가 처음 공식 설명한 것입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "올스테이트 공식 서비스 공지(12/15) 확인"
+    },
+    "links": [
+      {
+        "label": "Allstate 공지",
+        "url": "https://www.allstate.com/serviceupdate",
         "type": "source"
       }
     ]
