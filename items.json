@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-17-woori-sc-bank-hack-big4-all-breached",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "우리은행·SC제일은행도 해킹으로 개인정보 유출…4대 시중은행 모두 피해, 금융위 22일 5대 금융 소집",
+    "summary": "우리은행 외부 제휴서비스 신청 시스템이 해킹돼 신청인 738건·은행 직원 1만3,437건 등 총 1만4,175건(성명·사용자 ID·전화번호·이메일)이 유출됐고, 주민번호·금융정보는 유출되지 않았다고 연합뉴스가 보도했습니다. SC제일은행은 13일 인터넷뱅킹 부가서비스에서 고객 236명의 이용자 번호·입출금 계좌번호가 유출됐다고 공시했습니다.",
+    "why": "KB국민·신한·하나에 이어 우리은행까지 피해를 보며 4대 시중은행이 모두 해킹 피해를 입었고(연합뉴스), AI를 활용한 공격으로 파악됐다는 보도가 나왔습니다. 뉴스1에 따르면 금융위는 22일 5대 금융지주·계열 은행을 소집해 보안 대책을 점검합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·뉴시스·뉴스1·파이낸셜뉴스 독립 보도 확인, SC제일은행 건은 은행 홈페이지 공시 기반 보도"
+    },
+    "image": "https://img8.yna.co.kr/photo/cms/2026/06/13/10/PCM20260613000010990_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스: 우리은행 1만4천건 유출",
+        "url": "https://www.yna.co.kr/view/AKR20261217100151002",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스: SC제일은행 236명",
+        "url": "https://www.yna.co.kr/view/AKR20261217103251002",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스: 4대 은행 모두 피해(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261217145451002",
+        "type": "source"
+      },
+      {
+        "label": "뉴스1: 금융위 5대 금융 소집",
+        "url": "https://www.news1.kr/finance/general-finance/6390858",
+        "type": "source"
+      },
+      {
+        "label": "뉴시스",
+        "url": "https://www.newsis.com/view/NISI20261217_0021571885",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-samsung-texas-133b",
     "date": "2026-12-17",
     "category": "한국 IT",
@@ -262,6 +302,50 @@
       {
         "label": "머니투데이",
         "url": "https://www.mt.co.kr/tech/2026/12/17/2026121712562322556",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-meta-muse-video-2-muse-image-2",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "메타 'Muse Video 2'·'Muse Image 2' 공개…소리 포함 최대 30초 영상, API 초당 0.08달러",
+    "summary": "메타가 영상 생성 모델 Muse Video 2와 이미지 생성·편집 모델 Muse Image 2를 공개했습니다(현지 12월 16일). Muse Video 2는 요청당 4~30초 길이의 소리 포함 클립을 만들고, 이미지·영상·오디오 레퍼런스, 이어 만들기(previous_video), 영상 편집(reference_videos)을 지원합니다. Muse 앱과 Meta Model API에서 쓸 수 있으며 가격은 영상 입출력 초당 0.08달러, 이미지 장당 0.01달러입니다.",
+    "why": "메타가 자체 프런티어급 영상·이미지 생성 모델을 앱과 API로 동시에 내놓으며 영상 생성 경쟁에 본격 합류했습니다. 대사·효과음 동기화와 샷 이어가기를 내세운 에이전트용 API라는 점도 눈에 띕니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Meta AI 리서치 공식 블로그·Meta 뉴스룸·개발자 문서 확인, The Decoder·TechCrunch 독립 보도"
+    },
+    "image": "https://research.meta.ai/articles/introducing-muse-image-and-video-2/social/muse-video2-image2-social-v1.webp",
+    "specs": {
+      "modality": "텍스트·이미지·영상·오디오 → 영상(소리 포함) / 이미지",
+      "price": "영상 $0.08/초, 이미지 $0.01/장"
+    },
+    "links": [
+      {
+        "label": "Meta AI 공식 블로그",
+        "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+        "type": "source"
+      },
+      {
+        "label": "Meta 뉴스룸",
+        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "type": "source"
+      },
+      {
+        "label": "Muse Video API 문서",
+        "url": "https://dev.meta.ai/docs/muse-video",
+        "type": "source"
+      },
+      {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+        "type": "source"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
         "type": "source"
       }
     ]
