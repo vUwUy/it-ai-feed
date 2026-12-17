@@ -55,6 +55,30 @@
     ]
   },
   {
+    "id": "2026-12-17-php-critical-security-release-notice",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "PHP, 12월 17일 '치명(CRITICAL)' 등급 보안 릴리스 예고…지원 중인 전 버전 대상",
+    "summary": "PHP 보안팀이 12월 17일 14:00~14:30 UTC(한국시간 23:00~23:30)에 지원 중인 모든 PHP 버전의 보안 취약점을 고치는 릴리스를 낸다고 공지했습니다. 최고 심각도는 CRITICAL이며, CRITICAL 이슈는 기본값이 아닌 설정이나 흔치 않은 구성에서만 해당된다고 밝혔습니다.",
+    "why": "10월 PHP2Shell 사태 때 국내 취약 서버가 대규모로 노출됐던 만큼, PHP 서버 운영 시 오늘 밤 릴리스 직후 패치할 준비가 필요합니다. 기술 세부사항과 수정 버전 번호는 릴리스와 함께 공개됩니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "php.net 공식 공지(16 Dec 2026) + php.webmaster 메일링 리스트 공지 확인"
+    },
+    "links": [
+      {
+        "label": "php.net 공식 공지",
+        "url": "https://www.php.net/",
+        "type": "source"
+      },
+      {
+        "label": "php.webmaster 공지",
+        "url": "http://news-web.php.net/php.webmaster/34391",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-openai-foundation-200m-grants",
     "date": "2026-12-17",
     "category": "AI·IT",
@@ -266,6 +290,30 @@
       {
         "label": "HN 토론",
         "url": "https://news.ycombinator.com/item?id=50920167",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-annas-archive-shutdown",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "섀도 라이브러리 '안나의 아카이브' 사실상 폐쇄…\"단속 조치로 서버 접근 차단\"",
+    "summary": "Anna's Archive 운영진이 사이트에 \"단속 조치로 보이는 일로 서버에 접근할 수 없게 됐다. 이것이 Anna's Archive의 끝이 될 것\"이라는 메시지를 올렸습니다. 데이터 대부분은 자원봉사자와 '소수의 기업'이 이미 백업해 두었다고 밝혔고, 아직 책임을 주장한 권리자 단체나 수사기관은 없습니다(TorrentFreak).",
+    "why": "대형 도서·논문 섀도 라이브러리로, AI 학습 데이터 출처 논란에서 자주 거론돼 온 곳입니다. 저작권 단속과 AI 학습 데이터 생태계에 미칠 파장이 큽니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "사이트 공지(운영진 메시지) 인용한 TorrentFreak + Digital Music News, CyberInsider 등 복수 보도 확인. 단속 주체는 미확인"
+    },
+    "links": [
+      {
+        "label": "TorrentFreak",
+        "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+        "type": "source"
+      },
+      {
+        "label": "Digital Music News",
+        "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
         "type": "source"
       }
     ]
