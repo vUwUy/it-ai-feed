@@ -1,5 +1,91 @@
 [
   {
+    "id": "2026-12-18-ollama-molmoweb2-official",
+    "date": "2026-12-18",
+    "category": "로컬 AI",
+    "title": "[업데이트] Ollama, Ai2 오픈 브라우저 에이전트 'MolmoWeb 2' 4종(2B~27B) 공식 지원",
+    "summary": "Ai2의 스크린샷 기반 오픈 웹 에이전트 MolmoWeb 2가 Ollama 공식 라이브러리에 올라왔으며, 2B(2.0~2.6GB)·4B(3.4~4.4GB)·9B(6.6~9.8GB)·27B(18~23GB) 4개 크기(256K 컨텍스트, 텍스트·이미지 입력)와 MLX 태그를 ollama run molmoweb2 한 줄로 실행할 수 있습니다. Ollama v0.40.24 프리릴리스(rc0~rc2)에도 MolmoWeb 2 브라우저 액션 렌더러 지원이 추가됐습니다.",
+    "why": "별도 서빙 세팅 없이 개인 PC·맥에서 로컬 브라우저 자동화 에이전트를 바로 띄워 테스트할 수 있게 됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ollama 공식 라이브러리·태그 페이지 + GitHub 릴리스 확인"
+    },
+    "image": "https://ollama.com/public/og.png",
+    "specs": {
+      "params": "2B / 4B / 9B / 27B",
+      "memory": "2.0GB~23GB",
+      "context": "256K",
+      "modality": "텍스트·이미지→브라우저 액션"
+    },
+    "links": [
+      {
+        "label": "Ollama 라이브러리",
+        "url": "https://ollama.com/library/molmoweb2",
+        "type": "source"
+      },
+      {
+        "label": "Ollama v0.40.24-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+        "type": "github"
+      },
+      {
+        "label": "Ai2 MolmoWeb 2 블로그",
+        "url": "https://allenai.org/blog/molmoweb2",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-korea-gov-cybersecurity-ai-model-jan-2027",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "정부, '선제적 사이버보안 종합대책' 발표…보안 특화 AI 내년 1월 조기 투입·해킹 법정형 2배 상향",
+    "summary": "과기정통부·개인정보위 등이 내년 7월 완료 예정이던 국산 보안 특화 AI 중간 모델을 내년 1월 주요 기반시설·ISMS 기업·정부 시스템 취약점 점검에 조기 투입하고(외산 프런티어 모델 병행 검토), 정보통신망 해킹 법정형 상한을 징역 5→10년(주요 기반시설 10→20년)으로 2배 높입니다. 해킹 도구 제작·판매 처벌 근거 마련과 중소기업 1만 곳 대상 500억 원 보안 지원, 양자내성암호 도입 기업 과징금 감경 검토도 포함됐습니다.",
+    "why": "AI 기반 해킹 급증에 대응해 국산 보안 AI의 현장 실전 투입 시점을 반년 앞당기고 처벌과 중소기업 방어 지원을 함께 강화했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "조선비즈·전자신문·디지털데일리 등 복수 언론 보도 확인"
+    },
+    "image": "https://biz.chosun.com/resizer/v2/A3RXCNOEJJJU5MMDGHH6OZZVNU.JPG?auth=35ff0b8098922e4a432d61b45f2fba3af338407731a8c58138b59661aacb1442&width=1200&height=630&smart=true",
+    "links": [
+      {
+        "label": "조선비즈",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/18/4CFYTTD7G5HO5BBE4CW5DXQD3M/",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261218000224",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-estsoft-locallip-live-neurips",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "이스트소프트, NeurIPS 2026서 온디바이스 경량 립싱크 AI '로컬립 라이브' 공개",
+    "summary": "7,800만(78M) 파라미터 경량 모델로 외부 GPU 서버나 인터넷 없이 팬리스 애플 M4 맥북 에어 오프라인 환경에서 프레임당 28.3ms(초당 33프레임) 실시간 립싱크 영상을 생성합니다. 호주 시드니 NeurIPS 2026 워크숍에서 비행기 모드 노트북으로 시연했으며 자사 '페르소 더빙'에 상용 적용할 계획입니다.",
+    "why": "실시간 영상 아바타·더빙의 병목이던 클라우드 GPU 의존도를 낮추고 일반 노트북 오프라인 구동 가능성을 입증했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NeurIPS 2026 공식 초록 페이지 + 전자신문 보도 확인"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.e47397cebfea4a6fbfc8898f926ceb40_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261218000229",
+        "type": "source"
+      },
+      {
+        "label": "NeurIPS 2026 공식 페이지",
+        "url": "https://neurips.cc/virtual/2026/loc/sydney/162444",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-sk-hynix-hbm-stco-iedm",
     "date": "2026-12-17",
     "category": "한국 IT",
@@ -117,6 +203,56 @@
     ]
   },
   {
+    "id": "2026-12-18-magnolia-free-post-quantum-ca",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "유럽 운영 무료 양자내성 인증기관(CA) 'Magnolia' 발표…머클 트리 인증서 무료 발급",
+    "summary": "Geomys가 유럽에서 운영하는 공개 양자내성(post-quantum) 인증기관 Magnolia를 공개했습니다. 별도 가입 없이 ACME를 통해 머클 트리 인증서(MTC)를 전 세계에 영구 무료 발급하는 것이 목표이며, 현재 Chrome Canary에서 실험용 인증서를 테스트할 수 있습니다.",
+    "why": "양자컴퓨터 대비 웹 TLS 암호 전환에서 인증서 크기·발급 비용 부담을 줄이는 공개 무료 인프라가 본격화되고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Magnolia 공식 블로그 확인 + HN 토론"
+    },
+    "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
+    "links": [
+      {
+        "label": "Magnolia 공식 블로그",
+        "url": "https://blog.magnolia-ca.eu/hello/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50942178",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-lg-ai-research-cad-agent-pcb",
+    "date": "2026-12-17",
+    "category": "한국 IT",
+    "title": "LG AI연구원, 글로 지시하면 PCB 배치·배선·DRC까지 수행하는 'CAD Agent' 공개",
+    "summary": "엔지니어가 터미널에 자연어로 요구사항을 입력하면 LLM이 자체 하네스(설계 명령 50개·강화학습 배선 정책·KiCad 9 기반 PCBWorld 엔진)로 PCB 부품 배치·배선·설계 규칙 검사(DRC)까지 수행하는 CAD Agent를 공개했습니다. 시연 보드 2종 모두 전 넷(Net)을 연결하고 DRC 오류·경고 0건을 기록했으며 결과는 표준 .kicad_pcb 파일로 저장됩니다.",
+    "why": "소프트웨어 코딩 에이전트처럼 하드웨어 회로기판 설계에도 '말하는 설계' 에이전트 워크플로가 적용되기 시작했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LG AI연구원 공식 블로그 + 뉴스핌 보도 확인"
+    },
+    "image": "https://www.lgresearch.ai/data/upload/image/blog/556ece76-f335-4437-b1a2-c5972d6598fb.jpg?v=20261217",
+    "links": [
+      {
+        "label": "LG AI연구원 공식 블로그",
+        "url": "https://www.lgresearch.ai/blog/view?seq=765",
+        "type": "source"
+      },
+      {
+        "label": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261218000596",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-keycloak-cve-2026-127227",
     "date": "2026-12-17",
     "category": "AI·IT",
@@ -141,6 +277,35 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50942394",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-google-search-desktop-login-page-4",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "구글 데스크톱 검색, 비로그인 시 4페이지(30건 이후)부터 로그인 요구",
+    "summary": "데스크톱 브라우저(Chrome·Firefox, 시크릿·게스트 모드 포함)에서 구글 계정 없이 검색할 때 3페이지까지만 표시되고 4페이지부터 로그인을 요구하기 시작했습니다. 모바일 브라우저는 영향이 없으며 스크래퍼 차단 목적인 것으로 보이나 Semrush 등 SEO 순위 추적 도구들이 차질을 빚고 있습니다.",
+    "why": "웹 스크래핑을 막으려는 조치가 일반 비로그인 사용자와 검색 생태계 도구들의 접근성까지 제약하는 흐름을 보여줍니다. HN(390점·댓글 226개)에서도 오픈 웹 폐쇄 우려가 이어졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "The Verge 직접 검증 + Search Engine Roundtable·Android Authority 독립 보도"
+    },
+    "links": [
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+        "type": "source"
+      },
+      {
+        "label": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50928360",
         "type": "source"
       }
     ]
@@ -191,6 +356,36 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50940265",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-anthropic-claude-quick-write-voice-mode",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "앤트로픽, Claude 데스크톱 'Quick Write' 베타·음성 모드 50개 언어·실시간 번역 베타 공개",
+    "summary": "Mac·Windows·Linux Claude 데스크톱 앱에서 단축키를 누른 채 말하면 이메일·메신저 등 대부분 앱과 웹사이트에 텍스트가 바로 입력·다듬어지는 Quick Write 베타를 출시했습니다. 음성 모드는 15개→50개 언어, 받아쓰기는 23개→60개 언어로 늘었고 iOS·Android 실시간 번역 베타(Pro·Max·Ultra)도 열렸습니다.",
+    "why": "별도 복사·붙여넣기 없이 OS 전반에서 음성으로 초안·편집까지 처리하게 되면서 빅테크 간 음성 AI 에이전트 경쟁이 데스크톱 작업 흐름으로 번졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "앤트로픽 공식 블로그 + CNBC·The Verge 보도 확인"
+    },
+    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+    "links": [
+      {
+        "label": "Anthropic 공식 블로그",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
         "type": "source"
       }
     ]
@@ -949,6 +1144,55 @@
       {
         "label": "Digital Music News",
         "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-physical-intelligence-pi1",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "Physical Intelligence, 행동 통합 사전학습 범용 로봇 모델 'π1' 공개",
+    "summary": "로봇 행동을 이미지·영상·텍스트와 동등한 1급 모달리티로 함께 사전학습(action-native multi-modal pre-training)한 범용 로봇 파운데이션 모델 π1을 발표했습니다. 300개 이상 절차 생성 과제와 1만 회 이상 에피소드(600시간) 평가에서 기존 모델 대비 과제 진행률과 시간당 성공 처리량이 크게 늘었습니다.",
+    "why": "기존 VLM 위에 로봇 제어를 얹던 방식에서 벗어나 물리 행동과 의미 추론을 사전학습 단계부터 통합해 장기 복합 작업(long-horizon) 한계를 넓혔습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Physical Intelligence 공식 블로그 확인 + HN 토론"
+    },
+    "image": "https://physicalintelligence.company/images/og/og.png",
+    "links": [
+      {
+        "label": "Physical Intelligence 블로그",
+        "url": "https://www.pi.website/blog/pi1",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50945268",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-gmail-send-as-third-party-staying",
+    "date": "2026-12-16",
+    "category": "AI·IT",
+    "title": "Gmail, 서드파티 계정 '다른 주소로 보내기(Send as)' 지원 종료 철회",
+    "summary": "구글이 이용자 피드백을 반영해 Gmail이 아닌 외부 이메일 주소의 'Send as(다른 주소로 보내기)' 기능 지원 종료 계획을 철회하고, 개인 Google 계정과 Google Workspace 모두에서 계속 지원한다고 공식 안내를 업데이트했습니다. 다만 웹 Gmailify와 POP 메일 가져오기 변경 계획은 그대로 유지됩니다.",
+    "why": "자체 도메인·외부 메일을 Gmail에서 묶어 쓰던 이용자들의 발신 워크플로가 끊길 우려가 해소됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Google Gmail 공식 고객센터 공지 확인"
+    },
+    "links": [
+      {
+        "label": "Google Gmail 고객센터",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50931799",
         "type": "source"
       }
     ]
