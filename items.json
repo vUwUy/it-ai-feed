@@ -65,6 +65,164 @@
     ]
   },
   {
+    "id": "2026-12-18-nvidia-torch-tensorrt-rtx-diffusion",
+    "date": "2026-12-18",
+    "category": "로컬 AI",
+    "title": "엔비디아, Torch-TensorRT-RTX로 RTX GPU 디퓨전 이미지 생성 최대 3.30배 가속…피크 VRAM 약 25% 절감",
+    "summary": "엔비디아가 17일(현지시간) torch.export와 Torch-TensorRT-RTX를 결합해 Hugging Face Diffusers 파이프라인의 디퓨전 모델을 가속하는 워크플로를 공개했습니다. NVIDIA RTX PRO 6000 Blackwell Workstation Edition에서 FLUX.2 Klein 4B 및 FLUX 3 Image Klein(FP8 양자화 포함) 기준 PyTorch eager 대비 이미지 생성 속도를 최대 3.30배 높이고 피크 GPU 메모리를 약 4분의 1 줄였으며, TensorRT-RTX 1.7·1.8 데모 저장소에서 실행 가능한 Jupyter 노트북을 제공합니다.",
+    "why": "표준 Diffusers 파이프라인을 유지한 채 사전 컴파일 엔진만 교체해 로컬 이미지 생성·편집과 영상 복원 디퓨전 워크플로의 지연시간과 VRAM 부담을 크게 낮출 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NVIDIA Technical Blog 공식 기술 포스트 확인"
+    },
+    "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/torch-tensorrt-rtx-diffusion-featured.webp",
+    "specs": {
+      "modality": "이미지 생성·디퓨전 (FP8)",
+      "compute": "NVIDIA RTX GPU (Blackwell 등)"
+    },
+    "links": [
+      {
+        "label": "NVIDIA Technical Blog",
+        "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-msit-ai-basic-act-hearing",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "과기정통부 'AI기본법 제도개선 방안' 공청회…고영향 AI 운용자 고지·고성능 AI 사고 보고 신설",
+    "summary": "과학기술정보통신부가 18일 서울 포스트타워 공청회에서 산·학·시민사회 연구반이 마련한 AI기본법 제도개선 방안을 공개했습니다. 병원·은행·채용기업 등 고영향 AI 활용 기관을 '운용자'로 규정해 AI 활용 고지와 사람의 관리·감독 의무를 부여하고, 업무상 딥페이크 게시자의 AI 생성 사실 표시 의무화와 고성능 AI 모델 개발사의 중대 안전사고 정부 보고 의무 신설을 내년 상반기 개정안 과제로 제시했습니다.",
+    "why": "모델 개발사·시스템 개발사·서비스 제공사·운용자로 책임을 세분화해 AI기본법 시행에 따른 현장 불확실성과 안전 규제 공백을 동시에 정리하는 분기점입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "과기정통부 공청회, 전자신문 + ZDNet Korea 교차 확인"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.ad0ee414edae46c88632eaeb4b7fc7f0_P1.png",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261218000264",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261218152813",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-msit-agentic-ai-connect-2026",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "과기정통부 '에이전틱 AI 커넥트 2026' 개최…내년 AI 에이전트·도구 1,000개 유통·193억 R&D 연계",
+    "summary": "과기정통부와 NIA가 18일 서울 코엑스 마곡에서 '에이전틱 AI 커넥트 2026'을 열고 내년 개방형 마켓플레이스를 통한 AI 에이전트·도구 1,000개 이상 유통과 193억 원 규모 R&D 연계 기술 개발 계획을 밝혔습니다. 지난 4월 출범한 민·관 '에이전틱 AI 얼라이언스'는 8개월 만에 회원사 335곳·누적 참여 1,124명으로 늘었으며, AI 에이전트가 상품 탐색부터 구매·결제까지 대행하는 서비스 실증도 추진합니다.",
+    "why": "글로벌 빅테크가 국내 유통·여행 플랫폼과 에이전트 연동을 확대하는 가운데, 정부와 국내 산업계가 국산 에이전틱 AI 유통·실증 생태계 구축에 속도를 내고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "과기정통부 공식 보도자료 + ZDNet Korea 교차 확인"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/18/8c36a1b91a79ea737cb0ca20adf2e527.png",
+    "links": [
+      {
+        "label": "과기정통부 보도자료",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794444",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261218141604",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-modu-ai-3day-stats-update",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "[업데이트] '모두의 AI' 출시 사흘간 일평균 203만 3,000명 접속·활성 이용자 63만 1,000명…오류 개선 추진",
+    "summary": "과학기술정보통신부가 15일 출시한 전 국민 AI 서비스 '모두의 AI'의 사흘간 집계 결과 일평균 전체 이용자 203만 3,000명, 실제 질문·명령어를 입력한 활성 이용자 63만 1,000명을 기록했다고 18일 밝혔습니다. 누적 앱 다운로드 120만 1,000건, 카카오 '톡톡박사' 누적 가입자 123만 5,000명이며, 연산·추론·한국사 답변 정확도 지적에 대해 국내 데이터·실시간 검색 확대로 개선하고 내년 2,500억 원 지원과 이용 실적별 GPU 차등 배분을 추진합니다.",
+    "why": "출시 직후 대규모 국민 트래픽이 몰린 가운데 실사용 지표와 함께 답변 정확도 개선·내년 2,500억 원 예산 투입 계획이 구체화됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "과기정통부 발표, ZDNet Korea + 연합뉴스 교차 확인"
+    },
+    "image": "https://image.zdnet.co.kr/2026/12/14/41cf3ff53dc172d8a032a875aca7f8b1.jpg",
+    "links": [
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261218151227",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218116500017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-micron-ny-hbm-packaging-fab",
+    "date": "2026-12-18",
+    "category": "AI·IT",
+    "title": "마이크론, 美 뉴욕에 첫 HBM 패키징 팹 250억 달러 투자…FY27 1분기 매출 366% 급증·내년 HBM 완판",
+    "summary": "마이크론이 미국 뉴욕주 마시에 250억 달러(약 33조 5,000억 원)를 투자해 미국 내 첫 HBM 첨단 패키징 시설을 짓고 2031년부터 양산에 들어간다고 발표했습니다. 인근 울프스피드 기존 팹 클린룸 일부를 임대해 2028년까지 패키징 R&D·시생산 라인을 먼저 세우며, 같은 날 발표한 FY27 1분기 매출은 전년 대비 366% 증가한 636억 1,000만 달러로 사상 최대를 기록했고 내년 HBM 물량 완판과 2028년까지의 공급 부족을 전망했습니다.",
+    "why": "미국 내 D램 생산부터 HBM 패키징까지 완결 체계를 구축하는 초대형 투자로, 삼성전자·SK하이닉스와의 HBM 패권 경쟁과 미국 현지 생산 압박이 한층 커졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "마이크론 공식 보도자료 + ZDNet Korea + 연합뉴스 확인"
+    },
+    "image": "https://img9.yna.co.kr/photo/reuters/2026/12/17/PRU20261217030101009_P4.jpg",
+    "links": [
+      {
+        "label": "마이크론 공식 보도자료",
+        "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory",
+        "type": "source"
+      },
+      {
+        "label": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261218074044",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218016751009",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-meta-muse-realtime-voice",
+    "date": "2026-12-18",
+    "category": "AI·IT",
+    "title": "메타, 실시간 음성 에이전트 모델 'Muse Realtime Voice' 공개…AA 지수 87점·시간당 $1.41",
+    "summary": "메타가 17일(현지시간) 음성-음성(speech-to-speech) 에이전트 모델 'Muse Realtime Voice'를 Meta Model API로 공개했습니다. Artificial Analysis Speech-to-Speech Index에서 87점을 기록하면서 입력 오디오 비용은 시간당 1.41달러($1.20 음성 + $0.21 Muse Ember 1.0 Max 토큰)로 낮췄으며, 백그라운드에서 텍스트 모델이나 외부 에이전트에 작업을 비동기 위임하면서도 대화를 끊김 없이 이어갑니다.",
+    "why": "구글 Gemini Live Duplex 1과 Thinking Machines Inkling Interaction 공개 직후 메타까지 저비용 실시간 음성 에이전트 API에 가세하며 음성 인터페이스 경쟁이 본격화했습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Meta Research 공식 블로그 + SiliconANGLE 보도 확인"
+    },
+    "image": "https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp",
+    "specs": {
+      "modality": "음성-음성 (Speech-to-Speech)",
+      "price": "입력 오디오 $1.41/시간 (AA 기준)"
+    },
+    "links": [
+      {
+        "label": "Meta Research 공식 블로그",
+        "url": "https://research.meta.ai/blog/muse-realtime-voice",
+        "type": "source"
+      },
+      {
+        "label": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-korea-gov-cybersecurity-ai-model-jan-2027",
     "date": "2026-12-18",
     "category": "한국 IT",
@@ -85,6 +243,69 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261218000224",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-google-litert-v2-5-desktop-accelerators",
+    "date": "2026-12-18",
+    "category": "로컬 AI",
+    "title": "구글, LiteRT v2.5.0에 NVIDIA TensorRT RTX·Apple Core AI·Intel OpenVINO 백엔드 추가…Gemma 4 로컬 추론 가속",
+    "summary": "구글이 17일(현지시간) 온디바이스 추론 런타임 LiteRT(v2.5.0)에 NVIDIA TensorRT RTX·Apple Core AI·Intel OpenVINO 데스크톱 가속기 백엔드 3종을 추가했습니다. RTX 5080에서 Gemma 4 26B-A4B(64k 컨텍스트)가 llama.cpp 대비 prefill 1.6배·decode 1.4배 빠르고(최대 256k 지원), 애플과 공동 개발한 Core AI 백엔드는 M4 Pro 맥북 프로의 Neural Engine에서 Gemma 4 E2B 문서 요약을 GPU 대비 1.5배 빠르게·13.2배 적은 전력으로 처리합니다.",
+    "why": "하나의 포터블 런타임으로 윈도 RTX GPU, 맥 Apple Neural Engine, 인텔 NPU를 모두 가속할 수 있어 데스크톱·노트북 로컬 LLM의 실전 효율을 크게 끌어올렸습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Google Developers 공식 블로그 + GitHub LiteRT v2.5.0 릴리스 확인"
+    },
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg",
+    "specs": {
+      "compute": "NVIDIA RTX · Apple ANE · Intel NPU"
+    },
+    "links": [
+      {
+        "label": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+        "type": "source"
+      },
+      {
+        "label": "google-ai-edge/LiteRT v2.5.0",
+        "url": "https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-general-reasoning-relic-y2k-20b",
+    "date": "2026-12-18",
+    "category": "로컬 AI",
+    "title": "General Reasoning, 지식 컷오프 1999년 12월 31일 '시점 고정' 오픈 모델 'Relic-Y2K-20B-Chat' 공개(Apache 2.0)",
+    "summary": "General Reasoning이 2000년 1월 1일 이전 텍스트만으로 사전학습한 20B 파라미터 오픈 웨이트 모델 'Relic-Y2K-20B-Chat'(Apache 2.0)을 공개했습니다. 21세기 지식이 전혀 없는 시점 고정(point-in-time) 모델로, 장기 예측이나 과학 가설의 타당성을 실제 21세기 역사 결과와 대조해 사후 검증할 수 있으며 Hugging Face 가중치와 ChatY2K 웹 체험, API(입력 100만 토큰당 $0.10·출력 $0.30)를 함께 제공합니다.",
+    "why": "데이터 오염 없이 AI의 장기 예측력과 과학적 추론 능력을 실제 과거 시점에서 검증하려는 새로운 시점 고정(point-in-time) 오픈 모델 시도로 Hacker News에서도 주목받고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "General Reasoning 공식 블로그 + Hugging Face 모델 카드 확인"
+    },
+    "image": "https://gr.inc/releases/relic-social.png",
+    "specs": {
+      "params": "20B (Qwen3 아키텍처)",
+      "license": "Apache 2.0",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "General Reasoning 공식 블로그",
+        "url": "https://www.gr.inc/releases/relic",
+        "type": "source"
+      },
+      {
+        "label": "GeneralReasoning/Relic-Y2K-20B-Chat",
+        "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+        "type": "huggingface"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50946994",
         "type": "source"
       }
     ]
