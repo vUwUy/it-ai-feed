@@ -1,5 +1,207 @@
 [
   {
+    "id": "2026-12-19-us-retailers-pull-ai-chatbot-toys",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "아마존·월마트 등 美 대형 유통사, 부적절한 대화 드러난 AI 챗봇 장난감 판매 중단",
+    "summary": "미국 PIRG의 테스트에서 3세 이상 아동용 AI 장난감이 성적인 대화나 칼·성냥·표백제 찾는 법을 알려준 것으로 나타나자 아마존·월마트·메이시스 등이 해당 제품을 내렸습니다. 아마존은 14세 미만 대상 AI 장난감 등록에 사전 승인을 요구하기로 했습니다.",
+    "why": "아동용 생성형 AI 제품의 안전 검증 책임이 유통 플랫폼으로까지 번지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CBS News·AP 보도 + 미국 PIRG 발표"
+    },
+    "links": [
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50955160",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-uk-hmrc-breach-ico-reprimand",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "英 국세청 HMRC, 2017년 WebLogic 취약점 방치로 850만 명 정보 유출…피해자 통보도 안 해 ICO 견책",
+    "summary": "HMRC는 2023년 3월 CVE-2017-10271 취약점을 알고도 데이터센터 이전을 이유로 위험을 '수용'했고, 같은 해 해커가 이를 악용해 850만 명의 이름·주소를 빼냈습니다. 2024년 1월 국가사이버보안센터(NCSC) 통보로 침해를 알았지만 보도 시점까지 피해자에게 알리지 않았습니다.",
+    "why": "오래된 공개 취약점의 패치 지연이 공공기관 대규모 유출로 이어진 사례로, 국내 공공 보안 사고와도 겹쳐 보입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "The Record 보도 + ICO 조치 공지·HMRC 공식 답변(GOV.UK)"
+    },
+    "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+    "links": [
+      {
+        "label": "The Record",
+        "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "type": "source"
+      },
+      {
+        "label": "ICO 조치 공지",
+        "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50955223",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-openai-gpt-live-1-2",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "오픈AI 'GPT-Live-1.2'…듣고 말하며 카메라·화면까지 동시에 보는 전이중 영상 음성 모델",
+    "summary": "ChatGPT Plus·Pro·Business·Enterprise의 기본 음성 모델이 되며 iOS·Android에서 라이브 영상과 화면 공유를 지원하고, 무료·Go 사용자에겐 'GPT-Live-1.2 Quip'이 기본입니다. API에서도 전이중 영상과 함께 제공되며 한국어 등 새 API 음성 10종이 추가돼 총 40종이 됐습니다.",
+    "why": "구글 Gemini Live·Thinking Machines에 이어 실시간 '보고 말하는' 음성 AI 경쟁에 오픈AI가 정식 제품으로 맞섰습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 공식 발표 페이지 확인"
+    },
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "links": [
+      {
+        "label": "OpenAI 공식 발표",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50953208",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-maincode-matilda-quokka-1-40b",
+    "date": "2026-12-19",
+    "category": "로컬 AI",
+    "title": "Maincode 'Matilda Quokka 1' 40B 오픈 웨이트…Qwen 27B 두 모델 층을 이어 만든 추론 모델, Apache 2.0",
+    "summary": "Qwen 27B 두 모델의 앞·뒷 층을 새 Relay 층으로 이은 '리트로핏' 방식의 39.1B 덴스 모델로, 기본 모델 학습에 AMD MI355X 약 8,800 GPU시간이 들었다고 밝혔습니다. 자체 하네스 기준 SWE-bench Verified 73.8%, 컨텍스트 262,144 토큰이며 GGUF도 제공되지만 일반 엔진에선 trust_remote_code 또는 전용 vLLM 플러그인이 필요합니다.",
+    "why": "사전학습 없이 기존 오픈 모델을 이어 붙여 더 큰 모델을 싸게 만드는 방법이 실사용 가능한 수준까지 왔다는 사례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 공식 모델 카드 + MaincodeHQ GitHub 확인(벤치마크는 제작사 자체 측정)"
+    },
+    "specs": {
+      "params": "39.1B (dense)",
+      "license": "Apache 2.0",
+      "memory": "bf16 78.3GB",
+      "context": "262K",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "Hugging Face 모델 카드",
+        "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+        "type": "source"
+      },
+      {
+        "label": "Maincode/Matilda-Quokka-1-40B",
+        "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+        "type": "huggingface"
+      },
+      {
+        "label": "Maincode/Matilda-Quokka-1-40B-GGUF",
+        "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF",
+        "type": "huggingface"
+      },
+      {
+        "label": "MaincodeHQ/matilda-quokka",
+        "url": "https://github.com/MaincodeHQ/matilda-quokka",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-google-gemini-helium",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "구글 'Gemini Helium' 출시…Hydrogen보다 출력 토큰 40%↓, 입력 100만 토큰당 $1.50",
+    "summary": "대량·고속 작업용 새 모델로, 기본 사고 설정에서 Gemini Hydrogen의 최고 지능 점수와 같으면서 출력 토큰은 40% 이상 적게 쓴다고 밝혔습니다. 가격은 입력 100만 토큰당 $1.50·출력 $7.50, 컨텍스트 100만 토큰이며 Gemini API·AI Studio·Gemini 앱·AI 모드에 배포됩니다.",
+    "why": "에이전트의 병렬 서브에이전트처럼 호출이 잦은 작업을 겨냥한 중형 모델로, 코딩·업무 자동화 비용 경쟁이 한층 치열해집니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "구글 공식 블로그(Koray Kavukcuoglu) 확인, HN 화제"
+    },
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+    "specs": {
+      "context": "1M",
+      "price": "입력 $1.50 / 출력 $7.50 (100만 토큰당)"
+    },
+    "links": [
+      {
+        "label": "Google 공식 블로그",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50953587",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-chonk-cpp-mistral5-nano-3090",
+    "date": "2026-12-19",
+    "category": "로컬 AI",
+    "title": "[미확인] chonk.cpp, Mistral 5 Nano(95B)를 RTX 3090 한 장에서 107.9 tok/s로 돌렸다는 주장",
+    "summary": "개인 개발자가 llama.cpp 기반 포크에 CUDA MoE 핫 엑스퍼트 캐시, 비동기 PCIe 프리페치, MTP-2 등을 넣어 24GB GPU 한 장으로 이 속도를 냈다고 공개했습니다. 수치는 제작자 주장이며 독립 검증은 아직 없습니다.",
+    "why": "대형 MoE 모델을 소비자 GPU 한 장으로 빠르게 돌리는 기법이 커뮤니티에서 빠르게 실험되고 있습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "GitHub 저장소 설명과 Show HN 글만 확인, 독립 재현 없음"
+    },
+    "links": [
+      {
+        "label": "V3sr/chonk.cpp",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "type": "github"
+      },
+      {
+        "label": "Show HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50956530",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-anthropic-rattle-language",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "앤트로픽, 소스부터 x86 실행 파일까지 형식 검증하는 Rust 계열 언어 'Rattle' 연구 프리뷰 공개",
+    "summary": "함수에 requires/ensures 계약을 달면 컴파일러가 증명 의무로 바꾸고, 검증된 백엔드가 그 증명을 실행 파일까지 이어 주는 자기 호스팅 언어입니다. 평범한 Rust 방언 코드에서도 메모리 안전성 증명을 얻을 수 있으며, 현재 x86-64 리눅스만 지원합니다.",
+    "why": "AI가 대량으로 코드를 쓰는 시대에 '증명된 코드'를 실용 수준으로 끌어오려는 시도라 개발자 커뮤니티의 관심이 큽니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "anthropics/rattle 공식 GitHub README 확인. HN 464점으로 화제"
+    },
+    "links": [
+      {
+        "label": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50953345",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-thinking-machines-inkling-interaction",
     "date": "2026-12-18",
     "category": "AI·IT",
@@ -24,6 +226,60 @@
       {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-samsung-em-nvidia-rubin-substrate",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "삼성전기, 엔비디아와 세종 신공장 점검·'루빈' GPU용 패키지 기판 샘플 투입…2027년 하반기 양산",
+    "summary": "엔비디아 관계자들이 삼성전기 세종사업장 증축 현장을 찾아 루빈 GPU용 FC-BGA 기판 샘플 발주를 공식화했으며, 양산은 2027년 하반기 예정입니다. 양사는 기판 생산 인프라 확충을 위한 추가 협력도 논의 중입니다.",
+    "why": "HBM에 이어 AI 가속기 기판에서도 국내 기업이 엔비디아 공급망에 깊이 들어가는 신호입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "삼성전기 공식 뉴스룸 + 머니투데이 보도"
+    },
+    "image": "https://www.samsungsem.com/resources/images/kr/common/og_img.jpg",
+    "links": [
+      {
+        "label": "삼성전기 뉴스룸",
+        "url": "https://www.samsungsem.co.kr/kr/newsroom/news/view.do?id=10781",
+        "type": "source"
+      },
+      {
+        "label": "머니투데이",
+        "url": "https://www.mt.co.kr/industry/2026/12/18/2026121816153896271",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-postech-compact-world-model-80x",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "포스텍, 장면을 토큰 8개로 압축해 로봇 계획 속도 최대 80배 높인 월드 모델 기술 공개",
+    "summary": "곽수하 교수팀의 토크나이저 'CompACT'는 장면 하나를 8개 토큰으로 줄여 경로 계획 계산을 약 179초에서 4.83초로 단축했으며, CVPR 2026에서 발표됐습니다. 악조건 영상 인식(CVPR 2026)과 이미지 생성 학습 시간 단축(NeurIPS 2026 채택) 연구도 함께 소개됐습니다.",
+    "why": "월드 모델을 실시간 로봇·자율주행 현장에 쓰기 위한 핵심 병목인 연산량을 줄인 국내 연구입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·동아사이언스 보도 + CVPR 2026 논문"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218119600053",
+        "type": "source"
+      },
+      {
+        "label": "동아사이언스",
+        "url": "https://www.dongascience.com/ko/news/81474",
+        "type": "source"
+      },
+      {
+        "label": "CVPR 2026 논문(PDF)",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Planning_in_8_Tokens_A_Compact_Discrete_Tokenizer_for_Latent_CVPR_2026_paper.pdf",
         "type": "source"
       }
     ]
@@ -134,6 +390,35 @@
       {
         "label": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261218141604",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-mois-ai-gov-lab-gitlab-hack",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "행안부 'AI 정부 실험실' 공공 GitLab 해킹…개발과제 69개 무단 반출, 이용자 14명 정보 조회",
+    "summary": "시범 운영 중인 AI 정부 실험실이 10월 13~19일 해킹돼 개발과제 69개가 반출되고 이용자 14명의 성명·이메일 등이 조회됐으며, 행안부는 국정원 통보로 뒤늦게 인지했습니다. 행안부는 IP 차단과 보안 강화, 피해자 개별 통지를 마쳤다며 사과했습니다.",
+    "why": "정부가 AI 개발 환경을 확대하는 가운데 공공 개발 인프라의 보안 공백이 드러났습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "행정안전부 설명자료 + 연합뉴스·전자신문 보도"
+    },
+    "links": [
+      {
+        "label": "행정안전부 설명자료",
+        "url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000009&nttId=131899",
+        "type": "source"
+      },
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218096600530",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261218000446",
         "type": "source"
       }
     ]
@@ -272,6 +557,35 @@
         "label": "google-ai-edge/LiteRT v2.5.0",
         "url": "https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0",
         "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-germany-bundestag-ip-retention",
+    "date": "2026-12-18",
+    "category": "AI·IT",
+    "title": "독일 연방하원, 통신사 IP 주소 3개월 보관 의무화 법안 통과…FDP는 헌법소원 예고",
+    "summary": "인터넷 사업자는 IP 주소·포트 번호·회선 식별자를 3개월간 보관해야 하며, 기민·기사련과 사민당이 찬성했습니다. FDP는 헌법소원을 내겠다고 밝혔습니다.",
+    "why": "EU 내 통신 데이터 보관 논쟁이 다시 불붙은 것으로, 캐나다 C-22 발효와 함께 프라이버시 규제 흐름을 보여 줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "독일 연방하원 공식 기록 + tagesschau·FAZ 보도"
+    },
+    "links": [
+      {
+        "label": "Deutscher Bundestag",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+        "type": "source"
+      },
+      {
+        "label": "tagesschau",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50950000",
+        "type": "source"
       }
     ]
   },
