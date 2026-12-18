@@ -311,6 +311,35 @@
     ]
   },
   {
+    "id": "2026-12-18-eu-tiktok-dsa-fine-addictive-design",
+    "date": "2026-12-18",
+    "category": "AI·IT",
+    "title": "EU, 틱톡에 DSA 위반 과징금 19억 1천만 유로…무한 스크롤 등 '중독성 기능' 제거 요구",
+    "summary": "유럽연합 집행위원회가 틱톡이 중독성 설계의 위험을 평가·완화하지 않았다며 디지털서비스법(DSA) 위반으로 19억 1천만 유로(BBC 기준 €1.91bn, AP 기준 약 20억 달러) 과징금을 부과하고, 무한 스크롤·자동재생 같은 기능 개선을 요구했습니다. 틱톡은 '정치적 결정'이라며 항소하겠다고 밝혔습니다.",
+    "why": "BBC에 따르면 EU가 빅테크 규제법으로 부과한 과징금 중 최대 규모로, 무한 스크롤·자동재생·개인화 피드 같은 플랫폼 설계 자체를 규제 대상으로 삼은 선례입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "BBC·AP 독립 보도 + 틱톡 공식 뉴스룸 입장문 확인 (EU 현지 12월 17일 발표)"
+    },
+    "links": [
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.com/news/articles/cqe8770kw60go",
+        "type": "source"
+      },
+      {
+        "label": "AP",
+        "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f",
+        "type": "source"
+      },
+      {
+        "label": "틱톡 뉴스룸 입장문",
+        "url": "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-estsoft-locallip-live-neurips",
     "date": "2026-12-18",
     "category": "한국 IT",
