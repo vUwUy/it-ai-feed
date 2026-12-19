@@ -89,6 +89,50 @@
     ]
   },
   {
+    "id": "2026-12-19-teps-personal-data-leak",
+    "date": "2026-12-19",
+    "category": "한국 IT",
+    "title": "서울대 영어시험 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 홈페이지 폐쇄",
+    "summary": "서울대 텝스관리위원회는 12월 14일 0시 17분~16일 10시 30분 외부 공격으로 회원 아이디·성명·생년월일·휴대전화 번호·가입 일시·내부 관리용 고유번호가 유출됐고 17일 오후 3시께 인지했다고 밝혔다. 유출 규모는 공개하지 않았으며, 홈페이지를 폐쇄하고 KISA 등에 신고했다. 제414회 정기시험 접수는 27일까지 연장됐다.",
+    "why": "대표 국내 영어시험 응시자 정보가 유출돼 스미싱 등 2차 피해 주의가 필요하고, 유출 후 인지까지 사흘 반이 걸렸다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·SBS 등 독립 보도 2곳 이상(위원회 블로그 공지 인용)"
+    },
+    "image": "https://img.sbs.co.kr/newimg/news/20261219/202251650_1280.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261219036000004",
+        "type": "source"
+      },
+      {
+        "label": "SBS",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900734",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-scylladb-cloud-control-plane-breach",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "ScyllaDB Cloud 컨트롤 플레인 침해…고객 클러스터 DB 비밀번호 등 자격 증명 읽혀",
+    "summary": "ScyllaDB는 12월 16~17일(UTC) 무단 접근자가 내부 개발·테스트 환경을 거쳐 Cloud 컨트롤 플레인에 들어가 고객 클러스터 운영용 자격 증명(DB 비밀번호 포함)을 읽고, 일부 클러스터는 공격자 서버 접속을 허용하도록 네트워크 설정을 바꿨다고 밝혔다. 12월 18일 탐지 후 모든 자격 증명을 교체했고, 일부 고객은 데이터 접근 가능성을 배제할 수 없다고 했다.",
+    "why": "관리형 DB 서비스의 컨트롤 플레인이 뚫린 공급망형 사고로, ScyllaDB Cloud 고객은 모든 DB 사용자 비밀번호 교체와 허용 IP·보안 그룹·감사 로그 점검이 권고됐다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ScyllaDB 공식 상태 페이지 공지(12/18~19 UTC 업데이트) 직접 확인"
+    },
+    "links": [
+      {
+        "label": "ScyllaDB 상태 페이지(공식)",
+        "url": "https://status.cloud.scylladb.com/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-openai-gpt-live-1-2",
     "date": "2026-12-19",
     "category": "AI·IT",
