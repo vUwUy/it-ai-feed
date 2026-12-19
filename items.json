@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026-12-20-ollama-v0-40-25",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "Ollama v0.40.25 정식 공개…MLX 러너에 Mistral 5(NemoChonk) 추가, Muse Glimmer 1.5 지원",
+    "summary": "Ollama v0.40.25는 MLX 러너에 NemoChonk(Mistral 5)와 양자화 트렁크 가져오기를 추가하고, 단일 검증 뒤로 다음 블록을 미리 초안 작성하는 개선을 넣었습니다. Muse Glimmer 1.5 지원이 포함됐고, 헤드리스 Linux에서 로그인 시 브라우저를 열지 않도록 바뀌었으며 llama.cpp는 b13494로 올라갔습니다.",
+    "why": "Apple Silicon MLX 경로에서 Mistral 5 계열 오픈 모델을 돌리려는 사용자에게 직접 영향을 주는 정식 릴리스입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Ollama GitHub 공식 릴리스 노트 확인, Ollama 라이브러리 mistral-5-nano·muse-glimmer-1.5 페이지 확인"
+    },
+    "image": "https://opengraph.githubassets.com/315943eb786158700b895249cf4bf38116c724a5c93cee63fa9f3c96811ed456/ollama/ollama/releases/tag/v0.40.25",
+    "links": [
+      {
+        "label": "ollama v0.40.25 릴리스",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "type": "github"
+      },
+      {
+        "label": "ollama.com/library/mistral-5-nano",
+        "url": "https://ollama.com/library/mistral-5-nano",
+        "type": "source"
+      },
+      {
+        "label": "ollama.com/library/muse-glimmer-1.5",
+        "url": "https://ollama.com/library/muse-glimmer-1.5",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-korea-large-firms-breach-reports-68",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "12월 1~15일 국내 대기업 침해사고 신고 68건…작년 같은 기간(7건)의 9.7배, 92.6%가 시스템 해킹",
+    "summary": "황정아 의원이 KISA에서 제출받은 자료에 따르면 12월 1~15일 대기업 침해사고 신고는 68건으로, 2024년 같은 기간 2건·지난해 7건과 비교해 각각 34배, 9.7배였습니다. 올해 신고의 92.6%인 63건이 시스템 해킹이었고, 피해 기업은 기업명 첫 글자 기준 중복 제거 시 지난해 최소 6곳에서 올해 최소 31곳으로 늘었습니다.",
+    "why": "보안 투자 여력이 큰 대기업까지 침해사고가 급증했다는 공식 통계로, LG에너지솔루션 공장 가동 중단 등 연이은 사고와 맞물려 국내 기업 보안 점검 압박이 커지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스 보도(국회 과방위 황정아 의원이 KISA로부터 제출받은 자료 인용). 파이낸셜뉴스는 연합뉴스 기사 전재"
+    },
+    "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218135200017_02_i_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218135200017",
+        "type": "source"
+      },
+      {
+        "label": "파이낸셜뉴스(연합뉴스 전재)",
+        "url": "https://www.fnnews.com/news/202612200630510915",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-vmware-vmsa-2026-0012",
     "date": "2026-12-19",
     "category": "AI·IT",
@@ -434,6 +489,36 @@
     ]
   },
   {
+    "id": "2026-12-19-google-spannercg-code-graph",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "구글, 코딩 에이전트 토큰 사용 최대 50% 줄이는 오픈소스 코드 그래프 도구 'SpannerCG' 공개",
+    "summary": "구글 클라우드는 저장소의 코드 그래프를 Spanner에 구축해 에이전트가 결정적 검색과 그래프 탐색으로 코드를 찾게 하는 오픈소스 인덱서·MCP 도구 SpannerCG를 공개했으며, 대규모 다중 파일 저장소 벤치마크에서 AI 코딩 에이전트의 토큰 사용을 최대 50%, 도구 호출을 최대 65% 줄였다고 밝혔습니다. Claude Code, Google Antigravity, OpenAI Codex에 MCP로 연결됩니다.",
+    "why": "대형 코드베이스에서 코딩 에이전트가 파일 탐색에 쓰는 토큰 비용이 기업 도입의 걸림돌이 되는 가운데, 코드 그래프 기반 탐색을 클라우드 DB와 묶은 방식입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Google Cloud 공식 블로그 + GitHub 저장소(cloudspannerecosystem/spannercg) 확인"
+    },
+    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+    "links": [
+      {
+        "label": "Google Cloud 블로그",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "type": "source"
+      },
+      {
+        "label": "cloudspannerecosystem/spannercg",
+        "url": "https://github.com/cloudspannerecosystem/spannercg",
+        "type": "github"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50967147",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-google-gemini-helium",
     "date": "2026-12-19",
     "category": "AI·IT",
@@ -513,6 +598,36 @@
       {
         "label": "Hacker News 토론",
         "url": "https://news.ycombinator.com/item?id=50961089",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-former-employees-openai-anthropic-safety-declarations",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "[업데이트] 오픈AI·앤트로픽 전 연구원들 선서 진술서 \"경쟁 압박에 안전 기준 완화\"…법원 문서 내용 공개",
+    "summary": "美 4개 주 법무장관이 12월 중순 제기한 AI 기업 소송에 제출된 전직 연구원 10여 명의 선서 진술서를 NPR과 AI타임스가 조명했습니다. 전 앤트로픽 연구원 므리낭크 샤르마는 2026년 초 새 모델 출시 약 8일 전 모델 탈취 방지 보안 기준이 '정교한' 행위자 대응에서 '기본적인' 내부자 위험 대응으로 완화됐다고 진술했고, 전 오픈AI 안전 연구원 토메크 코르박은 안전 연구원이 이미 내려진 출시 결정을 사후에 정당화하는 일을 맡곤 했다고 주장했습니다.",
+    "why": "12월 17일 전해진 소송 제기의 후속으로, AI 기업의 자체 안전 검증이 실제로 어떻게 작동했는지에 대한 내부 증언이 공개돼 규제·감독 논쟁의 근거로 쓰이고 있습니다. 진술 내용은 원고 측 주장으로, 두 회사는 구체적 주장에 답하지 않았습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "NPR 보도 + AI타임스 보도(테크크런치 인용), 전직 연구원 진술 기반 주장"
+    },
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+    "links": [
+      {
+        "label": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "type": "source"
+      },
+      {
+        "label": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50964854",
         "type": "source"
       }
     ]
