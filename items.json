@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-20-upstage-solar-mini-4-5-kilo-code-no2",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "[보도] 업스테이지 '솔라 미니 4.5', 킬로코드 하루 1,900억 토큰으로 사용량 2위…오픈라우터 11위",
+    "summary": "매일경제에 따르면 솔라 미니 4.5 무료 버전은 미국 AI 코딩 플랫폼 킬로코드에서 하루 1,900억 토큰을 처리해 엔비디아 '네모트론 3.5 슈퍼 VL'(4,739억 토큰)에 이어 2위를 기록했고, 4위 딥시크 'V4.1 플래시 1214'(759억 토큰)보다 많았습니다. 18일 기준 오픈라우터에서는 하루 6,790억 토큰으로 전체 11위였으며, 상위 20개 중 미국·중국 외 모델은 솔라 미니 4.5뿐이라고 보도했습니다.",
+    "why": "국내 독자 파운데이션 모델이 해외 개발자 플랫폼 실사용량에서 상위권에 든 사례입니다. 다만 무료 프로모션 효과가 섞여 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "매일경제 보도(킬로코드·오픈라우터 집계 인용). 순위 수치는 보도 그대로이며 플랫폼 원자료는 직접 대조하지 못함"
+    },
+    "image": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.e007151188814671abb644d59415f376_R.png",
+    "links": [
+      {
+        "label": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12238561",
+        "type": "source"
+      },
+      {
+        "label": "업스테이지 기술 블로그",
+        "url": "https://www.upstage.ai/blog/ko/solar-mini-4-5-tech-blog",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-opus-5-5-bio-safeguard-false-positives",
     "date": "2026-12-20",
     "category": "AI·IT",
@@ -94,6 +119,86 @@
     ]
   },
   {
+    "id": "2026-12-20-nvidia-neoclouds-vet-downstream-customers",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "[업데이트] 엔비디아, AI 클라우드 업체에 '고객의 고객'까지 실사 의무화…중국 원격 접근 차단 목적",
+    "summary": "CNBC 보도에 따르면 엔비디아는 네오클라우드 등 AI 클라우드 업체가 직접 고객뿐 아니라 그 고객을 통해 컴퓨팅을 조달하는 주체까지 실사하고 관련 문서를 보관해 요청 시 엔비디아에 공개하도록 했습니다. 미국 수출 규정 위반이나 위반 가능성을 발견하면 엔비디아에 알려야 하며, Tom's Hardware는 일부 고객의 GPU 출하가 늦어질 수 있다고 전했습니다.",
+    "why": "11월 19일 미국의 AI 칩 원격 접근 규제 이후, 엔비디아가 최종 이용자 확인 부담을 클라우드 업체에 넘기는 조치라 GPU 임대 시장과 공급 일정에 영향을 줄 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "CNBC 원보도 + Tom's Hardware·The Next Web 독립 보도. 엔비디아 공식 발표는 아님(보도 기반)"
+    },
+    "image": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
+    "links": [
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+        "type": "source"
+      },
+      {
+        "label": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-meituan-longcat-2-6-flash-preview",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "메이퇀 'LongCat-2.6-Flash-Preview' API·채팅 공개…'플래그십 성능, Flash 속도'",
+    "summary": "메이퇀 LongCat 팀이 차기 Flash 모델의 미리보기판을 API 플랫폼과 채팅에서 먼저 공개했습니다. 공식 변경 이력은 Claude Code·Codex·Hermes 등 에이전트 하네스와 호환된다고 밝혔고, 정식판에 앞서 개발자 피드백을 받겠다는 설명입니다. 오픈 웨이트 공개 여부는 아직 밝히지 않았습니다.",
+    "why": "LongCat-2.5는 MIT 라이선스로 가중치가 공개된 바 있어, 2.6 정식판의 가중치 공개 여부가 로컬 AI 쪽에서도 관심사입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LongCat API 공식 변경 이력(2026-12-18 버전) + LongCat 공식 X 글을 인용한 AI123 보도. 성능 주장은 회사 표현"
+    },
+    "links": [
+      {
+        "label": "LongCat 변경 이력",
+        "url": "https://longcat.chat/platform/docs/change-log",
+        "type": "source"
+      },
+      {
+        "label": "AI123",
+        "url": "https://cn.ai123.com/news/21227",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-loyalai-pack-of-pups-35b-ternary",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "LoyalAI 'Pack of Pups' 공개…Qwen4-35B-A3B 기반 3진(ternary) MoE를 16.05GB로, Apache 2.0",
+    "summary": "모든 전문가 가중치를 -1·0·+1로 저장해 가중치 11.6GB에 Engram 조회 테이블 4.4GB를 더한 총 16.05GB로, 16비트(111.04GB)보다 6.9배 작습니다. 층마다 전문가 256개 중 8개를 쓰고 토큰당 약 3B 파라미터가 활성화되며, AI Frontier Post는 SSD에서 전문가를 스트리밍하는 약 3.4GB 모드가 Loyal 테스트에서 14 tok/s였다고 전했습니다.",
+    "why": "35B급 MoE를 일반 PC 메모리에 올릴 수 있게 하는 극단적 압축 사례이고, 커뮤니티 GGUF 변환본도 이미 나왔습니다. 다만 공식 vLLM 경로는 16비트로 풀어서(약 112GB) 실행합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드(1차, 라이선스 apache-2.0) + AI Frontier Post·Emergent.FM 보도. 3.4GB 모드·속도는 보도 인용"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/Pack-of-Pups.png",
+    "specs": {
+      "params": "35B (활성 약 3B)",
+      "license": "Apache 2.0",
+      "memory": "다운로드 16.05GB",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "LoyalAI/Pack-of-Pups",
+        "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+        "type": "huggingface"
+      },
+      {
+        "label": "AI Frontier Post",
+        "url": "https://aifrontierpost.com/articles/loyal-pack-of-pups-35b-ternary-qwen4-16gb-dec19/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-llama-cpp-b13522-vulkan-fused-moe",
     "date": "2026-12-20",
     "category": "로컬 AI",
@@ -164,6 +269,134 @@
         "label": "파이낸셜뉴스(연합뉴스 전재)",
         "url": "https://www.fnnews.com/news/202612200630510915",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-kelly-ai-examiner-act-bills",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "美 마크 켈리 상원의원, 프런티어 AI 법안 3종 발의…연방 검사관이 AI 기업에 상주, 위험 모델 학습·사용 '비상 브레이크'",
+    "summary": "켈리 의원은 12월 16일 AI Risk Assessment and Safety Act, Independent AI Examiner Act, Defense AI Accountability Act 3건을 발의했습니다. 연방 검사관을 최첨단 AI 개발사 안에 두고, 임박한 위험이 있는 모델의 테스트·내부 사용을 멈추는 '비상 브레이크' 권한을 주는 내용이며, PPC Land는 검사관이 학습을 최대 72시간 중단시킬 수 있고 방해 시 하루 최대 1,000만 달러 또는 전 세계 매출 1%의 과징금이 부과된다고 전했습니다.",
+    "why": "최근 TRACE Act 등과 함께 미국 의회의 프런티어 AI 규제 논의가 구체화되고 있는 흐름입니다. 다만 1월 3일 회기 종료 전 통과 여부는 불투명합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "켈리 상원의원실 보도자료(1차) + PPC Land·Superpower Daily 보도. 72시간·과징금 수치는 PPC Land 기준"
+    },
+    "links": [
+      {
+        "label": "켈리 의원실 보도자료",
+        "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+        "type": "source"
+      },
+      {
+        "label": "법안 요약(PDF)",
+        "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+        "type": "source"
+      },
+      {
+        "label": "PPC Land",
+        "url": "https://ppc.land/kelly-bill-would-let-federal-examiners-halt-ai-model-training-for-72-hours/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-kaist-two-ai-altermagnet-candidates",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "KAIST, 생성 AI·그래프 신경망 짝지어 차세대 메모리 소재 '알터자성체' 후보 8종 발굴",
+    "summary": "한명준 KAIST 물리학과 교수팀은 확산 모델로 결정구조 5만 1,200개를 만들고 그래프 신경망으로 426개 후보를 고른 뒤 대칭성 분석·제일원리 계산으로 최종 8종을 확인했습니다. 이 중 4종은 비교 물질 대비 상위 10% 수준의 큰 스핀 분리 특성을 보였으며, 결과는 '어드밴스드 머터리얼즈'에 실렸습니다.",
+    "why": "각기 한계가 있는 AI 모델을 역할별로 연결하고 물리 계산으로 검증하는 'AI for Science' 방식으로, 스핀 기반 저전력 메모리 소재 탐색을 앞당길 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "전자신문·뉴스1·뉴시스 등 KAIST 발표를 다룬 독립 보도 여러 곳에서 수치 일치"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.4e89b09d122b4d0b9df5cd44cf18414b_P1.jpg",
+    "links": [
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261220000055",
+        "type": "source"
+      },
+      {
+        "label": "뉴스1",
+        "url": "https://www.news1.kr/local/daejeon-chungnam/6391605",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-amd-deepseek-v4-1-flash-ryzen-ai-max-495",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "AMD, Ryzen AI Max+ PRO 495(192GB)에서 DeepSeek V4.1 Flash 로컬 구동…IQ2_XXS로 32 tok/s",
+    "summary": "AMD는 Unsloth IQ2_XXS 양자화 DeepSeek V4.1 Flash 1214를 GPU 접근 메모리 170GB 이상과 고속 NVMe 135GB로 돌릴 수 있으며, Engram 테이블을 NVMe에 둔 192GB 시스템에서 리눅스 HRX-loom 0.3.0으로 초당 32토큰이 나왔다고 밝혔습니다. LM Studio·Unsloth Desktop·Lemonade로도 쓸 수 있다고 안내했습니다.",
+    "why": "763B(Engram 포함) 모델을 x86 노트북·미니PC급 통합 메모리 기기에서 돌리는 사례로, Engram을 SSD에 두는 방식이 로컬 대형 모델의 새 구동 경로가 되고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "AMD 공식 블로그(1차, 12월 18일) + Guru3D 보도. 수치는 AMD 초기 테스트 결과"
+    },
+    "image": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5881351-amd-deepseek-blog/5881351-amd-deepseek.jpg",
+    "specs": {
+      "memory": "GPU 접근 메모리 170GB+ · NVMe 135GB",
+      "compute": "Ryzen AI Max+ PRO 495 / 192GB"
+    },
+    "links": [
+      {
+        "label": "AMD 블로그",
+        "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+        "type": "source"
+      },
+      {
+        "label": "Guru3D",
+        "url": "https://www.guru3d.com/story/amd-runs-deepseek-v41-flash-on-ryzen-ai-max-pro-495-with-192gb-memory/",
+        "type": "source"
+      },
+      {
+        "label": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-affine-i-9b-open-weights",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "Bittensor 서브넷 'Affine', 채굴자 경쟁으로 학습한 오픈 모델 'Affine-I-9B' 공개…SWE-bench Verified 70.1%(자체 평가)",
+    "summary": "채굴자들이 학습 데이터와 레시피를 제출하고 검증 과제에서 기존 모델을 이긴 업데이트만 반영하는 '무허가 학습' 방식으로 만든 9.4B 모델로, MIT 라이선스로 공개됐습니다. Affine 자체 평가에서 SWE-bench Verified 70.1%, Terminal-Bench 2.1 60.2%를 기록했다고 밝혔습니다.",
+    "why": "분산 경쟁형 학습으로 9B급 로컬 코딩 모델을 만든 사례라 주목할 만하지만, 벤치마크는 자체 평가라 독립 검증이 필요합니다. GGUF 변환본도 올라와 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Hugging Face 모델 카드·Affine 공식 소개(1차) + TAO Media 보도. 점수는 Affine 자체 평가"
+    },
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/affine-sn120/Affine-I-9B.png",
+    "specs": {
+      "params": "9.4B",
+      "license": "MIT",
+      "modality": "텍스트"
+    },
+    "links": [
+      {
+        "label": "affine-sn120/Affine-I-9B",
+        "url": "https://huggingface.co/affine-sn120/Affine-I-9B",
+        "type": "huggingface"
+      },
+      {
+        "label": "Affine 공식 소개",
+        "url": "https://affine.io/affine-i-9b.html",
+        "type": "source"
+      },
+      {
+        "label": "TAO Media",
+        "url": "https://www.tao.media/affine-releases-miner-trained-affine-i-9b-with-70-1-swe-bench-verified-score/",
+        "type": "source"
+      },
+      {
+        "label": "GGUF(mradermacher)",
+        "url": "https://huggingface.co/mradermacher/Affine-I-9B-GGUF",
+        "type": "huggingface"
       }
     ]
   },
