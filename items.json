@@ -168,6 +168,31 @@
     ]
   },
   {
+    "id": "2026-12-20-massimotest2028-fork-pr-ci-secret-theft",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "악성 포크 PR로 gemini-cli 등 오픈소스 CI 시크릿 노린 공격…한 계정이 11개 저장소에 PR 20건",
+    "summary": "StepSecurity에 따르면 12월 18~19일 GitHub 계정 'massimotest2028'이 11개 공개 저장소에 PR 20건을 열었고, gemini-cli와 genesis-world에서는 시크릿이 있는 GitHub Actions 작업 안에서 공격 코드가 실행돼 암호화된 파일이 공개 아티팩트로 남았습니다. 다른 7개 프로젝트에서는 Vercel·Netlify 프리뷰 빌드가 페이로드를 실행한 것으로 보이며, 워크플로 파일 수정 없이 package.json 스크립트·pyproject.toml만 바꿨습니다.",
+    "why": "포크 코드를 시크릿과 함께 실행하는 CI·프리뷰 빌드 설정만으로 대형 프로젝트가 털릴 수 있음을 보여 준 공급망 공격입니다. 오픈소스 메인테이너는 워크플로와 프리뷰 빌드 권한을 점검할 필요가 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "StepSecurity·SafeDep 등 독립 보안업체 분석(공개 GitHub 데이터 기반). 실제로 무엇이 유출됐는지는 RSA 암호화로 확인 불가"
+    },
+    "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2768d0bc157218baf7f426_6b2767f95ebade4e33581514_massimotest2028-hero.png",
+    "links": [
+      {
+        "label": "StepSecurity",
+        "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+        "type": "source"
+      },
+      {
+        "label": "SafeDep",
+        "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-loyalai-pack-of-pups-35b-ternary",
     "date": "2026-12-20",
     "category": "로컬 AI",
@@ -273,6 +298,31 @@
     ]
   },
   {
+    "id": "2026-12-20-khnp-hack-employee-data-17000",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "한수원 해킹…전현직 임직원 1만6,993명 개인정보 유출, \"원전 제어망은 영향 없어\"",
+    "summary": "한국수력원자력은 인터넷망에 있는 유자격공급자관리시스템(전자조달 웹페이지)의 인증 취약점을 통해 해커가 직원 정보를 조회했다고 밝혔습니다. 유출은 12일 오전 8시43분께 발생했고 17일 오후 7시50분께 정부 요청에 따른 보안 긴급 점검에서 확인됐으며, 이름·사번·소속부서 등이 유출됐고 주민등록번호·주소·협력업체 정보·원전 기술정보는 유출되지 않았다고 합니다.",
+    "why": "국가 핵심 기반시설 운영 공기업이 외부 공격에 뚫린 사례로, 12월 국내 침해사고 급증 흐름과 맞물려 공공·기반시설 보안 점검이 확대될 수 있습니다. 유출된 직원 정보는 표적 피싱에 악용될 위험이 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·전자신문 등 복수 매체가 한수원 발표 인용(인원은 전자신문 1만6993명, 연합뉴스 약 1만7천명)"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.22b989a9ce744659b8550b83dffc54c2_P1.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261220043751003",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261220000106",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-kelly-ai-examiner-act-bills",
     "date": "2026-12-20",
     "category": "AI·IT",
@@ -322,6 +372,31 @@
       {
         "label": "뉴스1",
         "url": "https://www.news1.kr/local/daejeon-chungnam/6391605",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-australia-home-affairs-cyber-incident",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "[업데이트] 호주 내무부도 사이버 공격…일부 온라인 양식·포털 차단, 호주 연쇄 공격 확산",
+    "summary": "호주 내무부는 '일부 비핵심 온라인 서비스에 영향을 준 사이버 사고'에 대응 중이며 예방 차원에서 일부 온라인 양식과 포털을 내렸다고 밝혔습니다. 이후 공지에서 특정 업무를 지원하는 대외 시스템이 관련됐고 자체 모니터링으로 발견했다고 업데이트했으며, 어떤 서비스가 영향을 받았는지는 공개되지 않았습니다.",
+    "why": "울워스·호주우정청·NAB 등에 이어 국가안보 담당 부처까지 공격 대상이 되면서 호주를 겨냥한 연쇄 공격이 정부 핵심 기관으로 번졌습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ABC News·BBC·SBS 보도(내무부 웹사이트 공지 인용)"
+    },
+    "image": "https://live-production.wcms.abc-cdn.net.au/b64d9a0338fa97ec41e8d2d31dbdaa84?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485&imformat=generic",
+    "links": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+        "type": "source"
+      },
+      {
+        "label": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
         "type": "source"
       }
     ]
