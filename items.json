@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-12-20-opus-5-5-bio-safeguard-false-positives",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "[사용자 보고] Claude Opus 5.5, 일반 생명과학·바이오인포매틱스 코드까지 '[bio]' 안전장치로 차단한다는 불만 확산",
+    "summary": "Hacker News에 한 박사후연구원이 건강한 기증자 혈액세포 분석 같은 일상적 연구 코드도 Opus 5.5가 '[bio]' 표시와 함께 거부하고 Opus 5로 넘긴다는 글을 올려 1,100점 넘는 반응을 얻었고, 다른 연구자들도 비슷한 사례를 댔습니다. Opus 5.5가 생물학 안전장치와 이전 모델 대체 응답을 갖춘 것은 앤트로픽 공식 발표에 있지만, 최근 오탐이 늘었다는 부분은 사용자 보고이며 앤트로픽의 공식 해명은 확인되지 않았습니다.",
+    "why": "생명과학 연구자가 Claude를 쓸 때 오탐으로 작업이 끊길 수 있으며, 앤트로픽은 검증 기관용 'Life Sciences Verification Program'을 대안으로 안내하고 있습니다.",
+    "verification": {
+      "status": "미확인",
+      "note": "안전장치 존재·대체 응답은 앤트로픽 Opus 5.5 발표문으로 확인. 오탐 증가는 HN 사용자 보고와 AI Weekly 정리 기사뿐, 공식 입장 없음"
+    },
+    "links": [
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "type": "source"
+      },
+      {
+        "label": "앤트로픽 Opus 5.5 발표(안전장치)",
+        "url": "https://www.anthropic.com/claude-opus-5-5",
+        "type": "source"
+      },
+      {
+        "label": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/claude-opus-55-bio-safeguard-blocks-routine-bioinformatics-code-biomedical",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-openai-bsd-rank-conjecture-claim",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "오픈AI 내부 모델, 밀레니엄 난제 'BSD 추측' 랭크 부분 증명 주장…원고 4편·약 2,570쪽, 외부 검증 전",
+    "summary": "오픈AI가 GitHub math 저장소에 내부 AI 모델이 만든 원고 4편을 올려 '유리수체 위 모든 타원곡선에서 rank E(Q) = L(E,s)의 s=1 소거 차수'라는 BSD 랭크 등식을 증명했다고 주장했습니다. 본 논문은 896쪽이며, 오픈AI 스스로 선행계수 공식은 일반적으로 결정하지 못했다고 밝혔고 외부 수학자·학술지·클레이연구소의 검증은 아직 없습니다.",
+    "why": "클레이 밀레니엄 상금 문제의 핵심 진술을 AI가 풀었다는 주장이라, Lean 형식화와 외부 검증 결과에 따라 AI 수학 연구의 판도가 크게 달라질 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI GitHub 저장소(원고·history.md) 1차 확인 + alphaXiv·Unite.AI·vibemathlab 독립 보도. '증명 성립'은 오픈AI 주장이며 외부 검증 전"
+    },
+    "image": "https://opengraph.githubassets.com/1a2da348f04abf41734e4eade7eef19c5b6682932f1568d2e93990263f4d6f95/openai/math",
+    "links": [
+      {
+        "label": "openai/math history.md",
+        "url": "https://github.com/openai/math/blob/main/history.md",
+        "type": "github"
+      },
+      {
+        "label": "alphaXiv 초록",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "type": "source"
+      },
+      {
+        "label": "Unite.AI",
+        "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50972351",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-ollama-v0-40-25",
     "date": "2026-12-20",
     "category": "로컬 AI",
@@ -25,6 +89,55 @@
       {
         "label": "ollama.com/library/muse-glimmer-1.5",
         "url": "https://ollama.com/library/muse-glimmer-1.5",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-llama-cpp-b13522-vulkan-fused-moe",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "llama.cpp b13522, Vulkan에 MoE 전문가 커널 융합…RTX 5090서 MoE 모델 토큰 생성 평균 5.6%↑",
+    "summary": "Vulkan 백엔드에 MoE 토큰 생성용 gate+up(GLU 포함)과 down+전문가 합산 융합 커널이 들어갔습니다. PR 작성자 측정(RTX 5090) 기준 MoE 8종 기하평균 +5.6%, Qwen3.5-35B-A3B NVFP4는 +10.1%였고 밀집 모델(Llama-3-8B)은 변화가 없었습니다.",
+    "why": "AMD·인텔 GPU 등 Vulkan으로 MoE 모델을 돌리는 로컬 사용자에게 업데이트만으로 속도 이득이 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "llama.cpp GitHub 릴리스 b13522 + PR #33745 본문(수치는 PR 작성자 측정값)"
+    },
+    "links": [
+      {
+        "label": "llama.cpp b13522",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522",
+        "type": "source"
+      },
+      {
+        "label": "PR #33745",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/33745",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-lg-innotek-ces-2027-physical-ai",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "LG이노텍, CES 2027서 피지컬 AI 제품 40여 종 공개…로봇 팜 카메라·로봇 핸즈·자율주행 센서 통합 모듈 첫선",
+    "summary": "LG이노텍은 1월 6일 개막하는 CES 2027에서 로봇용 3Mp 카메라 모듈, 휴머노이드 손바닥용 초소형 팜 카메라, 멀티모달 비전 센서, 촉각 센서 기반 로봇 핸즈, 자율주행용 센서 통합 모듈(SAM) 등 40여 종을 전시한다고 밝혔습니다. 어플라이드 인튜이션과 협력해 카메라 모듈 11개·전방 레이더 1개를 단 데모카도 운영합니다.",
+    "why": "부품사가 로봇 '눈과 손'까지 묶은 피지컬 AI 부품 라인업으로 휴머노이드 공급망을 노리는 흐름을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "LG이노텍 공식 뉴스룸 보도자료 + 전자신문 보도"
+    },
+    "image": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.894364eda4cf44b2b3a60fba93fcf46f_P1.jpg",
+    "links": [
+      {
+        "label": "LG이노텍 뉴스룸",
+        "url": "https://news.lginnotek.com/1691",
+        "type": "source"
+      },
+      {
+        "label": "전자신문",
+        "url": "https://www.etnews.com/20261220000040",
         "type": "source"
       }
     ]
@@ -407,6 +520,35 @@
     ]
   },
   {
+    "id": "2026-12-19-meta-muse-interests-connector-ads",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "메타, AI 비서 '뮤즈' 대화로 만든 관심사 요약을 페이스북·인스타 광고에 활용…신규 이용자는 기본 켜짐",
+    "summary": "메타가 뮤즈 대화 내용을 바탕으로 관심사·쇼핑 선호 요약을 만들어 인스타그램·페이스북과 공유하는 'Interests' 커넥터를 도입했습니다. 대화 전체가 아닌 요약만 공유되고 설정에서 보거나 수정·해제할 수 있으며, 신규 이용자에게는 기본으로 켜지고 광고 개인화에는 3월 31일 이전에는 쓰지 않는다고 밝혔습니다.",
+    "why": "AI 비서와의 대화가 광고 타기팅 데이터로 쓰이는 첫 대형 사례라 개인정보·규제 논쟁이 커질 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Muse 공식 블로그 1차 확인 + The Verge·Axios·Engadget 보도"
+    },
+    "links": [
+      {
+        "label": "Muse 공식 블로그",
+        "url": "https://muse.ai/blog/muse-interests-connector",
+        "type": "source"
+      },
+      {
+        "label": "The Verge",
+        "url": "https://www.theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business",
+        "type": "source"
+      },
+      {
+        "label": "Axios",
+        "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-meta-muse-glimmer-1-5",
     "date": "2026-12-19",
     "category": "로컬 AI",
@@ -746,6 +888,36 @@
     ]
   },
   {
+    "id": "2026-12-19-chatgpt-skydive-windows",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "[업데이트] 오픈AI 컴퓨터 조작 기능 'Skydive' 윈도우 출시…플러스·비즈니스 스탠더드에 1월 2일까지 주 1시간 무료",
+    "summary": "맥 전용이던 ChatGPT Skydive가 윈도우 데스크톱 앱에도 나왔고, 플러스와 비즈니스 스탠더드 이용자는 2027년 1월 2일까지 맥·윈도우에서 매주 최대 1시간을 별도 신청 없이 쓸 수 있습니다. 오픈AI 도움말에 따르면 EEA·영국·스위스의 플러스 이용자는 이 프로모션 대상에서 빠집니다.",
+    "why": "유료 상위 요금제 전용이던 AI 컴퓨터 조작 기능을 윈도우 사용자와 플러스 가입자가 직접 써볼 수 있게 됐습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "오픈AI 도움말(홀리데이 프로모션) 1차 확인 + Digital Trends 보도"
+    },
+    "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/skydive-windows.jpg?resize=1200%2C630&ssl=1",
+    "links": [
+      {
+        "label": "오픈AI 도움말: Skydive 프로모션",
+        "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+        "type": "source"
+      },
+      {
+        "label": "오픈AI 도움말: 맥·윈도우 사용법",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+        "type": "source"
+      },
+      {
+        "label": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-bis-entity-list-47",
     "date": "2026-12-19",
     "category": "AI·IT",
@@ -897,6 +1069,30 @@
       {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-sk-networks-acquires-fsk-ls",
+    "date": "2026-12-18",
+    "category": "한국 IT",
+    "title": "SK네트웍스, 반도체·이차전지 물류사 FSK L&S 지분 100% 1,280억 원에 인수…'AI 연계 물류' 확대",
+    "summary": "SK네트웍스는 이사회에서 SK스퀘어(60%)와 폭스콘 물류 자회사(40%)가 가진 FSK L&S 지분 전량을 1,280억 원에 사기로 의결했습니다. 해외 기업결합 심사를 거쳐 2027년 상반기 인수를 마칠 예정입니다.",
+    "why": "SK그룹이 AI·반도체 공급망 물류를 계열 내에서 재편하는 움직임입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(공시 기반)·머니투데이·뉴스핌 등 복수 보도 일치"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218125800008",
+        "type": "source"
+      },
+      {
+        "label": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261218000997",
         "type": "source"
       }
     ]
@@ -1115,6 +1311,25 @@
       {
         "label": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261218116500017",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-mlx-v0-33-0",
+    "date": "2026-12-18",
+    "category": "로컬 AI",
+    "title": "애플 MLX v0.33.0…학습용 JIT 연산 융합·자동 체크포인팅, 양자화 행렬곱 Int8 경로 추가",
+    "summary": "MLX v0.33.0은 학습용 JIT 컴파일러 연산 융합 개선, MLX_COMPILE_RECOMPUTE=1로 켜는 자동 체크포인팅, MLX_ENABLE_INT8_QMM=1로 켜는 양자화 행렬곱 Int8 NAX 경로를 넣었습니다. Ubuntu 22.04·macOS 14·Python 3.10용 사전 빌드 바이너리는 빠졌습니다(소스 빌드는 가능).",
+    "why": "Apple Silicon에서 MLX로 로컬 추론·파인튜닝하는 사용자는 macOS 14·Python 3.10 환경이면 업그레이드 전에 확인이 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "ml-explore/mlx GitHub 공식 릴리스 노트 확인"
+    },
+    "links": [
+      {
+        "label": "ml-explore/mlx v0.33.0",
+        "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
         "type": "source"
       }
     ]
@@ -1345,6 +1560,36 @@
       {
         "label": "NeurIPS 2026 공식 페이지",
         "url": "https://neurips.cc/virtual/2026/loc/sydney/162444",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-1password-breach-root-cause-fake-interview",
+    "date": "2026-12-18",
+    "category": "AI·IT",
+    "title": "[업데이트] 1Password 11월 침해 원인은 '가짜 채용 면접'…개인 PC→SSH로 회사 리눅스 장비 침투, 사내 리눅스 퇴출",
+    "summary": "1Password 근본 원인 보고서에 따르면 개발자가 가짜 채용 담당자가 준 코딩 과제를 개인 PC에서 실행했고, 공격자는 기존 SSH 연결로 보안 도구가 일부만 깔린 회사 리눅스 장비에 들어가 GitHub CLI 토큰을 훔쳤습니다. 이후 릴리스 태그로 검토 없이 악성 코드를 운영에 배포해 24분 동안 미국 환경 일부 사용자의 이름·이메일·SRP 검증값 등을 내려받았으며, 회사는 볼트 데이터는 유출되지 않았다고 밝혔고 사내 리눅스 장비를 퇴출하기로 했습니다.",
+    "why": "개발자를 노린 가짜 면접 공격과 릴리스 파이프라인 허점이 실제 운영 침해로 이어진 사례라, 개발 조직 보안 점검에 바로 참고할 만합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "1Password 공식 근본 원인 보고서 + The Register·BleepingComputer 보도"
+    },
+    "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "links": [
+      {
+        "label": "1Password 근본 원인 보고서",
+        "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+        "type": "source"
+      },
+      {
+        "label": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "type": "source"
+      },
+      {
+        "label": "Hacker News 토론",
+        "url": "https://news.ycombinator.com/item?id=50965782",
         "type": "source"
       }
     ]
@@ -2408,6 +2653,31 @@
       {
         "label": "Digital Music News",
         "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-adobe-photoshop-lightroom-genai-off-setting",
+    "date": "2026-12-17",
+    "category": "AI·IT",
+    "title": "어도비, 포토샵·라이트룸에 '생성형 AI 기능 전체 끄기' 설정 추가…일러스트레이터·인디자인은 1월",
+    "summary": "포토샵 28.1, 라이트룸 클래식 16.1, 라이트룸 10.1부터 환경설정에서 'Enable generative AI features'를 해제하면 생성형 채우기·확장·제거 등 생성형 AI 기능을 모두 끌 수 있고, 피사체 선택·마스킹 같은 비생성형 AI 기능은 그대로 쓸 수 있습니다. 어도비는 일러스트레이터·인디자인에 1월, 프리미어·애프터 이펙트에 봄에 같은 설정을 넣겠다고 밝혔습니다.",
+    "why": "보도사진처럼 생성형 AI 사용이 금지된 작업이나 C2PA 'AI 사용' 메타데이터를 피해야 하는 작업에서 실수를 줄일 수 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "어도비 공식 블로그 + 포토샵·라이트룸 HelpX 문서 확인"
+    },
+    "image": "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?width=1200&format=pjpg&optimize=medium",
+    "links": [
+      {
+        "label": "어도비 블로그",
+        "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+        "type": "source"
+      },
+      {
+        "label": "포토샵 HelpX",
+        "url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
         "type": "source"
       }
     ]
