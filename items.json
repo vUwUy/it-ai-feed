@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-21-samsung-skhynix-capex-120tn",
+    "date": "2026-12-21",
+    "category": "한국 IT",
+    "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조 원대 전망…3분기까지 83조9,669억 집행",
+    "summary": "연합뉴스가 양사 공시·설명을 집계한 결과 삼성전자 DS부문 올해 시설투자는 76조8천억 원, SK하이닉스는 40조 원대 후반으로 전망돼 합산 120조 원대입니다. SK하이닉스의 1~3분기 투자(31조2,160억 원)는 이미 지난해 연간(30조1,730억 원)을 넘었고, 회사는 내년 투자가 올해보다 상당 폭 늘 것으로 예상했습니다.",
+    "why": "HBM4 증설과 용인 클러스터 투자가 국내 설비투자 증가(1~10월 14.1%, 9년 만의 최고)를 견인하고 있어, 메모리 경기 방향이 한국 경제 전반에 미치는 영향이 커지고 있습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스(양사 공시·실적 발표 기반 집계)"
+    },
+    "image": "https://img0.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P4.jpg",
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261220035300003",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-anthropic-research-block-backlash",
+    "date": "2026-12-21",
+    "category": "AI·IT",
+    "title": "[업데이트] 앤트로픽 'Claude 사전학습 연구 차단'에 반발 확산…엔비디아·머스크·HF CEO 비판, 'MIT + NO CLAUDE' 라이선스 등장",
+    "summary": "Axios에 따르면 엔비디아 공식 X 계정은 \"연구를 제한하려는 시도는 우리를 혼란스럽게 한다\"며 젠슨 황의 오픈소스 옹호 영상을 올렸고(8시간에 130만 회+ 조회), 일론 머스크와 Hugging Face CEO 클레망 델랑그도 공개 비판했습니다. 개발자들은 앤트로픽만 사용을 금지하는 'MIT + NO CLAUDE' 라이선스를 내놨고, 앤트로픽은 일요일 오전까지 논평 요청에 답하지 않았습니다.",
+    "why": "선두 연구소가 공개 모델의 연구 활용 범위를 스스로 좁히는 첫 사례라, 오픈 연구 진영과의 갈등이 정책·라이선스 차원으로 번지는 흐름입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "Axios + CNBC 독립 보도, 앤트로픽 원문 공지는 12/19 기보도"
+    },
+    "links": [
+      {
+        "label": "Axios",
+        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+        "type": "source"
+      },
+      {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "type": "source"
+      },
+      {
+        "label": "HN: Block Anthropic traffic from your websites (1,296점)",
+        "url": "https://news.ycombinator.com/item?id=50976255",
+        "type": "source"
+      },
+      {
+        "label": "LEXUGE/robotic",
+        "url": "https://github.com/LEXUGE/robotic",
+        "type": "github"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-us-senate-s6088-chip-export-package",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "美 상원, AI 칩 수출통제 묶음 법안 S.6088 만장일치 통과…하원은 21일(현지) 표결 전망",
+    "summary": "미국 상원은 20일(현지) 새벽 AI OVERWATCH Act·Chip Security Act·MATCH Act를 묶은 S.6088(Export Controls Modernization Act)을 만장일치 동의로 통과시켰습니다. 최첨단 AI 칩의 중국 등 수출 금지, 수출 칩 위치 검증 등 보안 장치 의무화, 동맹국과 반도체 장비 통제 일치를 담았고, The Hill에 따르면 모델 증류를 겨냥한 BLADE Act 등도 함께 하원 표결(3분의 2 필요)에 오릅니다.",
+    "why": "동맹국에도 같은 수준의 장비 통제를 요구하는 내용이라, 하원까지 통과하면 중국에 장비·소재를 공급하는 국내 소부장 업체와 중국 공장을 운영하는 삼성전자·SK하이닉스에도 영향이 갈 수 있습니다(전자신문 분석).",
+    "verification": {
+      "status": "확인됨",
+      "note": "The Hill·The Next Web 독립 보도 + Congress.gov 기록(S.6088, 2026-12-20 상원 통과) 인용 확인. 아직 법률 아님"
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+        "type": "source"
+      },
+      {
+        "label": "The Hill",
+        "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-upstage-solar-mini-4-5-kilo-code-no2",
     "date": "2026-12-20",
     "category": "한국 IT",
@@ -224,6 +302,39 @@
     ]
   },
   {
+    "id": "2026-12-20-llamacpp-b13542-metal-tq1-0",
+    "date": "2026-12-20",
+    "category": "로컬 AI",
+    "title": "llama.cpp b13542, 맥(Metal)에서 3진(ternary) TQ1_0 행렬곱 지원…Loyal 6GB 프롬프트 처리 최대 9.7배",
+    "summary": "그동안 Metal에서 CPU로 넘어가던 TQ1_0(1.6875bpw) 연산을 GPU 커널로 처리합니다. PR 벤치마크에서 Loyal 6GB(Qwen3.8-27B 3진 GGUF)는 M5 Pro 24GB 기준 프롬프트 처리 9.3~9.7배, 생성 속도 약 1.9배(6.50→12.5 tok/s), M3 Pro 36GB에선 각각 5.1배·1.45배 빨라졌습니다. 같은 날 Adreno(스냅드래곤) OpenCL 플래시 어텐션·GEMM 최적화도 여러 건 병합됐습니다.",
+    "why": "6GB 안팎의 3진 모델을 맥에서 실사용 속도로 돌릴 수 있게 되는 변화라, Loyal 계열 같은 초저비트 모델의 로컬 활용도가 높아집니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "GitHub 릴리스 + PR #35093 본문(수치는 PR 작성자 측정)"
+    },
+    "specs": {
+      "memory": "모델 5.73GiB",
+      "compute": "Apple Silicon(Metal)"
+    },
+    "links": [
+      {
+        "label": "llama.cpp b13542",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+        "type": "github"
+      },
+      {
+        "label": "PR #35093",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/35093",
+        "type": "source"
+      },
+      {
+        "label": "LoyalAI/loyal-6gb",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "type": "huggingface"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-llama-cpp-b13522-vulkan-fused-moe",
     "date": "2026-12-20",
     "category": "로컬 AI",
@@ -377,6 +488,55 @@
     ]
   },
   {
+    "id": "2026-12-20-gemini-chat-titles-leak-bug",
+    "date": "2026-12-20",
+    "category": "AI·IT",
+    "title": "로그인 없이 남의 제미나이 대화 제목 실시간 수신…보안 연구자, 구글서 3만1,337달러 포상(수정 완료)",
+    "summary": "빈의 보안 연구자 파울 쾨크는 제미나이 웹의 알림 스트리밍 서비스(Punctual) 구독에서 사용자 필터를 빼면 로그아웃 상태로도 다른 계정들의 대화 제목·대화 ID·가명 사용자 ID가 흘러들어왔다고 공개했습니다. 프롬프트·답변 본문은 없었으며, 9월 7일 제보 후 구글이 11월 19일 수정했고 보상금은 3만1,337달러라고 밝혔습니다.",
+    "why": "대화 제목만으로도 이직·급여·여행 같은 민감한 맥락이 드러날 수 있어, AI 챗봇 부가 기능(알림·제목 생성)이 새 유출 경로가 될 수 있음을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연구자 본인 공개 글(1차). 구글 공식 입장은 별도로 확인하지 못함"
+    },
+    "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+    "links": [
+      {
+        "label": "연구자 원문",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "type": "source"
+      },
+      {
+        "label": "HN 토론",
+        "url": "https://news.ycombinator.com/item?id=50980867",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-fsc-quantum-security-meeting",
+    "date": "2026-12-20",
+    "category": "한국 IT",
+    "title": "금융위, 23일 전 금융권 첫 '양자보안 간담회'…양자내성암호(PQC) 전환 공동 대응 시동",
+    "summary": "금융위원회는 23일 이억원 위원장 주재로 관계기관·업권별 협회가 참석하는 양자보안 간담회를 엽니다. 양자컴퓨터의 기존 암호 무력화 우려 이후 전 업권이 대책을 논의하는 첫 공식 회의로, PQC 전환과 금융보안 체계 강화 방안이 다뤄질 예정입니다.",
+    "why": "MS·GitLab 등 해외 기업이 PQC 전환 일정을 앞당기는 가운데, 국내 금융권도 전환 기준·일정 논의를 공식화하는 첫 단계입니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "연합뉴스·YTN·전자신문 독립 보도(금융당국 발 사전 보도, 회의 전)"
+    },
+    "links": [
+      {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261219054300002",
+        "type": "source"
+      },
+      {
+        "label": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0102_202612200936326780",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-australia-home-affairs-cyber-incident",
     "date": "2026-12-20",
     "category": "AI·IT",
@@ -472,6 +632,30 @@
         "label": "GGUF(mradermacher)",
         "url": "https://huggingface.co/mradermacher/Affine-I-9B-GGUF",
         "type": "huggingface"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-waico-starts-operations",
+    "date": "2026-12-19",
+    "category": "AI·IT",
+    "title": "中 주도 '세계인공지능협력기구(WAICO)' 상하이서 공식 가동…29개국 참여",
+    "summary": "신화통신에 따르면 왕이 외교부장은 19일 상하이 WAICO 이사회 전체회의에서 기구가 이날부터 정식 운영에 들어간다고 선언했습니다. 7월 29개국이 설립 협정에 서명한 기구로, 왕이는 오픈소스 생태계 공동 구축, 위험 감시·경보 체계, 기술 지원·인력 교육 등을 제안했습니다.",
+    "why": "미국이 동맹 중심 수출통제를 강화하는 가운데 중국이 글로벌 사우스 중심의 별도 AI 협력 틀을 실제 가동했다는 점에서 AI 진영화 흐름을 보여줍니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "신화통신(1차, 중국 관영) + 매일경제·전자신문 보도"
+    },
+    "links": [
+      {
+        "label": "신화통신",
+        "url": "https://www.xinhuanet.com/world/20261219/6d3923a0c0cc4ed5b591158f602382fc/c.html",
+        "type": "source"
+      },
+      {
+        "label": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12238734",
+        "type": "source"
       }
     ]
   },
@@ -4658,6 +4842,40 @@
     ]
   },
   {
+    "id": "2026-12-15-hf-smolswarm-9b",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "[지난주 놓친 소식] Hugging Face 'SmolSwarm-9B'…서로 협업하도록 학습한 9B 에이전트 스웜 모델(Apache 2.0)",
+    "summary": "Qwen3.5-9B를 4개 에이전트 팀의 성공한 협업 기록 4,119건으로 자기 증류한 모델로, 오케스트레이터 없이 공유 게시판에서 서로 검산합니다. HF는 AoPS-400에서 4개 에이전트 팀 정확도가 67.7%(기본 모델 팀)→76.0%로 올랐고, 4개 SmolSwarm이 16개 Qwen3.5-9B와 비슷한 정확도를 출력 토큰 4.7배 적게 냈다고 밝혔습니다.",
+    "why": "작은 로컬 모델 여러 개를 병렬로 돌려 큰 모델 효과를 노리는 '스웜' 방식의 공개 레시피·데이터·코드가 함께 나왔습니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + 공식 블로그·GitHub(1차). 벤치마크는 HF 자체 평가"
+    },
+    "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+    "specs": {
+      "params": "9B",
+      "license": "Apache 2.0"
+    },
+    "links": [
+      {
+        "label": "HF 블로그",
+        "url": "https://huggingface.co/blog/smolswarm",
+        "type": "source"
+      },
+      {
+        "label": "HuggingFaceSwarms/SmolSwarm-9B",
+        "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+        "type": "huggingface"
+      },
+      {
+        "label": "huggingface/smol-swarm",
+        "url": "https://github.com/huggingface/smol-swarm",
+        "type": "github"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-google-gemini-agent-korea",
     "date": "2026-12-15",
     "category": "AI·IT",
@@ -4888,6 +5106,41 @@
         "label": "MacRumors",
         "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
         "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-apple-flito-image-to-3d",
+    "date": "2026-12-15",
+    "category": "로컬 AI",
+    "title": "[지난주 놓친 소식] 애플 'FLiTo' 공개…이미지 한 장→3D 가우시안을 M5 Max 맥북에서 3.2초",
+    "summary": "애플·UC리버사이드 연구진의 1단계 이미지→3D 생성 모델로, B200에서 0.2초, M5 Max 맥북에서 3.2초 만에 시점에 따라 달라지는 질감의 3D 가우시안과 메시를 만듭니다(25스텝 교사 모델은 M5 Max 188초). 체크포인트는 Hugging Face에, 코드는 맥·NVIDIA 리눅스용으로 공개됐고 라이선스는 연구용 Apple AMLR입니다.",
+    "why": "맥에서 몇 초 만에 고품질 3D 에셋을 뽑을 수 있는 공개 모델이라 이미지 편집·3D 실험에 바로 써볼 만합니다. 다만 상업 이용은 라이선스 확인이 필요합니다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "HF 모델 카드 + 공식 프로젝트 페이지·GitHub(1차). 수치는 애플 측 측정"
+    },
+    "specs": {
+      "params": "체크포인트 4.1GB(1-step)",
+      "license": "Apple AMLR(연구용)",
+      "modality": "이미지→3D",
+      "compute": "M5 Max 3.2초 / B200 0.2초"
+    },
+    "links": [
+      {
+        "label": "프로젝트 페이지",
+        "url": "https://apple-aiml-research.github.io/ml-flito/",
+        "type": "source"
+      },
+      {
+        "label": "apple/FLiTo",
+        "url": "https://huggingface.co/apple/FLiTo",
+        "type": "huggingface"
+      },
+      {
+        "label": "apple-aiml-research/ml-flito",
+        "url": "https://github.com/apple-aiml-research/ml-flito",
+        "type": "github"
       }
     ]
   },
