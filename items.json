@@ -303,6 +303,31 @@
     ]
   },
   {
+    "id": "2026-12-21-konami-style-breach",
+    "date": "2026-12-21",
+    "category": "AI·IT",
+    "title": "코나미 온라인 스토어 해킹…회원 기록 최대 224만 건·배송 기록 600만 건 유출 가능성",
+    "summary": "코나미는 12월 16일 공격자가 'Konami Style' 온라인 스토어 데이터에 무단 접근했다고 공지했다. 2003년 7월 24일~2026년 12월 16일 회원 정보 최대 224만 건(이름·주소·전화번호·이메일·생년월일·구매 이력·로그인 ID)과 거래 약 600만 건의 배송 정보, 게임 디지털 코드가 유출됐을 수 있으며 비밀번호는 접근되지 않았다고 밝혔다.",
+    "why": "20년 넘게 쌓인 회원 데이터가 대상인 대형 게임사 유출로, 이미 판매된 디지털 코드까지 포함될 수 있어 2차 피해 주의가 필요하다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "SecurityWeek·BleepingComputer가 코나미 공지 내용을 각각 보도"
+    },
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Konami.jpeg",
+    "links": [
+      {
+        "label": "SecurityWeek",
+        "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+        "type": "source"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "type": "source"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-kakaopay-coinbase-krw-stablecoin",
     "date": "2026-12-21",
     "category": "한국 IT",
@@ -352,6 +377,36 @@
       {
         "label": "전자신문",
         "url": "https://www.etnews.com/20261221000181",
+        "type": "source"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-eurostar-cyber-attack",
+    "date": "2026-12-21",
+    "category": "AI·IT",
+    "title": "유로스타 사이버 공격…고객 이름·이메일·여행 정보·예약번호 유출 가능성",
+    "summary": "유로스타가 12월 17일 제3자 소프트웨어를 통한 무단 접근을 탐지했으며, 이름·이메일 주소와 여행 정보·예약번호가 유출됐을 수 있다고 밝혔다. 결제·여권·비밀번호 정보는 유출되지 않았고 피해 고객에게는 통보했다고 했으며, 피해 규모는 공개하지 않았다.",
+    "why": "최근 몇 주 사이 스페인 국영철도 렌페, 벨기에 우정청 bpost에 이어 유럽 대형 교통·물류 기관을 겨냥한 공격이 이어지고 있다. 유로스타는 여정·결제 요청을 가장한 이메일·문자·전화에 주의하라고 경고했다.",
+    "verification": {
+      "status": "확인됨",
+      "note": "가디언·텔레그래프·브뤼셀타임스 등 독립 보도 다수가 유로스타 발표 내용 전함"
+    },
+    "image": "https://i.guim.co.uk/img/media/be715dbc746ce801c753fa047eed44bd8dca3df7/798_0_4183_3347/master/4183.jpg?width=1200&height=630&quality=85&auto=format&fit=crop",
+    "links": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+        "type": "source"
+      },
+      {
+        "label": "The Telegraph",
+        "url": "https://www.telegraph.co.uk/business/2026/12/20/eurostar-hit-by-cyber-attack/",
+        "type": "source"
+      },
+      {
+        "label": "Brussels Times",
+        "url": "https://www.brusselstimes.com/world/2458965/eurostar-also-falls-victim-of-cyberattacks",
         "type": "source"
       }
     ]
